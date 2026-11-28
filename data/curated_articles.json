@@ -1,339 +1,264 @@
 [
   {
-    "title": "Get 38% off an RTX 5070-powered HP Omen 35L gaming desktop sporting an Intel Core Ultra 7 CPU and 32GB of DDR5",
-    "summary": "TKTK",
-    "link": "https://www.tomshardware.com/desktops/gaming-pcs/get-a-staggering-usd1-400-off-an-rtx-5070-powered-hp-omen-35l-gaming-desktop-sporting-an-intel-core-ultra-7-cpu-and-32gb-of-ddr5-at-38-percent-discount-this-performant-mid-tower-prebuilt-pc-packs-a-punch",
+    "title": "Get a 34-inch 180Hz Samsung ultrawide gaming monitor at an all-time low $179 for Cyber Monday Odyssey G5 hits a historic low",
+    "summary": "Ditch that old, boring monitor for a big-screen experience and add Samsung's Odyssey G55H to your setup at 36% off. Jason and Lucia will thank you.",
+    "link": "https://www.tomshardware.com/monitors/gaming-monitors/get-a-34-inch-180hz-samsung-ultrawide-gaming-monitor-at-an-all-time-low-usd179-for-cyber-monday-odyssey-g5-hits-a-historic-low",
     "categories": [
-      "Hardware",
-      "GPUs"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-11-27T18:26:49.251084"
-  },
-  {
-    "title": "The HyperX Omen Max 16 laptop with a RTX 5090 and a Core i9 Ultra can be yours for amazing $1,200 off",
-    "summary": "The HyperX Omen Max 16 laptop with a RTX 5090 and a Core i9 Ultra can be yours for just $3,799 highest-end gear for less price than a comparable desktop",
-    "link": "https://www.tomshardware.com/laptops/gaming-laptops/the-hyperx-omen-max-16-gaming-laptop-with-a-rtx-5090-and-a-core-i9-ultra-can-be-yours-for-an-amazing-usd1-200-off-highest-end-gear-for-26-percent-off-less-than-a-comparable-desktop-pc",
-    "categories": [
-      "Hardware",
       "GPUs"
     ],
     "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.251234"
+    "processed_date": "2026-11-28T17:10:43.526475"
   },
   {
-    "title": "China s AI hardware push is moving beyond GPUs to the PCBs underneath them Beijing races to corner the market on copper foil and micro-drill bits as board complexity explodes",
-    "summary": "AI hardware bottlenecks are expanding beyond GPUs to the PCBs underneath them. As AI servers like Rubin Ultra push PCB layers toward 78 layers using denser laminates, drill bits are wearing out 10 times faster than normal, while high-speed signalling stretches the demand for smooth copper foil.",
-    "link": "https://www.tomshardware.com/tech-industry/manufacturing/chinas-ai-hardware-push-is-moving-beyond-gpus-to-the-pcbs-underneath-them-beijing-races-to-corner-the-market-on-copper-foil-and-micro-drill-bits-as-board-complexity-explodes",
+    "title": "Banned Nvidia Blackwell AI racks surface in China data center tied to $14M loan and alleged spy Alice Huang",
+    "summary": "Nvidia's Blackwell AI chips were installed in a Chinese data center linked to Alice Huang, a suspected spy. This is despite the high-performance AI server chips being under export controls.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
+    "categories": [
+      "AI & ML",
+      "GPUs"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-11-28T17:10:43.526603"
+  },
+  {
+    "title": "$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes",
+    "summary": "The Protector, a wearable ESP32-S3-powered pin packed with an LED matrix, is designed to be a 'watermark for humans' who regularly appear in video recordings.",
+    "link": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-28T17:10:43.526711"
+  },
+  {
+    "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
+    "summary": "Caveman employs mining rig for local AI, finds a PCIe x1 slot is more than enough link only 10% busy even when using multiple cards",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
+    "categories": [
+      "AI & ML",
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-28T17:10:43.526876"
+  },
+  {
+    "title": "Save $400 on this RTX 5070 Ti gaming laptop",
+    "summary": "You'll get 20% off on this RTX 5070 Ti gaming laptop from Newegg if you act quickly.",
+    "link": "https://www.tomshardware.com/pc-components/save-usd400-on-this-rtx-5070-ti-gaming-laptop-msi-vector-16-hx-ai-with-intel-core-ultra-7-and-16gb-ddr5-ram-drops-to-usd1-599",
+    "categories": [
+      "GPUs",
+      "Hardware"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-11-28T17:10:43.526975"
+  },
+  {
+    "title": "FCC approves Elon Musk s 1-million-satellite 'Starmind' orbital data center plan",
+    "summary": "The approval requires SpaceX to launch its first satellite by 2033 and complete the constellation by 2040, even as the company targets an initial launch date of 2027.",
+    "link": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
+    "categories": [
+      "Semiconductors",
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-28T17:10:43.527081"
+  },
+  {
+    "title": "This itch.io game has you stealing RAM as RAM Altman",
+    "summary": "The RAM Altman meme has been turned into a game where you can steal RAM from households to \"increase quarterly numbers.\"",
+    "link": "https://www.tomshardware.com/video-games/pc-gaming/this-itch-io-game-has-you-stealing-ram-as-ram-altman-dodge-cars-outrun-unionized-gnomes-and-sneak-ram-grabs-into-a-terms-of-service-agreement",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-11-28T17:10:43.527186"
+  },
+  {
+    "title": "Boost your storage while this 6TB WD My Passport external hard drive is $90 off and its lowest price in months",
+    "summary": "This is a great chance to pick up a 6TB WD My Passport external drive for just $239.99 and add tons of fast, portable storage to your computer for years to come.",
+    "link": "https://www.tomshardware.com/pc-components/boost-your-storage-while-this-6tb-wd-my-passport-external-hard-drive-is-usd90-off-just-4-cents-per-gb-2-25-inch-drive-now-usd239",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-28T17:10:43.527291"
+  },
+  {
+    "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds",
+    "summary": "An intrepid developer has deleted their Linux OS and coded a tiny assembly-language bare-metal bootable alternative to run LLMs. As well as drastically cutting resource use, it seems to work far faster.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-28T17:10:43.527396"
+  },
+  {
+    "title": "Makita power tool battery pack adapter tested as portable laptop power solution",
+    "summary": "Leading power tool firm Makita has released an adapter for its battery packs, allowing them to be used for charging phones, tablets, and even laptops. A Japanese PC magazine has tested its laptop companion prowess.",
+    "link": "https://www.tomshardware.com/peripherals/usb/makita-power-tool-battery-pack-adapter-tested-as-portable-laptop-power-solution-usd44-adp15-charges-a-thinkpad-at-60w-and-iphone-17-pro-max-at-37w",
+    "categories": [
+      "Hardware",
+      "Tech News"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-11-28T17:10:43.527502"
+  },
+  {
+    "title": "This nifty $35 dual hard drive dock can support up to 64TB of storage for your PC",
+    "summary": "Pick up this dual-bay docking station and hook up two 3.5-inch or 2.5-inch drives simultaneously. It even has a built-in offline duplicator and cloning function.",
+    "link": "https://www.tomshardware.com/pc-components/this-nifty-usd35-dual-hard-drive-dock-can-support-up-to-64tb-of-storage-for-your-pc-clone-duplicate-and-connect-2-5-inch-and-3-5-inch-ssds-and-hdds-with-ease",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-28T17:10:43.527603"
+  },
+  {
+    "title": "Hair dye that turns your head into a brain-computer interface",
+    "summary": "eHAIR is claimed to transform hair 'from a barrier into a functional bioelectronic interface.'",
+    "link": "https://www.tomshardware.com/peripherals/wearable-tech/hair-dye-that-turns-your-head-into-a-brain-computer-interface-ehair-coats-strands-in-conductive-polymers-to-amplify-eeg-signals-without-surgery",
+    "categories": [
+      "AI & ML",
+      "Hardware"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-11-28T17:10:43.527699"
+  },
+  {
+    "title": "Thermaltake s budget RTX 5060 Ti gaming desktops are as little as $1,299",
+    "summary": "Both prebuilt gaming PCs come with Nvidia's RTX 5060 Ti 8GB graphics, 1TB of storage, RGB cooling, and an Intel AI software bundle, while also including a holiday bundle with two PC games.",
+    "link": "https://www.tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off",
+    "categories": [
+      "GPUs",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-28T17:10:43.527804"
+  },
+  {
+    "title": "Get a perfect Alienware 4K OLED 32\" display with RGB subpixels for $150 off",
+    "summary": "Get a perfect Alienware AW3226Q 4K OLED 32\" display with RGB subpixels for $549.99, or $150 off 165 Hz refresh rate, 1000-nits HDR, and Dolby Vision support",
+    "link": "https://www.tomshardware.com/pc-components/get-a-perfect-alienware-4k-oled-32-display-with-rgb-subpixels-for-usd150-off-165-hz-refresh-rate-1000-nits-hdr-and-dolby-vision-support-with-the-aw3226q",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-28T17:10:43.527959"
+  },
+  {
+    "title": "SanDisk s lightning-fast Optimus GX Pro 8100 2TB NVMe SSD is 21% off and $0.18 cents per GB",
+    "summary": "2TB SanDisk Optimus GX Pro 8100 PCIe 5.0 SSD is down to an all-time low of $349, making it one of the cheapest 2TB Gen5 drives around.",
+    "link": "https://www.tomshardware.com/pc-components/sandisks-lightning-fast-optimus-gx-pro-8100-2tb-nvme-ssd-is-21-percent-off-and-usd0-18-cents-per-gb-usd349-for-a-pcie-5-0-m-2-ssd-is-about-as-good-as-it-gets-for-black-friday",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-28T17:10:43.528056"
+  },
+  {
+    "title": "Samsung's 49-inch OLED gaming monitor drops to a new low price of $854",
+    "summary": "Amazon is offering the Samsung Odyssey G9 G93SC at a price of $854, a new all-time low. The gaming monitor often sells for above $1,20",
+    "link": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-49-inch-oled-gaming-monitor-returns-to-its-lowest-price-ever-at-amazon-take-your-gpu-on-an-ultrawide-odyssey-for-usd854",
+    "categories": [
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-28T17:10:43.528172"
+  },
+  {
+    "title": "Protect your PC, console, or TV with a CyberPower ST900U UPS for just $99.95, or 17% off",
+    "summary": "Protect your PC, console, or TV with a CyberPower ST900U UPS for just $99.95, or 20% off a complement of 12 outlets available with surge protection",
+    "link": "https://www.tomshardware.com/pc-components/protect-your-pc-console-or-tv-with-a-cyberpower-st900u-ups-for-just-usd99-95-or-17-percent-off-a-complement-of-12-outlets-available-with-surge-protection",
     "categories": [
       "Hardware",
       "AI & ML"
     ],
     "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.251367"
+    "processed_date": "2026-11-28T17:10:43.528275"
   },
   {
-    "title": "This clever $11 external PC power switch lets you boot your rig without reaching under your desk",
-    "summary": "This $11 desk gadget means you don't have to bend down to turn your PC on or off. It's a must-buy option for anyone with a gaming PC under their desk.",
-    "link": "https://www.tomshardware.com/pc-components/this-clever-usd11-external-pc-power-switch-lets-you-boot-your-rig-without-reaching-under-your-desk-this-must-buy-upgrade-for-your-desk-has-rgb-mechanical-keys-and-a-two-meter-cable-a-perfect-gift-for-a-techie",
+    "title": "Get a Sony WH-1000 XM5 headset with ANC for only $169.99 aural bliss for your games and movies",
+    "summary": "Get a Sony WH-1000 XM5 headset with ANC for only $169.99 aural bliss for your games and movies",
+    "link": "https://www.tomshardware.com/pc-components/get-a-sony-wh-1000-mx5-headset-with-anc-for-only-usd169-99-aural-bliss-for-your-games-and-movies",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-11-28T17:10:43.528370"
+  },
+  {
+    "title": "VZMORE iX9 Max mini PC review Part 3: Ubuntu 26.04 Linux",
+    "summary": "After checking out the hardware with an unboxing and a teardown of the VZMORE iX9 Max mini PC in the first part of the review, we tested the Intel Core Ultra 9 185H Meteor Lake mini PC on Windows 11 Pro using different V-Boost Pro power modes and compared the results to the very similar GEEKOM IT13 Max model in the second part. We ve now had time to install Ubuntu 26.04.1 and test how well the VZMORE iX9 Max mini PC works under Linux. The review includes a system overview, a Bluetooth fix, benchmarks, WiFi 6 throughput testing, a stress test to evaluate the thermal performance of the cooling solution, and measurements of fan noise and power consumption. Again, we compared the VZMORE iX9 Max to the GEEKOM IT13 Max since both are based on the same motherboard with differences in storage, wireless module, and mechanical design. Ubuntu 26.04 System [...] The post VZMORE iX9 Max mini PC review Part 3: Ubuntu 26.04 Linux appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/11/28/vzmore-ix9-max-mini-pc-review-part-3-ubuntu-26-04-linux/",
     "categories": [
       "Hardware",
-      "GPUs"
+      "Tech News"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.251519"
+    "quality_score": 20,
+    "processed_date": "2026-11-28T17:10:43.528693"
   },
   {
-    "title": "Beijing s AI ambitions are under threat as models may fall behind by up to nine months versus competitors Chinese AI labs are under heavy fire from export controls, maturing chip stacks and a distillation crackdown",
-    "summary": "This week, several reports have detailed how closing GPU rental loopholes across Asia may have had an impact on the development of Chinese AI models.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/beijings-ai-ambitions-are-under-threat-as-models-may-fall-behind-by-up-to-nine-months-versus-competitors-chinese-ai-labs-are-under-heavy-fire-from-export-controls-maturing-chip-stacks-and-a-distillation-crackdown",
+    "title": "PCB demand for physical AI soars as on-demand maker CircuitHub expands",
+    "summary": "CircuitHub says it builds and ships PCBs 2x faster than Chinese counterparts",
+    "link": "https://www.fiercesensors.com/sensors-fusion/pcb-demand-physical-ai-soars-demand-maker-circuithub-expands",
     "categories": [
       "AI & ML",
-      "Semiconductors"
+      "Hardware"
     ],
-    "quality_score": 10,
-    "processed_date": "2026-11-27T18:26:49.251670"
+    "quality_score": 0,
+    "processed_date": "2026-11-28T17:10:43.530000"
   },
   {
-    "title": "TSMC gives a sneap peak at AI Design Kit: Agentic AI with foundry expertise",
-    "summary": "TSMC brings agentic AI to chip design as A14 design rule count hits 3.6X that of N5 while customers demand 33% shorter development cycle.",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-gives-a-sneap-peak-at-ai-design-kit-agentic-ai-with-foundry-expertise",
+    "title": "TSMC's roadmap has most chipmakers staying on 2nm longer, then jumping straight to A14",
+    "summary": "TSMC shared the new figures at its Open Innovation Platform forum in Munich on Tuesday, the first time the event has been held in the city. ComputerBase reports that TSMC's roadmap has most customers moving from N2P to N2U, and only then on to A14. Read Entire Article",
+    "link": "https://www.techspot.com/news/114739-tsmc-roadmap-has-most-chipmakers-staying-2nm-longer.html",
     "categories": [
       "Semiconductors",
       "AI & ML"
     ],
     "quality_score": 10,
-    "processed_date": "2026-11-27T18:26:49.251802"
+    "processed_date": "2026-11-28T17:10:43.530135"
   },
   {
-    "title": "AMD and Winbond vulnerabilities let attackers brute-force BitLocker PINs on millions of PCs",
-    "summary": "AMD and Winbond vulnerabilities let hacks let malfeasants guess Bitlocker PINs on millions of machines brute-forcing a six-digit PIN takes 20 days instead of 19 years, at most.",
-    "link": "https://www.tomshardware.com/tech-industry/cyber-security/amd-and-winbond-vulnerabilities-let-attackers-brute-force-bitlocker-pins-on-millions-of-pcs-cracking-a-six-digit-pin-drops-from-19-years-to-20-days",
-    "categories": [
-      "Hardware",
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.251919"
-  },
-  {
-    "title": "Kioxia's 3rd-gen XL-Flash hits Optane-class 3-microsecond read latency with 70% higher density",
-    "summary": "Kioxia showed an XL-Flash Generation 3 prototype at KIOXIA Forum in Tokyo and named the upcoming GP2 SSD as its first product.",
-    "link": "https://www.tomshardware.com/pc-components/ssds/kioxias-3rd-gen-xl-flash-hits-optane-class-3-microsecond-read-latency-with-70-percent-higher-density-samples-march-2027-ahead-of-18-million-iops-gp2-ssds",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.252026"
-  },
-  {
-    "title": "Texas lifts freeze on 1,800+ data center projects in Greg Abbott U-turn",
-    "summary": "After pausing the approval of new data center building permits in August, Texas has now reversed the decision and has once again begun approving applications as builders rush to get the go-ahead before Democratic governor Gina Hinojosa's January arrival.",
-    "link": "https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.252147"
-  },
-  {
-    "title": "20TB WD Elements external HDD is at its lowest price this year",
-    "summary": "WD's 20TB storage drive is at its lowest price this year at $549, just 2.75 cents per gigabyte on Amazon.",
-    "link": "https://www.tomshardware.com/pc-components/external-hdds/20tb-wd-elements-external-hdd-is-at-its-lowest-price-this-year-usd549-storage-drive-is-2-75-cents-per-gb",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-11-27T18:26:49.252239"
-  },
-  {
-    "title": "Activists enter third day of hunger strike outside Anthropic's San Francisco HQ over recursive AI self-improvement",
-    "summary": "Anti-RSI activists go into third day of hunger strike at Anthropic offices acceleration of AI development creates growing concerns",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/activists-enter-third-day-of-hunger-strike-outside-anthropics-san-francisco-hq-over-recursive-ai-self-improvement-protester-threatens-to-go-40-days-and-target-openai-next",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-11-27T18:26:49.252339"
-  },
-  {
-    "title": "Ukrainian 11th-grader builds AI-powered, GPS-free drone autopilot to beat frontline jamming",
-    "summary": "Yaroslav Sheiko's innovation allows drones to fly accurately even if they don't have a GPS signal or encounter GPS jamming.",
-    "link": "https://www.tomshardware.com/tech-industry/drones/ukrainian-11th-grader-builds-ai-powered-gps-free-drone-autopilot-to-beat-frontline-jamming-earns-the-future-of-ukraine-award-from-president-zelenskyy",
-    "categories": [
-      "AI & ML",
-      "Tech News"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-11-27T18:26:49.252437"
-  },
-  {
-    "title": "Save a huge $1,020 on a 240Hz OLED gaming laptop from Lenovo with an RTX 5070 Ti, now just $1,999",
-    "summary": "Grab a 16-inch OLED gaming laptop with an RTX 5070 Ti from Lenovo for just $1,999.99 right now.",
-    "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-a-huge-usd1-020-on-a-240hz-oled-gaming-laptop-from-lenovo-with-an-rtx-5070-ti-now-just-usd1-999-portable-legion-5i-rig-features-an-18-core-intel-cpu-and-a-1tb-ssd",
-    "categories": [
-      "GPUs",
-      "Hardware"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-11-27T18:26:49.252533"
-  },
-  {
-    "title": "Denny s touts renewed support for Nvidia CEO Jensen Huang following reinstatement",
-    "summary": "Denny's, the diner where Jensen Huang came up with the idea for Nvidia, has posted a 200-word statement to X in which it expressed its delight at his return to Nvidia after he initially resigned and admitted to an affair with a suspected Chinese spy.",
-    "link": "https://www.tomshardware.com/tech-industry/big-tech/dennys-touts-renewed-support-for-nvidia-ceo-jensen-huang-following-reinstatement-says-some-things-you-just-dont-take-off-the-menu",
-    "categories": [
-      "GPUs",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.252673"
-  },
-  {
-    "title": "ShiMetaPi Pico-G1 A compact AI Vision Linux SBC powered by GOKE GK7206 4K camera SoC",
-    "summary": "ShiMetaPi Pico-G1 is a compact development board with Ethernet and MIPI CSI connectors designed for AI Vision applications and powered by a GOKE GK7206 dual-core Cortex-A7 SoC with 128MB or 256MB on-chip DDR3L memory. The board also features a 16MB SPI flash and a microSD card for storage, a USB Type-C port for power and OS flashing, an RTC battery connector, and two 20-pin GPIO headers for expansion with I2C, UART, PWM, SPI, and so on. ShiMetaPi Pico-G1 specifications: SoC GOKE GK7206 CPU Dual-core Cortex-A7 processor clocked up to 1.0 GHz RISC-V coprocessor up to 400 MHz GPU N/A VPU H.265 / H.264 hardware encoder ISP 2F-WDR, AI NR, 3DNR, LDC; input up to 3840 x 2160 @ 20 fps NPU 1.0 TOPS On-chip Memory 128MB DDR3L (GK7206V11A) or 256MB DDR3L (GK7206V12A) Storage 16 MB NOR flash MicroSD card slot Camera Interface 4-lane [...] The post ShiMetaPi Pico-G1 A compact AI Vision Linux SBC powered by GOKE GK7206 4K camera SoC appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/11/27/shimetapi-pico-g1-a-compact-ai-vision-linux-sbc-powered-by-goke-gk7206-4k-camera-soc/",
-    "categories": [
-      "Hardware",
-      "AI & ML"
-    ],
-    "quality_score": 15,
-    "processed_date": "2026-11-27T18:26:49.252958"
-  },
-  {
-    "title": "usb-rea generates a Linux driver for your Windows-only USB gadget",
-    "summary": "usb-rea is an MIT-licensed tool for people who own a USB gadget that only ships with a Windows program. It captures packets while you use the Windows app and generates a pyusb driver for Linux. Many years ago, I had to reverse-engineer a USB video capture card, whose vendor didn t want to work with a company specializing in small-volume production . I had to capture the packets with Wireshark and manually implement code to replay URB (USB Request Block) packets using libusb, while paying close attention to timings. A tool like usb-rea would have been useful at the time. More specifically, usb-rea captures USB traffic with USBPcap or usbmon while the user clicks through the vendor app and labels the actions. The open-source program then infers the command structure (constants, counters, value fields, lookup tables, CRCs) and writes a Markdown protocol report plus a standalone Linux driver. The developer, Emir Mrkaljevic, [...] The post usb-rea generates a Linux driver for your Windows-only USB gadget appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/11/27/usb-rea-generates-a-linux-driver-for-your-windows-only-usb-gadget/",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.253122"
-  },
-  {
-    "title": "Waveshare ESP32-S3-Touch-LCD-3.49 gets open-source retro firmware with clock, internet radio, games ",
-    "summary": "Phosphor is an open-source firmware for the Waveshare ESP32-S3-Touch-LCD-3.49 wide display (640 172) devkit that turns it into a retro desk gadget. The firmware implements a clock with alarm, weather, internet radio, timers, touchable pixel scenes, three games, and small tools in four different styles, namely VFD, C64, Amiga, and Atari 2600. Phophor firmware highlights Written in Arduino C++; the radio on one of the ESP32-S3 cores, and the UI on the other core Clock and alarm Internet radio with genre buttons, dancing couple, and equalizer; supports Radio Browser, MP3 and AAC streams Three games Blackjack, Lighthouse Keeper, and Runner Other screens Fish tank, Lighthouse, Ocean liner, focus timer, snowy cabin, hourglass, coin flip, etc Settings Theme select between VFD, C64 (16 colors), Amiga (32 out of 4096 colors), and Amiga 2600 (4 colors by line) styles Time/date, units, language, brightness QR code for other settings (e.g., WiFi [...] The post Waveshare ESP32-S3-Touch-LCD-3.49 gets open-source retro firmware with clock, internet radio, games appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/11/27/waveshare-esp32-s3-touch-lcd-3-49-gets-open-source-retro-firmware-with-clock-internet-radio-games/",
-    "categories": [
-      "Hardware",
-      "Semiconductors"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.253291"
-  },
-  {
-    "title": "Questioning: Can robots can feel pain?",
-    "summary": "Physical AI company AstraQua says it is teaching robots to feel pain",
-    "link": "https://www.fiercesensors.com/ai/questioning-can-robots-can-feel-pain",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-11-27T18:26:49.254568"
-  },
-  {
-    "title": "Microsoft wants to replace most third-party device drivers with built-in Windows ones",
-    "summary": "Microsoft is looking to rely more heavily on Windows' own \"inbox\" device drivers rather than third-party alternatives, which can affect how the entire operating system behaves. The company said it is now making a significant effort to develop reliable \"basic\" drivers that provide enough functionality to support a wider range... Read Entire Article",
-    "link": "https://www.techspot.com/news/114721-microsoft-wants-replace-most-third-party-device-drivers.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.254722"
-  },
-  {
-    "title": "Nvidia's newest Blackwell servers have turned up in a Shanghai data center tied to the Megaspeed founder",
-    "summary": "Both systems are built on Nvidia's Blackwell chips, which cannot be shipped to China without a US license, and the filings are the first public evidence that such processors reached the site. Read Entire Article",
-    "link": "https://www.techspot.com/news/114735-nvidia-newest-blackwell-servers-have-turned-up-shanghai.html",
-    "categories": [
-      "Hardware",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.254839"
-  },
-  {
-    "title": "GTA VI's 30 FPS cap just got broken on jailbroken PS5 consoles",
-    "summary": "Just getting the game onto a hacked console was the hard part. Retail copies of GTA VI need PS5 system software 14.23, while the most recent public jailbreak stops at firmware 13.60. But a decrypted copy that surfaced online on November 25 was modified to run on consoles with firmware as old as 11.60. Read Entire Article",
-    "link": "https://www.techspot.com/news/114727-gta-vi-30-fps-cap-has-broken-jailbroken.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.254948"
-  },
-  {
-    "title": "Huawei says it can build better memory chips than Samsung, SK Hynix, and Micron, but the proof is still to come",
-    "summary": "Huawei's novel HBM design reportedly supports twice the data-pin density of the current products from the three leading players. According to Bloomberg, the new interface uses 4,096 data pins split across 64 channels - twice the width of the 2,048-bit interface of existing HBM products from Samsung and Hynix. Read Entire Article",
-    "link": "https://www.techspot.com/news/114723-huawei-can-build-better-memory-chips-than-samsung.html",
-    "categories": [
-      "Semiconductors"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.255061"
-  },
-  {
-    "title": "Character.AI wants to sell chat histories from more than 21 million accounts in bankruptcy, and 42 states object",
-    "summary": "Character.AI built its product on persistent, role-playing conversations. Users talk with characters for weeks or months, and the company stores every exchange on its servers. That archive is now one of the few valuable things left in the bankrupt company, and the attorneys general say the plan offers \"no safeguards... Read Entire Article",
-    "link": "https://www.techspot.com/news/114731-42-state-attorneys-general-move-block-characterai-sale.html",
-    "categories": [
-      "AI & ML",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.255179"
-  },
-  {
-    "title": "Hunger strike outside Anthropic HQ enters third day as activist demands \"AI might kill everyone\" warning",
-    "summary": "Elliot Callender listed eight conditions and said he'd end his protest if any one of them were met. One that Anthropic could meet on its own is to put a warning on every one of its products under the heading \"AI might kill everyone,\" which, in fairness, it warned could... Read Entire Article",
-    "link": "https://www.techspot.com/news/114733-hunger-strike-outside-anthropic-hq-enters-third-day.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.255288"
-  },
-  {
-    "title": "A 1950s elevator just sent a message through a brick wall using nothing but gravity",
-    "summary": "The elevator in question sits inside the University of Queensland's Parnell Building and dates back to the 1950s. It has a 1.8-metric-ton counterweight that moves the opposite way whenever the car travels between floors, so the team treated one position of that weight as a 0 and the other as... Read Entire Article",
-    "link": "https://www.techspot.com/news/114724-1950s-elevator-sent-message-through-brick-wall-using.html",
+    "title": "James Russell, the physicist behind CD and DVD technology, has died at 95",
+    "summary": "Over a career spanning more than 70 years, Russell earned around 70 patents, many of which were later acquired by Optical Recording Corporation and licensed to several major global consumer electronics firms, including Sony and Philips. But the technology he'll be remembered for most is a method of reading digital... Read Entire Article",
+    "link": "https://www.techspot.com/news/114737-james-russell-whose-inventions-laid-groundwork-cds-dvds.html",
     "categories": [
       "Tech News"
     ],
     "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.255395"
+    "processed_date": "2026-11-28T17:10:43.530252"
   },
   {
-    "title": "A near-mint 1985 Super Mario Bros. just sold for a record $96,875",
-    "summary": "The complete-in-box unit of the 1985 NES classic went under the hammer at Heritage Auctions in Dallas as part of its Video Games Signature Auction on November 20 - 21. The open-box item contained the original game cartridge, user manual, and everything else Nintendo shipped with the retail pack. Read Entire Article",
-    "link": "https://www.techspot.com/news/114722-near-mint-1985-super-mario-bros-sold-record.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.255503"
-  },
-  {
-    "title": "Researcher finds unprotected database with about 2 billion credentials, the largest he's ever seen",
-    "summary": "Fowler said that the database he discovered was neither protected by a password nor encrypted in any way. Around 2 billion credentials were just sitting there, waiting for someone to grab the data and use it to launch further attacks against users. The dataset included email addresses, logins and other... Read Entire Article",
-    "link": "https://www.techspot.com/news/114720-researcher-finds-unprotected-database-about-2-billion-credentials.html",
-    "categories": [
-      "AI & ML",
-      "Tech News"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-11-27T18:26:49.255642"
-  },
-  {
-    "title": "Volvo workers are teaching humanoid robots to do their jobs",
-    "summary": "Ghent is the first Volvo plant to try the AEON humanoids, built by Swedish technology group Hexagon. Volvo employees show the robots how to place components precisely into two fixtures, and the machines learn by copying them. Once they can do that reliably, the team will teach them to handle... Read Entire Article",
-    "link": "https://www.techspot.com/news/114730-volvo-workers-teaching-humanoid-robots-do-their-jobs.html",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.255750"
-  },
-  {
-    "title": "Fake Roblox cheats are delivering password-stealing malware to family computers",
-    "summary": "Cybernews measured demand by tracking how often people searched for cheat-related terms on Google and Yandex. It covered 17 games in 184 countries, using the most popular phrases in English and in local languages. Roblox accounted for over half of all the cheat searches. Adjusted for audience size, the platform... Read Entire Article",
-    "link": "https://www.techspot.com/news/114725-fake-roblox-cheats-delivering-password-stealing-malware-family.html",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.255864"
-  },
-  {
-    "title": "The Best Gaming Monitors: Late 2026 Update",
-    "summary": "OLEDs are cheaper, ultrawides are better, and budget LCDs are more capable than ever. We've tested the latest gaming monitors to find the best displays in eight categories, from $150 to over $1,000. Read Entire Article",
-    "link": "https://www.techspot.com/bestof/gaming-monitors-26-27/",
-    "categories": [
-      "GPUs",
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.255964"
-  },
-  {
-    "title": "A Caltech nanorobot got cancer drugs into mouse brains, and Parkinson's could be next",
-    "summary": "The barrier does its job almost too well. It keeps pathogens, toxins and other threats out of the brain, but it can also stop medicines from reaching the organ. That leaves doctors with drugs that might work against a disease but cannot get to it. Read Entire Article",
-    "link": "https://www.techspot.com/news/114715-caltech-nanorobot-got-cancer-drugs-mouse-brains-parkinson.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-27T18:26:49.256071"
-  },
-  {
-    "title": "Kioxia and Nvidia demo 144 SSDs that expand GPU memory past 1 petabyte in a GB200 NVL72 rack",
-    "summary": "Kioxia is working with Nvidia to significantly expand memory capacity in AI data centers by exploiting its spacious, enterprise-grade SSDs. The Japanese memory manufacturer, credited with inventing flash memory back when it was part of Toshiba, recently unveiled a new proof-of-concept solution. The company linked terabytes upon terabytes of SSD... Read Entire Article",
-    "link": "https://www.techspot.com/news/114716-kioxia-nvidia-demo-144-ssds-expand-gpu-memory.html",
+    "title": "Moore Threads teases gaming GPU with up to 64GB of VRAM and 15x performance gains",
+    "summary": "Moore Threads recently teased its upcoming Lushan GPU, a gaming-focused card designed to significantly increase performance and memory capabilities compared to those of the previous generation. Lushan is expected to be introduced during the MUSA Developer Conference 2026, which is scheduled for December 29 and 30 in Beijing. Read Entire Article",
+    "link": "https://www.techspot.com/news/114734-china-moore-threads-teases-gaming-gpu-up-64gb.html",
     "categories": [
       "GPUs",
       "AI & ML"
     ],
     "quality_score": 10,
-    "processed_date": "2026-11-27T18:26:49.256189"
+    "processed_date": "2026-11-28T17:10:43.530370"
+  },
+  {
+    "title": "French teens are driving electric microcars to school, no license required",
+    "summary": "The quadricycle class sits between a moped and a conventional car, and its entry age varies by country. In France and Italy, a driver can start at 14 with a road safety certificate and eight hours of training. The minimum is 15 in Germany and Spain and 16 in the UK. Read Entire Article",
+    "link": "https://www.techspot.com/news/114729-french-teens-driving-electric-microcars-school-no-license.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-28T17:10:43.530480"
+  },
+  {
+    "title": "Apple, Samsung, and Xiaomi are all planning to sell fewer phones in 2027",
+    "summary": "Jiemian News reported the targets, citing supply chain sources. None of the manufacturers had responded to requests for verification by the time of publication. The figures represent internal targets and could still change, but the overall direction is consistent across nearly all major brands. Read Entire Article",
+    "link": "https://www.techspot.com/news/114732-apple-samsung-xiaomi-all-planning-sell-fewer-phones.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-28T17:10:43.530591"
   }
 ]
