@@ -1,264 +1,242 @@
 [
   {
-    "title": "Get a 34-inch 180Hz Samsung ultrawide gaming monitor at an all-time low $179 for Cyber Monday Odyssey G5 hits a historic low",
-    "summary": "Ditch that old, boring monitor for a big-screen experience and add Samsung's Odyssey G55H to your setup at 36% off. Jason and Lucia will thank you.",
-    "link": "https://www.tomshardware.com/monitors/gaming-monitors/get-a-34-inch-180hz-samsung-ultrawide-gaming-monitor-at-an-all-time-low-usd179-for-cyber-monday-odyssey-g5-hits-a-historic-low",
-    "categories": [
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.526475"
-  },
-  {
-    "title": "Banned Nvidia Blackwell AI racks surface in China data center tied to $14M loan and alleged spy Alice Huang",
-    "summary": "Nvidia's Blackwell AI chips were installed in a Chinese data center linked to Alice Huang, a suspected spy. This is despite the high-performance AI server chips being under export controls.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
-    "categories": [
-      "AI & ML",
-      "GPUs"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-11-28T17:10:43.526603"
-  },
-  {
-    "title": "$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes",
-    "summary": "The Protector, a wearable ESP32-S3-powered pin packed with an LED matrix, is designed to be a 'watermark for humans' who regularly appear in video recordings.",
-    "link": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.526711"
-  },
-  {
-    "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
-    "summary": "Caveman employs mining rig for local AI, finds a PCIe x1 slot is more than enough link only 10% busy even when using multiple cards",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
-    "categories": [
-      "AI & ML",
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.526876"
-  },
-  {
-    "title": "Save $400 on this RTX 5070 Ti gaming laptop",
-    "summary": "You'll get 20% off on this RTX 5070 Ti gaming laptop from Newegg if you act quickly.",
-    "link": "https://www.tomshardware.com/pc-components/save-usd400-on-this-rtx-5070-ti-gaming-laptop-msi-vector-16-hx-ai-with-intel-core-ultra-7-and-16gb-ddr5-ram-drops-to-usd1-599",
+    "title": "Snag a quality prebuilt gaming PC with an RTX 5070, 32GB of RAM, and Ryzen 9 9700F for 24% off",
+    "summary": "Nab a quality prebuilt desktop with a Ryzen 9 9700F, an RTX 5070, and 32 GB of RAM for only $1,749 build would set you back $550 more if you'd done it yourself.",
+    "link": "https://www.tomshardware.com/pc-components/snag-a-quality-prebuilt-gaming-pc-with-an-rtx-5070-32gb-of-ram-and-ryzen-9-9700f-for-24-percent-off-build-would-set-you-back-usd550-more-if-you-did-it-yourself",
     "categories": [
       "GPUs",
       "Hardware"
     ],
-    "quality_score": 0,
-    "processed_date": "2026-11-28T17:10:43.526975"
+    "quality_score": 5,
+    "processed_date": "2026-11-29T17:09:38.709868"
   },
   {
-    "title": "FCC approves Elon Musk s 1-million-satellite 'Starmind' orbital data center plan",
-    "summary": "The approval requires SpaceX to launch its first satellite by 2033 and complete the constellation by 2040, even as the company targets an initial launch date of 2027.",
-    "link": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
+    "title": "North Korea shows off 'Fountain of Wisdom' AI chatbot",
+    "summary": "The Hermit Kingdom calls it a \"development of our style generative AI model.\"",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-29T17:09:38.709955"
+  },
+  {
+    "title": "LED-embedded credit cards light up when you tap an NFC reader",
+    "summary": "AUSTRIACARD is making payment cards with LEDs powered by NFC terminals using Infineon's SECORA Pay solutions.",
+    "link": "https://www.tomshardware.com/tech-industry/led-embedded-credit-cards-light-up-when-you-tap-an-nfc-reader-samples-of-these-led-infused-bank-cards-will-be-shown-at-trustech-in-paris-this-week",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-11-29T17:09:38.710060"
+  },
+  {
+    "title": "Melting RTX 5090 cable sets off user s air quality monitor alarm due to hazardous airborne particles ",
+    "summary": "A PC DIYer's indoor air quality monitor alarm alerted them of their melting GPU power cables.",
+    "link": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
+    "categories": [
+      "GPUs",
+      "AI & ML"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-11-29T17:09:38.710147"
+  },
+  {
+    "title": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East",
+    "summary": "A drone strike on a Kuwaiti port that killed six U.S. military service members reportedly used Starlink to enable the attack.",
+    "link": "https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-29T17:09:38.710231"
+  },
+  {
+    "title": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops",
+    "summary": "An Nvidia Game Ready Driver Update caused the GCC app to introduce stutters to the rhythm of its RGB display.",
+    "link": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
+    "categories": [
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-29T17:09:38.710307"
+  },
+  {
+    "title": "AI data centers are moving into downtown skyscrapers",
+    "summary": "Putting data centers in skyscrapers looks like a good idea, but they come with more challenges and constraints compared to what sprawling sites face.",
+    "link": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-29T17:09:38.710376"
+  },
+  {
+    "title": "Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests",
+    "summary": "Chinese robotics engineers have developed a fireproof robotic dog.",
+    "link": "https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-11-29T17:09:38.710440"
+  },
+  {
+    "title": "Flood of AI-coded games cancels this year s Atari Homebrew Awards",
+    "summary": "ZeroPage Homebrew has canceled the ninth Atari Homebrew Awards, citing a flood of AI-made games and no fair way to judge AI use.",
+    "link": "https://www.tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-11-29T17:09:38.710507"
+  },
+  {
+    "title": "Enthusiast tries cooling a 16-core mini-PC by dunking it in 5 liters of baby oil",
+    "summary": "Techie slathers baby oil on his mini computer to test an often-repeated theory results are far less impressive than you'd expect",
+    "link": "https://www.tomshardware.com/pc-components/liquid-cooling/enthusiast-tries-cooling-a-16-core-mini-pc-by-dunking-it-in-5-liters-of-baby-oil-cheap-immersion-experiment-runs-12-5-c-hotter-than-water-in-time-spy",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-29T17:09:38.710578"
+  },
+  {
+    "title": "Bitluni builds a 20-cent USB GPU from a single microcontroller",
+    "summary": "Low-level hardware enthusiast creates the tiniest USB GPU with 20 cents of components \"high-res\" text and low-rest graphics with little more than a microcontroller",
+    "link": "https://www.tomshardware.com/video-games/retro-gaming/bitluni-builds-a-20-cent-usb-gpu-from-a-single-microcontroller-uses-pwm-tricks-and-sram-caching-for-a-24x-speed-boost-outputs-rick-astley-animations-to-a-crt-tv",
+    "categories": [
+      "Hardware",
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-29T17:09:38.710649"
+  },
+  {
+    "title": "3D-printed molar clip turns silent mouth movements into AI prompts",
+    "summary": "The InvisiSpeech is a silent speech recognition device that allows you to execute voice commands without anyone hearing them.",
+    "link": "https://www.tomshardware.com/peripherals/wearable-tech/this-tooth-mounted-device-recognizes-silent-speech-and-could-be-a-discreet-way-to-use-voice-commands-or-talk-to-ai-early-invisispeech-tests-finds-the-device-correctly-recognizes-speech-over-90-percent-of-the-time",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-11-29T17:09:38.710716"
+  },
+  {
+    "title": "Grab this RTX 5070 for just $799",
+    "summary": "MSI's Ventus 2X RTX 5070 is just $799 at Best Buy right now, making it the cheapest such card we've seen this week.",
+    "link": "https://www.tomshardware.com/pc-components/gpus/grab-this-rtx-5070-for-just-usd799-msi-ventus-2x-oc-card-hits-the-lowest-price-weve-seen-all-week",
+    "categories": [
+      "GPUs"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-11-29T17:09:38.710782"
+  },
+  {
+    "title": "This $1799 MSI RTX 5080 is the cheapest we've seen all week [Updated]",
+    "summary": "MSI's Gaming Trio RTX 5080 is just $1799 at Best Buy as we roll into Cyber Monday, making it the cheapest such card we've seen all week.",
+    "link": "https://www.tomshardware.com/pc-components/this-usd1799-msi-rtx-5080-is-the-cheapest-weve-seen-all-week-get-epic-4k-gaming-performance-for-the-lowest-price-around",
+    "categories": [
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-11-29T17:09:38.710850"
+  },
+  {
+    "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo",
+    "summary": "Get 40% off a thin-and-light Acer Swift Air 14 with a 2K display and aluminum shell at $419.99",
+    "link": "https://www.tomshardware.com/pc-components/this-usd419-99-acer-swift-air-14-undercuts-the-usd700-macbook-neo-for-40-percent-off-you-get-a-120-hz-ips-display-aluminum-shell-and-21-hour-battery",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-11-29T17:09:38.710937"
+  },
+  {
+    "title": "Memory shortage could ease years earlier than RAM makers claim TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
+    "summary": "The Taiwan-based market research firm is bringing good news for gamers, enthusiasts, and PC builders, but it might take just a bit longer before we can feel relief.",
+    "link": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
+    "categories": [
+      "AI & ML",
+      "Hardware"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-11-29T17:09:38.711020"
+  },
+  {
+    "title": "The return of the Xenon flash bug Radxa Dragon Q8B edition",
+    "summary": "As I m reviewing the Radxa Dragon Q8B single board computer, I noticed the board would hang (black screen, no SSH access) every time I took a photo with my DSLR camera. Let s investigate. After running sbc-bench.sh on the board successfully, I switched to the glmark2-es2-wayland 3D graphics benchmark. It ran well for a while, but I noticed the board would just hang after a while I initially thought the graphics stack in the Armbian image might have an issue. I gave up and opened the CNX Software website in Chromium to take a photo for the review, and the board hung again right when I took a photo. I thought to myself there must definitely be an issue with the graphics stack, as the board was even unstable while browsing. But then, my brain finally woke up, and I had a wait a minute! moment. So I power-cycled the board [...] The post The return of the Xenon flash bug Radxa Dragon Q8B edition appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition/",
+    "categories": [
+      "Hardware",
+      "AI & ML"
+    ],
+    "quality_score": 15,
+    "processed_date": "2026-11-29T17:09:38.711355"
+  },
+  {
+    "title": "Mars Ingenuity engineer pivots to teach robots to feel pain and make safe decisions",
+    "summary": "Meet the CEO of startup AstraQua, a physical AI startup now working on a $1.2M NASA contract",
+    "link": "https://www.fiercesensors.com/ai/mars-ingenuity-engineer-pivots-teach-robots-feel-pain-and-make-safe-decisions",
+    "categories": [
+      "AI & ML",
+      "Tech News"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-11-29T17:09:38.712551"
+  },
+  {
+    "title": "The creator of CrystalDiskMark is building a new CPU benchmark that runs on everything from a 486 to a modern Arm chip",
+    "summary": "In a July 2026 X post, Miyazaki said he was in the \"active planning stages\" for CPUiX, which he promised would support a wide range of Windows operating systems, going back to Windows 95/NT 3.51. The new tool would also support future CPUs using a single, unified standard, he added. Read Entire Article",
+    "link": "https://www.techspot.com/news/114738-crystaldiskmark-developer-new-benchmark-app-compare-cpus-spanning.html",
     "categories": [
       "Semiconductors",
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.527081"
-  },
-  {
-    "title": "This itch.io game has you stealing RAM as RAM Altman",
-    "summary": "The RAM Altman meme has been turned into a game where you can steal RAM from households to \"increase quarterly numbers.\"",
-    "link": "https://www.tomshardware.com/video-games/pc-gaming/this-itch-io-game-has-you-stealing-ram-as-ram-altman-dodge-cars-outrun-unionized-gnomes-and-sneak-ram-grabs-into-a-terms-of-service-agreement",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-11-28T17:10:43.527186"
-  },
-  {
-    "title": "Boost your storage while this 6TB WD My Passport external hard drive is $90 off and its lowest price in months",
-    "summary": "This is a great chance to pick up a 6TB WD My Passport external drive for just $239.99 and add tons of fast, portable storage to your computer for years to come.",
-    "link": "https://www.tomshardware.com/pc-components/boost-your-storage-while-this-6tb-wd-my-passport-external-hard-drive-is-usd90-off-just-4-cents-per-gb-2-25-inch-drive-now-usd239",
-    "categories": [
       "Hardware"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.527291"
+    "quality_score": 10,
+    "processed_date": "2026-11-29T17:09:38.712707"
   },
   {
-    "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds",
-    "summary": "An intrepid developer has deleted their Linux OS and coded a tiny assembly-language bare-metal bootable alternative to run LLMs. As well as drastically cutting resource use, it seems to work far faster.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+    "title": "BioWare veterans' space RPG Exodus will run on an RTX 2060",
+    "summary": "Exodus developer Archetype Entertainment posted the specs on the game's support page, where they're split into three tiers. The minimum aims for 1080p at 30fps and pairs that RTX 2060 or a Radeon RX 6600 with a Core i5-10400 or Ryzen 5 3600. Moving up to 1440p at 60fps calls... Read Entire Article",
+    "link": "https://www.techspot.com/news/114742-bioware-veterans-space-rpg-exodus-run-rtx-2060.html",
     "categories": [
+      "GPUs",
       "AI & ML"
     ],
     "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.527396"
+    "processed_date": "2026-11-29T17:09:38.712835"
   },
   {
-    "title": "Makita power tool battery pack adapter tested as portable laptop power solution",
-    "summary": "Leading power tool firm Makita has released an adapter for its battery packs, allowing them to be used for charging phones, tablets, and even laptops. A Japanese PC magazine has tested its laptop companion prowess.",
-    "link": "https://www.tomshardware.com/peripherals/usb/makita-power-tool-battery-pack-adapter-tested-as-portable-laptop-power-solution-usd44-adp15-charges-a-thinkpad-at-60w-and-iphone-17-pro-max-at-37w",
+    "title": "YouTube flagged a six-year-old video as spam for linking to Firefox's homepage",
+    "summary": "A security-focused YouTube channel called All Things Secured recently received a worrying message from Google. The company had allegedly reviewed the channel's content and found signs that it violated the platform's policy on spam, deceptive practices, and scams. The offending content: a link to the official Firefox homepage. Read Entire Article",
+    "link": "https://www.techspot.com/news/114736-youtube-flagged-six-year-old-video-spam-linking.html",
     "categories": [
       "Hardware",
       "Tech News"
     ],
     "quality_score": 10,
-    "processed_date": "2026-11-28T17:10:43.527502"
+    "processed_date": "2026-11-29T17:09:38.712969"
   },
   {
-    "title": "This nifty $35 dual hard drive dock can support up to 64TB of storage for your PC",
-    "summary": "Pick up this dual-bay docking station and hook up two 3.5-inch or 2.5-inch drives simultaneously. It even has a built-in offline duplicator and cloning function.",
-    "link": "https://www.tomshardware.com/pc-components/this-nifty-usd35-dual-hard-drive-dock-can-support-up-to-64tb-of-storage-for-your-pc-clone-duplicate-and-connect-2-5-inch-and-3-5-inch-ssds-and-hdds-with-ease",
+    "title": "GTA VI has no online mode yet, but a fan-made PC port already does multiplayer",
+    "summary": "All of this goes back to the Xbox Series build that leaker Cyberleek released on launch day. Once its executable arrived on November 23, it took only hours for modders to claim the game was booting on Windows. Read Entire Article",
+    "link": "https://www.techspot.com/news/114728-gta-vi-has-no-online-mode-but-fan.html",
     "categories": [
+      "Tech News",
       "Hardware"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.527603"
+    "quality_score": 10,
+    "processed_date": "2026-11-29T17:09:38.713110"
   },
   {
-    "title": "Hair dye that turns your head into a brain-computer interface",
-    "summary": "eHAIR is claimed to transform hair 'from a barrier into a functional bioelectronic interface.'",
-    "link": "https://www.tomshardware.com/peripherals/wearable-tech/hair-dye-that-turns-your-head-into-a-brain-computer-interface-ehair-coats-strands-in-conductive-polymers-to-amplify-eeg-signals-without-surgery",
-    "categories": [
-      "AI & ML",
-      "Hardware"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-11-28T17:10:43.527699"
-  },
-  {
-    "title": "Thermaltake s budget RTX 5060 Ti gaming desktops are as little as $1,299",
-    "summary": "Both prebuilt gaming PCs come with Nvidia's RTX 5060 Ti 8GB graphics, 1TB of storage, RGB cooling, and an Intel AI software bundle, while also including a holiday bundle with two PC games.",
-    "link": "https://www.tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off",
-    "categories": [
-      "GPUs",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.527804"
-  },
-  {
-    "title": "Get a perfect Alienware 4K OLED 32\" display with RGB subpixels for $150 off",
-    "summary": "Get a perfect Alienware AW3226Q 4K OLED 32\" display with RGB subpixels for $549.99, or $150 off 165 Hz refresh rate, 1000-nits HDR, and Dolby Vision support",
-    "link": "https://www.tomshardware.com/pc-components/get-a-perfect-alienware-4k-oled-32-display-with-rgb-subpixels-for-usd150-off-165-hz-refresh-rate-1000-nits-hdr-and-dolby-vision-support-with-the-aw3226q",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.527959"
-  },
-  {
-    "title": "SanDisk s lightning-fast Optimus GX Pro 8100 2TB NVMe SSD is 21% off and $0.18 cents per GB",
-    "summary": "2TB SanDisk Optimus GX Pro 8100 PCIe 5.0 SSD is down to an all-time low of $349, making it one of the cheapest 2TB Gen5 drives around.",
-    "link": "https://www.tomshardware.com/pc-components/sandisks-lightning-fast-optimus-gx-pro-8100-2tb-nvme-ssd-is-21-percent-off-and-usd0-18-cents-per-gb-usd349-for-a-pcie-5-0-m-2-ssd-is-about-as-good-as-it-gets-for-black-friday",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.528056"
-  },
-  {
-    "title": "Samsung's 49-inch OLED gaming monitor drops to a new low price of $854",
-    "summary": "Amazon is offering the Samsung Odyssey G9 G93SC at a price of $854, a new all-time low. The gaming monitor often sells for above $1,20",
-    "link": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-49-inch-oled-gaming-monitor-returns-to-its-lowest-price-ever-at-amazon-take-your-gpu-on-an-ultrawide-odyssey-for-usd854",
+    "title": "The Best GPUs of 2026: Don't Buy a GPU",
+    "summary": "From $500 entry-level GPUs to the $6,500 RTX 5090, graphics card prices have gone from bad to absurd. If you absolutely must upgrade , we've rounded up the few GPUs that still make some sense. Read Entire Article",
+    "link": "https://www.techspot.com/bestof/gpu-26-27/",
     "categories": [
       "GPUs"
     ],
     "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.528172"
-  },
-  {
-    "title": "Protect your PC, console, or TV with a CyberPower ST900U UPS for just $99.95, or 17% off",
-    "summary": "Protect your PC, console, or TV with a CyberPower ST900U UPS for just $99.95, or 20% off a complement of 12 outlets available with surge protection",
-    "link": "https://www.tomshardware.com/pc-components/protect-your-pc-console-or-tv-with-a-cyberpower-st900u-ups-for-just-usd99-95-or-17-percent-off-a-complement-of-12-outlets-available-with-surge-protection",
-    "categories": [
-      "Hardware",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.528275"
-  },
-  {
-    "title": "Get a Sony WH-1000 XM5 headset with ANC for only $169.99 aural bliss for your games and movies",
-    "summary": "Get a Sony WH-1000 XM5 headset with ANC for only $169.99 aural bliss for your games and movies",
-    "link": "https://www.tomshardware.com/pc-components/get-a-sony-wh-1000-mx5-headset-with-anc-for-only-usd169-99-aural-bliss-for-your-games-and-movies",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-11-28T17:10:43.528370"
-  },
-  {
-    "title": "VZMORE iX9 Max mini PC review Part 3: Ubuntu 26.04 Linux",
-    "summary": "After checking out the hardware with an unboxing and a teardown of the VZMORE iX9 Max mini PC in the first part of the review, we tested the Intel Core Ultra 9 185H Meteor Lake mini PC on Windows 11 Pro using different V-Boost Pro power modes and compared the results to the very similar GEEKOM IT13 Max model in the second part. We ve now had time to install Ubuntu 26.04.1 and test how well the VZMORE iX9 Max mini PC works under Linux. The review includes a system overview, a Bluetooth fix, benchmarks, WiFi 6 throughput testing, a stress test to evaluate the thermal performance of the cooling solution, and measurements of fan noise and power consumption. Again, we compared the VZMORE iX9 Max to the GEEKOM IT13 Max since both are based on the same motherboard with differences in storage, wireless module, and mechanical design. Ubuntu 26.04 System [...] The post VZMORE iX9 Max mini PC review Part 3: Ubuntu 26.04 Linux appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/11/28/vzmore-ix9-max-mini-pc-review-part-3-ubuntu-26-04-linux/",
-    "categories": [
-      "Hardware",
-      "Tech News"
-    ],
-    "quality_score": 20,
-    "processed_date": "2026-11-28T17:10:43.528693"
-  },
-  {
-    "title": "PCB demand for physical AI soars as on-demand maker CircuitHub expands",
-    "summary": "CircuitHub says it builds and ships PCBs 2x faster than Chinese counterparts",
-    "link": "https://www.fiercesensors.com/sensors-fusion/pcb-demand-physical-ai-soars-demand-maker-circuithub-expands",
-    "categories": [
-      "AI & ML",
-      "Hardware"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-11-28T17:10:43.530000"
-  },
-  {
-    "title": "TSMC's roadmap has most chipmakers staying on 2nm longer, then jumping straight to A14",
-    "summary": "TSMC shared the new figures at its Open Innovation Platform forum in Munich on Tuesday, the first time the event has been held in the city. ComputerBase reports that TSMC's roadmap has most customers moving from N2P to N2U, and only then on to A14. Read Entire Article",
-    "link": "https://www.techspot.com/news/114739-tsmc-roadmap-has-most-chipmakers-staying-2nm-longer.html",
-    "categories": [
-      "Semiconductors",
-      "AI & ML"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-11-28T17:10:43.530135"
-  },
-  {
-    "title": "James Russell, the physicist behind CD and DVD technology, has died at 95",
-    "summary": "Over a career spanning more than 70 years, Russell earned around 70 patents, many of which were later acquired by Optical Recording Corporation and licensed to several major global consumer electronics firms, including Sony and Philips. But the technology he'll be remembered for most is a method of reading digital... Read Entire Article",
-    "link": "https://www.techspot.com/news/114737-james-russell-whose-inventions-laid-groundwork-cds-dvds.html",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.530252"
-  },
-  {
-    "title": "Moore Threads teases gaming GPU with up to 64GB of VRAM and 15x performance gains",
-    "summary": "Moore Threads recently teased its upcoming Lushan GPU, a gaming-focused card designed to significantly increase performance and memory capabilities compared to those of the previous generation. Lushan is expected to be introduced during the MUSA Developer Conference 2026, which is scheduled for December 29 and 30 in Beijing. Read Entire Article",
-    "link": "https://www.techspot.com/news/114734-china-moore-threads-teases-gaming-gpu-up-64gb.html",
-    "categories": [
-      "GPUs",
-      "AI & ML"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-11-28T17:10:43.530370"
-  },
-  {
-    "title": "French teens are driving electric microcars to school, no license required",
-    "summary": "The quadricycle class sits between a moped and a conventional car, and its entry age varies by country. In France and Italy, a driver can start at 14 with a road safety certificate and eight hours of training. The minimum is 15 in Germany and Spain and 16 in the UK. Read Entire Article",
-    "link": "https://www.techspot.com/news/114729-french-teens-driving-electric-microcars-school-no-license.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.530480"
-  },
-  {
-    "title": "Apple, Samsung, and Xiaomi are all planning to sell fewer phones in 2027",
-    "summary": "Jiemian News reported the targets, citing supply chain sources. None of the manufacturers had responded to requests for verification by the time of publication. The figures represent internal targets and could still change, but the overall direction is consistent across nearly all major brands. Read Entire Article",
-    "link": "https://www.techspot.com/news/114732-apple-samsung-xiaomi-all-planning-sell-fewer-phones.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-11-28T17:10:43.530591"
+    "processed_date": "2026-11-29T17:09:38.713226"
   }
 ]
