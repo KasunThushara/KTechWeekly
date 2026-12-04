@@ -1,412 +1,4 @@
 {
-  "https://www.tomshardware.com/tech-industry/data-centers/openai-introduces-program-to-reduce-ai-data-center-energy-demand-during-peak-hours-company-testing-grid-protectors-program-system-in-georgia": {
-    "title": "OpenAI introduces program to reduce AI data center energy demand during peak hours company testing Grid Protectors Program system in Georgia",
-    "fingerprint": "6e5ce0468e28ba0675125c0c5794b6dc",
-    "timestamp": 1793723554.944736,
-    "date": "2026-11-03T16:32:34.944739"
-  },
-  "https://www.tomshardware.com/tech-industry/semiconductors/intel-14a-moves-closer-to-production-as-pdk-0-9-becomes-available-process-design-kit-gives-developers-important-production-milestone-ahead-of-1-0-in-2027": {
-    "title": "Intel 14A moves closer to production as PDK 0.9 becomes available plans to release PDK 1.0 in the first quarter of 2027",
-    "fingerprint": "7359f351fa34af7415e1b462ac0e269a",
-    "timestamp": 1793723554.944858,
-    "date": "2026-11-03T16:32:34.944859"
-  },
-  "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-xai-installs-eight-converted-jet-engines-to-power-mississippi-data-center-permits-allow-25-percent-higher-limit-for-pollutants-concerns-raised-over-carbon-monoxide": {
-    "title": "8 converted jet engines are powering xAI data centers as companies look for new energy sources",
-    "fingerprint": "6d68d1ee4eb8a51645c42b9970781b47",
-    "timestamp": 1793723554.944968,
-    "date": "2026-11-03T16:32:34.944969"
-  },
-  "https://www.tomshardware.com/pc-components/dram/apple-faces-unprecedented-memory-cost-increases-as-ram-prices-continue-to-surge-manufacturing-bill-climbs-by-usd33-billion-rising-component-expenses-threaten-margins-through-the-holiday-quarter-and-into-2027": {
-    "title": "Apple faces unprecedented memory cost increases as RAM prices continue to surge, manufacturing bill climbs by $33 billion",
-    "fingerprint": "fd9b0e870dc82220bcef7464e47b44c2",
-    "timestamp": 1793723554.945125,
-    "date": "2026-11-03T16:32:34.945126"
-  },
-  "https://www.tomshardware.com/peripherals/docking-stations-hubs/hands-on-with-the-dockcase-mount-ling-2-pro-handheld-dock-with-a-built-in-capture-card-and-space-for-up-to-4tb-of-nvme-storage": {
-    "title": "Hands-on with the DockCase Mount Ling 2 Pro",
-    "fingerprint": "8d68188f345e6ba16ef346124366e73a",
-    "timestamp": 1793723554.945229,
-    "date": "2026-11-03T16:32:34.945230"
-  },
-  "https://www.tomshardware.com/3d-printing/bambu-lab-h3c-3d-printer-review": {
-    "title": "Bambu Lab H3C 3D printer review: A nine-tool monster",
-    "fingerprint": "b676bd7435ac97cc2f388fa58bc0f2f5",
-    "timestamp": 1793723554.945324,
-    "date": "2026-11-03T16:32:34.945325"
-  },
-  "https://www.tomshardware.com/tech-industry/data-centers/nvidia-tells-data-center-operators-to-limit-business-from-chinese-customers-with-new-global-restrictions-report-claims-allegedly-restricted-to-49-percent-of-the-total-ensuring-51-percent-are-non-chinese-outfits": {
-    "title": "Nvidia tells data center operators to limit business from Chinese customers with new global restrictions, report claims",
-    "fingerprint": "521a9698c3ba14119bc930593b109a08",
-    "timestamp": 1793723554.945435,
-    "date": "2026-11-03T16:32:34.945435"
-  },
-  "https://www.tomshardware.com/pc-components/ssds/corsair-has-slashed-usd180-off-its-blistering-mp700-se-gen-5-ssd-now-14-cents-per-gb-get-4tb-of-ssd-storage-for-usd579-the-cheapest-drive-on-the-market": {
-    "title": "Corsair has slashed $180 off its blistering MP700 SE Gen 5 SSD",
-    "fingerprint": "95a35f05aa185df319d88431ee731889",
-    "timestamp": 1793723554.945529,
-    "date": "2026-11-03T16:32:34.945530"
-  },
-  "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-reveals-new-gemini-4-carbon-ai-model-narrowly-beating-claude-opus-5-5-frontier-ai-model-is-also-the-least-likely-to-hallucinate-benchmarks-claim": {
-    "title": "Google reveals new Gemini 4 Carbon AI model, narrowly beating Claude Opus 5.5",
-    "fingerprint": "717c29870cf2ec02f918da15043a99d9",
-    "timestamp": 1793723554.945625,
-    "date": "2026-11-03T16:32:34.945626"
-  },
-  "https://www.tomshardware.com/tech-industry/data-centers/china-deploys-worlds-first-800-volt-dc-power-system-for-massive-ai-data-center-seeks-to-quench-power-needs-with-higher-conversion-and-efficiency-inside-a-smaller-footprint": {
-    "title": "China deploys 'world's first' 800-volt DC power system for massive AI data center",
-    "fingerprint": "b61536e6abe122ae789c11878f1230ac",
-    "timestamp": 1793723554.945719,
-    "date": "2026-11-03T16:32:34.945720"
-  },
-  "https://www.tomshardware.com/tech-industry/chinese-survey-ship-loitering-near-undersea-cable-ignores-philippine-demands-to-withdraw-evasive-action-point-to-growing-prc-threats-to-data-lines-in-the-pacific": {
-    "title": "Chinese survey ship loitering near undersea cable ignores Philippine demands to withdraw",
-    "fingerprint": "60b2caa17970471699ef294930e8775a",
-    "timestamp": 1793723554.945824,
-    "date": "2026-11-03T16:32:34.945824"
-  },
-  "https://www.tomshardware.com/video-games/retro-gaming/the-sgbc-is-an-fpga-game-boy-console-that-can-rip-your-cartridges-to-an-sd-card-natively-it-even-has-game-link-cable-support": {
-    "title": "Engineer creates retro FPGA Game Boy console that can rip your cartridges to an SD card natively",
-    "fingerprint": "cd29d37141d4cfc86af00c5739d4bfb9",
-    "timestamp": 1793723554.945922,
-    "date": "2026-11-03T16:32:34.945922"
-  },
-  "https://www.tomshardware.com/monitors/gaming-monitors/snag-this-360hz-qd-oled-gaming-monitor-for-only-usd349-sumptuous-27-inch-display-also-features-an-integrated-wi-fi-antenna": {
-    "title": "Snag this 360Hz QD-OLED gaming monitor for only $349 sumptuous 27-inch display also features an integrated Wi-Fi antenna",
-    "fingerprint": "d8d85d9310fbb449f24f9485d24ee6de",
-    "timestamp": 1793723554.946021,
-    "date": "2026-11-03T16:32:34.946022"
-  },
-  "https://www.tomshardware.com/tech-industry/semiconductors/ai-chip-smugglers-exploit-trade-control-loophole-to-bring-banned-hbm-from-south-korea-into-china-expensive-memory-chips-packaged-with-cheap-unsanctioned-processors-to-become-legal-exports": {
-    "title": "AI chip smugglers exploit trade control loophole to bring banned HBM from South Korea into China",
-    "fingerprint": "54b2a8c56e7f4131acc3b174289be44a",
-    "timestamp": 1793723554.946143,
-    "date": "2026-11-03T16:32:34.946144"
-  },
-  "https://www.tomshardware.com/pc-components/ram/steam-survey-shockwaves-felt-as-proportion-of-32gb-ram-systems-drops-by-more-than-5-percent-the-percentage-of-pc-gamers-with-1tb-total-storage-also-shrunk-by-nearly-5-percent": {
-    "title": "Steam Survey shockwaves felt as proportion of 32GB RAM systems drops by more than 5%",
-    "fingerprint": "8717963a4588c9dd2e0dc939f115259a",
-    "timestamp": 1793723554.946266,
-    "date": "2026-11-03T16:32:34.946267"
-  },
-  "https://www.tomshardware.com/software/windows/developer-manages-to-run-windows-11-26h2-with-just-128mb-of-ram-just-3-1-percent-of-recommended-minimum-stripped-down-installation-can-access-desktop-file-explorer-and-notepad": {
-    "title": "Developer manages to run Windows 11 26H2 with just 128MB of RAM, just 3.1% of recommended minimum",
-    "fingerprint": "31b6dcaa73c25548daa13df8e13839e6",
-    "timestamp": 1793723554.946374,
-    "date": "2026-11-03T16:32:34.946374"
-  },
-  "https://www.tomshardware.com/laptops/gaming-laptops/grab-a-huge-usd1-229-saving-on-this-18-inch-alienware-gaming-laptop-with-an-rtx-5070-area-51-machine-packs-a-24-core-intel-cpu-32gb-ddr5-and-a-1tb-ssd-for-usd2-449-99": {
-    "title": "Grab a huge $1,229 saving on this 18-inch Alienware gaming laptop with an RTX 5070",
-    "fingerprint": "7456df8052949aa20550556090d088ac",
-    "timestamp": 1793723554.946476,
-    "date": "2026-11-03T16:32:34.946477"
-  },
-  "https://www.tomshardware.com/desktops/mini-pcs/amazon-closes-ai-creators-account-after-he-attempts-to-buy-seven-nvidia-dgx-spark-mini-pcs-epic-ceo-tim-sweeney-says-his-regular-orders-were-canceled-before-arrival-after-he-tried-to-buy-two-gpus": {
-    "title": "Creator says Amazon closed his account after he tried to buy seven Nvidia DGX Sparks",
-    "fingerprint": "9bb91d64eb07b25d20d6a8613a345e1d",
-    "timestamp": 1793723554.946574,
-    "date": "2026-11-03T16:32:34.946575"
-  },
-  "https://www.tomshardware.com/tech-industry/data-centers/openai-considers-rebranding-data-centers-to-ai-compute-campuses-as-data-center-backlash-intensifies-company-reportedly-sees-2028-presidential-election-becoming-an-ai-issue": {
-    "title": "OpenAI considers rebranding data centers to 'AI compute campuses\" as data center backlash intensifies",
-    "fingerprint": "5bcdc3f14f3de6c3b959a0cab0e30510",
-    "timestamp": 1793723554.94669,
-    "date": "2026-11-03T16:32:34.946691"
-  },
-  "https://www.cnx-software.com/2026/11/03/nordic-semi-nrf71-wireless-chips-to-deliver-20-times-lower-standby-power-for-battery-operated-wifi-devices/": {
-    "title": "Nordic Semi nRF71 wireless chips to deliver 20 times lower standby power for battery-operated WiFi devices",
-    "fingerprint": "2ea9d7482c3b057e066afd24cecc2d84",
-    "timestamp": 1793723554.947164,
-    "date": "2026-11-03T16:32:34.947165"
-  },
-  "https://www.cnx-software.com/2026/11/03/seeed-studio-4-26-mono-and-7-3-color-e-paper-kits-opendisplay-firmware/": {
-    "title": "Seeed Studio launches 4.26 Mono and 7.3 Color e-Paper kits preloaded with OpenDisplay firmware",
-    "fingerprint": "a3b99b43e167a1aae00722d0371e7048",
-    "timestamp": 1793723554.94734,
-    "date": "2026-11-03T16:32:34.947341"
-  },
-  "https://www.cnx-software.com/2026/11/03/when-will-this-stop-the-raspberry-pi-5-16gb-sbc-now-sells-for-385/": {
-    "title": "When will this stop? The Raspberry Pi 5 16GB SBC now sells for $385",
-    "fingerprint": "49268178f6d0b2d3174a4b89ff1c10f2",
-    "timestamp": 1793723554.947496,
-    "date": "2026-11-03T16:32:34.947497"
-  },
-  "https://www.fiercesensors.com/ai/boston-dynamics-atlas-training-ground-hyundai-plant-offers-real-world-edge": {
-    "title": "Boston Dynamics Atlas training ground at Hyundai plant offers real world edge",
-    "fingerprint": "9a7335f81c20d4137c73007f251ae033",
-    "timestamp": 1793723554.948641,
-    "date": "2026-11-03T16:32:34.948643"
-  },
-  "https://www.techspot.com/trivia/183-wi-fi-meaning/": {
-    "title": "What does \"Wi-Fi\" stand for?",
-    "fingerprint": "f31605fc8167816279b62b21cdefae85",
-    "timestamp": 1793723554.948836,
-    "date": "2026-11-03T16:32:34.948837"
-  },
-  "https://www.techspot.com/news/114425-dating-silicon-valley-now-involves-spreadsheets-ai-analysis.html": {
-    "title": "Dating in Silicon Valley now involves spreadsheets, AI analysis, and $5,000-a-month relationship coaches",
-    "fingerprint": "69b1af24954004482f701b249520462a",
-    "timestamp": 1793723554.949006,
-    "date": "2026-11-03T16:32:34.949007"
-  },
-  "https://www.techspot.com/news/114420-pope-leo-xiv-urges-governments-ban-lethal-ai.html": {
-    "title": "Pope Leo XIV urges governments to ban lethal AI weapons, says tech must be used for common good",
-    "fingerprint": "39d2c17f167b0e39975d4b9cc6998669",
-    "timestamp": 1793723554.949207,
-    "date": "2026-11-03T16:32:34.949208"
-  },
-  "https://www.techspot.com/news/114426-rtx-5000-series-cards-running-out-china-forcing.html": {
-    "title": "Board makers are running out of GeForce RTX 50 GPUs, so distributors are pushing old RTX 3060s instead",
-    "fingerprint": "1d4fc87243ce9180aa0564ec818ce745",
-    "timestamp": 1793723554.949381,
-    "date": "2026-11-03T16:32:34.949382"
-  },
-  "https://www.techspot.com/news/114424-amd-zen-7-grimlock-apus-rdna-5-graphics.html": {
-    "title": "AMD's Zen 7 \"Grimlock\" APUs with RDNA 5+ graphics may not arrive until 2029",
-    "fingerprint": "041386c6c009a9c496659d09bc851e5b",
-    "timestamp": 1793723554.949568,
-    "date": "2026-11-03T16:32:34.949569"
-  },
-  "https://www.techspot.com/news/114429-reddit-tells-australian-court-isnt-social-media-site.html": {
-    "title": "Reddit tells Australian court it isn't a social media site, calls the country's under-16 ban \"ill thought out\" and \"inept\"",
-    "fingerprint": "453f5d841878c1675e91de033952cdaf",
-    "timestamp": 1793723554.949727,
-    "date": "2026-11-03T16:32:34.949728"
-  },
-  "https://www.techspot.com/news/114422-rocky-linux-creator-built-new-not-linux-kernel.html": {
-    "title": "CentOS co-founder creates a Linux-compatible kernel in just 11 days, with AI doing almost all the coding",
-    "fingerprint": "6d048772967acc3eb2f48efbe8be407d",
-    "timestamp": 1793723554.949893,
-    "date": "2026-11-03T16:32:34.949894"
-  },
-  "https://www.techspot.com/news/114428-anthropic-ipo-filing-reveals-17-billion-quarterly-personnel.html": {
-    "title": "Anthropic's IPO filing reveals $1.7 billion quarterly personnel bill, averaging $107,000 per employee monthly",
-    "fingerprint": "c0f0f37f639db12c24b49b6342ba766f",
-    "timestamp": 1793723554.950058,
-    "date": "2026-11-03T16:32:34.950059"
-  },
-  "https://www.techspot.com/news/114419-refrigerator-cyberattack-spreads-many-european-countries-spoiling-food.html": {
-    "title": "Refrigerator cyberattack spreads to many European countries, spoiling food worth thousands",
-    "fingerprint": "37150f6e4a0f4fece175301bef24cadf",
-    "timestamp": 1793723554.950246,
-    "date": "2026-11-03T16:32:34.950247"
-  },
-  "https://www.techspot.com/news/114418-most-users-can-now-upgrade-windows-11-26h2.html": {
-    "title": "Most users can now upgrade to Windows 11 26H2, even from Windows 10",
-    "fingerprint": "fc0022fdeea3246e7248059710f5621a",
-    "timestamp": 1793723554.950418,
-    "date": "2026-11-03T16:32:34.950419"
-  },
-  "https://www.techspot.com/news/114421-22gb-geforce-rtx-2080-ti-mod-fix-problem.html": {
-    "title": "The 22GB GeForce RTX 2080 Ti mod is a fix for a problem most gamers don't have",
-    "fingerprint": "e4bd096173f8b4f575a180600d47d124",
-    "timestamp": 1793723554.950597,
-    "date": "2026-11-03T16:32:34.950599"
-  },
-  "https://www.techspot.com/news/114417-forget-hobby-drones-college-student-builds-491-mph.html": {
-    "title": "Forget hobby drones: College student builds 491 mph jet-powered speed demon",
-    "fingerprint": "6deb0f944feeb2f57ae8c50b165248f0",
-    "timestamp": 1793723554.950759,
-    "date": "2026-11-03T16:32:34.950760"
-  },
-  "https://www.techspot.com/news/114412-nasa-swift-space-telescope-set-crash-back-earth.html": {
-    "title": "NASA's Swift Space Telescope is set to crash back to Earth this week",
-    "fingerprint": "53c1e46134afa02890dfa9ef82e89ade",
-    "timestamp": 1793723554.950922,
-    "date": "2026-11-03T16:32:34.950923"
-  },
-  "https://www.tomshardware.com/pc-components/dram/team-group-ceo-warns-memory-crisis-could-reach-point-where-even-money-cant-buy-goods-will-get-worse-next-year-with-no-downward-trend-in-price-whatsoever": {
-    "title": "Team Group CEO warns memory crisis could reach point where 'even money can't buy goods' will get worse next year, with 'no downward trend in price whatsoever'",
-    "fingerprint": "acf0f3a9849a0f22fbcaf91831d7ea91",
-    "timestamp": 1793810054.347577,
-    "date": "2026-11-04T16:34:14.347581"
-  },
-  "https://www.tomshardware.com/peripherals/gaming-mice/logitech-g-pro-x3-superstrike-review": {
-    "title": "Logitech G Pro X3 Superstrike Review: $200 for the illusion of a click",
-    "fingerprint": "22f2f301fdfaae1f73d95737e09e7e29",
-    "timestamp": 1793810054.347676,
-    "date": "2026-11-04T16:34:14.347676"
-  },
-  "https://www.tomshardware.com/pc-components/thermal-paste/thermal-grizzly-launches-phasesheet-ptm-pro-with-improved-thermal-conductivity-new-thermal-pad-promises-easier-installation-and-better-cooling-performance": {
-    "title": "Thermal Grizzly launches PhaseSheet PTM Pro with improved thermal conductivity new thermal pad promises easier installation and better cooling performance",
-    "fingerprint": "46b98cfd3e4272f7ea2721508970e629",
-    "timestamp": 1793810054.347767,
-    "date": "2026-11-04T16:34:14.347768"
-  },
-  "https://www.tomshardware.com/pc-components/dram/micron-details-ambitious-dram-and-nand-roadmap-3d-nand-high-na-euv-new-materials-and-custom-silicon-makes-a-comeback": {
-    "title": "Micron details ambitious DRAM and NAND roadmap 3D NAND, High-NA EUV, new materials, and custom silicon makes a comeback",
-    "fingerprint": "d3af659c7b8ddf7d5a5be9436a418399",
-    "timestamp": 1793810054.347852,
-    "date": "2026-11-04T16:34:14.347853"
-  },
-  "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-comprehensively-defeated-at-us-midterm-elections-45-measures-put-on-the-ballot-as-americans-overwhelmingly-vote-against-developments": {
-    "title": "AI data centers comprehensively defeated at US midterm elections 45 measures put on the ballot as Americans overwhelmingly vote against developments",
-    "fingerprint": "e76797ad52182cfa7c561fef1a790077",
-    "timestamp": 1793810054.347948,
-    "date": "2026-11-04T16:34:14.347948"
-  },
-  "https://www.tomshardware.com/tech-industry/cryptocurrency/binance-heist-began-with-fake-job-interviews-and-a-malicious-homebrew-download-attackers-used-adulterated-software-and-social-engineering-to-gain-access-to-billions-in-assets": {
-    "title": "Binance heist began with fake job interviews and a malicious Homebrew download",
-    "fingerprint": "a775594dee2beef070b692d637288657",
-    "timestamp": 1793810054.348031,
-    "date": "2026-11-04T16:34:14.348031"
-  },
-  "https://www.tomshardware.com/tech-industry/cyber-security/php-vulnerability-post-mortem-reveals-bug-was-known-two-years-ago-small-team-of-maintainers-knew-of-the-issue-before-it-was-made-public-as-new-php2shell-chained-exploit-ravages-servers": {
-    "title": "PHP vulnerability post-mortem reveals bug was known two years ago Small team of maintainers knew of the issue before it was made public, as new PHP2Shell chained exploit ravages servers",
-    "fingerprint": "d07a43e8db9945dd8a2372bc8ac4cde2",
-    "timestamp": 1793810054.348108,
-    "date": "2026-11-04T16:34:14.348108"
-  },
-  "https://www.tomshardware.com/pc-components/gpus/nvidia-can-only-fulfill-1-percent-of-chinas-massive-usd70-billion-gpu-order-for-ai-chips-report-claims-supply-constraints-choke-export-friendly-rtx-pro-5500-deliveries-despite-huge-demand": {
-    "title": "Nvidia can only fulfill 1% of China s massive $70 billion GPU order for AI chips, report claims supply constraints choke export-friendly RTX Pro 5500 deliveries despite huge demand",
-    "fingerprint": "1d0e5a967e1b762184f60d267696ca3c",
-    "timestamp": 1793810054.34819,
-    "date": "2026-11-04T16:34:14.348190"
-  },
-  "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-project-renders-your-windows-11-desktop-using-the-npu-rather-than-the-gpu-npu-driver-can-only-run-at-2-to-3-hz-targets-30-hz-performance": {
-    "title": "Open source project renders your Windows 11 desktop using the NPU rather than the GPU npu-driver can only run at 2 to 3 Hz, targets 30 Hz performance",
-    "fingerprint": "9aee72e388abd64a0b82429e3cf22366",
-    "timestamp": 1793810054.348267,
-    "date": "2026-11-04T16:34:14.348268"
-  },
-  "https://www.tomshardware.com/networking/cloudflare-engineers-optimize-dns-build-services-for-twice-the-speed-and-85-percent-lower-ram-usage-finer-grained-processes-only-do-work-and-data-movement-thats-needed": {
-    "title": "Cloudflare engineers optimize DNS build services for twice the speed and 85% lower RAM usage",
-    "fingerprint": "9353631385ab84f0d66065fcc4842dce",
-    "timestamp": 1793810054.348336,
-    "date": "2026-11-04T16:34:14.348337"
-  },
-  "https://www.tomshardware.com/monitors/gaming-monitors/upgrade-to-an-oled-display-for-only-usd269-at-walmart-acers-27-inch-nitro-gaming-monitor-has-a-superfast-240hz-refresh-rate-and-crisp-wqhd-resolution": {
-    "title": "Upgrade to an OLED display for only $269 at Walmart Acer's 27-inch Nitro gaming monitor has a superfast 240Hz refresh rate and crisp WQHD resolution",
-    "fingerprint": "7751ce63d46dca513f87a58bb2c5fa13",
-    "timestamp": 1793810054.348411,
-    "date": "2026-11-04T16:34:14.348411"
-  },
-  "https://www.tomshardware.com/desktops/gaming-pcs/save-usd300-on-this-1440p-gaming-pc-with-a-9800x3d-and-rtx-5070-right-now-pre-built-cyberpowerpc-machine-ships-with-32gb-ddr5-and-a-2tb-ssd-for-just-usd2-199-99": {
-    "title": "Save $300 on this 1440p gaming PC with a 9800X3D and RTX 5070 right now",
-    "fingerprint": "e2c6432684eca40f67ca37078b21b2c0",
-    "timestamp": 1793810054.348488,
-    "date": "2026-11-04T16:34:14.348488"
-  },
-  "https://www.tomshardware.com/tech-industry/cyber-security/certified-android-tv-manufacturer-put-unauthorized-backdoor-in-set-top-boxes-google-reveals-oem-sold-access-to-criminal-affiliates-for-1-3-million-devices-used-massive-network-as-botnet-for-ad-fraud-residential-proxy": {
-    "title": "Certified Android TV manufacturer put unauthorized backdoor in 1.3 million set-top boxes, Google reveals",
-    "fingerprint": "e097223e329d27a5f085dfcf5f4e34d6",
-    "timestamp": 1793810054.348563,
-    "date": "2026-11-04T16:34:14.348564"
-  },
-  "https://www.tomshardware.com/tech-industry/drones/us-army-successfully-flies-a-hybrid-electric-drone-with-3d-printed-heavy-fuel-rotary-engine-400v-motor-generator-uses-advanced-engineering-to-ditch-a-bulky-liquid-cooling-system": {
-    "title": "US Army successfully flies a hybrid electric drone with 3D-printed heavy-fuel rotary engine uses advanced engineering to ditch a bulky liquid cooling system",
-    "fingerprint": "f13aa74f20d2020b8a948ba89dc2b698",
-    "timestamp": 1793810054.348636,
-    "date": "2026-11-04T16:34:14.348636"
-  },
-  "https://www.tomshardware.com/software/windows/windows-11-8gb-ram-configurations-get-a-performance-boost-as-ai-demand-keeps-pushing-prices-up-microsoft-says-windows-is-now-20-percent-more-responsive-multitasking-40-percent-faster-on-memory-constrained-machines": {
-    "title": "Windows 11 8GB RAM configurations get a performance boost",
-    "fingerprint": "94b6211e13b04218393d15dce71838c9",
-    "timestamp": 1793810054.348699,
-    "date": "2026-11-04T16:34:14.348700"
-  },
-  "https://www.cnx-software.com/2026/11/04/lattepanda-mu-ultra-review-an-intel-core-ultra-7-256v-ai-compute-module-tested-on-ubuntu-26-04/": {
-    "title": "LattePanda Mu Ultra Review An Intel Core Ultra 7 256V AI Compute Module tested on Ubuntu 26.04",
-    "fingerprint": "cc1ebd5e23ec9b4ddec90ca4f23fc746",
-    "timestamp": 1793810054.349095,
-    "date": "2026-11-04T16:34:14.349095"
-  },
-  "https://www.cnx-software.com/2026/11/04/21-esp32-p4x-and-esp32-c61-full-featured-board-offers-ethernet-wifi-6-rs485-can-bus-mipi-csi-dsi-and-more/": {
-    "title": "$21 ESP32-P4X and ESP32-C61 full-featured board offers Ethernet, WiFi 6, RS485 CAN Bus, MIPI CSI/DSI, and more",
-    "fingerprint": "dcf2a4ad310dedb812f3708c832566e5",
-    "timestamp": 1793810054.349227,
-    "date": "2026-11-04T16:34:14.349228"
-  },
-  "https://www.cnx-software.com/2026/11/04/zotac-zbox-ci471-nano-fanless-mini-pc-features-intel-core-7-350-wifi-7-and-dual-thunderbolt-4/": {
-    "title": "ZOTAC ZBOX CI471 nano fanless mini PC features Intel Core 7 350, WiFi 7, and dual Thunderbolt 4",
-    "fingerprint": "2e3770d792a25da9471de9679deb3483",
-    "timestamp": 1793810054.349354,
-    "date": "2026-11-04T16:34:14.349354"
-  },
-  "https://www.fiercesensors.com/ai/livex-ais-life-size-human-ai-hosts-raise-bar-cx": {
-    "title": "LiveX AI s life-size, human-like AI hosts raise the bar for CX",
-    "fingerprint": "1851d0758bb51d0ea88d9c48c9cc1cc1",
-    "timestamp": 1793810054.350144,
-    "date": "2026-11-04T16:34:14.350146"
-  },
-  "https://www.techspot.com/news/114443-us-export-restrictions-china-threaten-sk-hynix-plans.html": {
-    "title": "US export restrictions on China threaten SK Hynix's plans to build $45 billion worth of chip plants in New York",
-    "fingerprint": "2a9b670a493a71f491220d7c47f508e7",
-    "timestamp": 1793810054.350412,
-    "date": "2026-11-04T16:34:14.350413"
-  },
-  "https://www.techspot.com/downloads/7467-remote-mouse.html": {
-    "title": "Remote Mouse turns your smartphone into a handy PC remote",
-    "fingerprint": "7a3521bfdcbb2ec8cbf7e25a48ec81a9",
-    "timestamp": 1793810054.350536,
-    "date": "2026-11-04T16:34:14.350537"
-  },
-  "https://www.techspot.com/news/114439-microsoft-leaked-ai-pc-roadmap-reveals-where-amd.html": {
-    "title": "Microsoft's AI PC roadmap shows where Ryzen AI 500 and Intel Nova Lake fit into Windows",
-    "fingerprint": "a156aa36b68dbcee1aa6973e1b113c9d",
-    "timestamp": 1793810054.350667,
-    "date": "2026-11-04T16:34:14.350668"
-  },
-  "https://www.techspot.com/news/114437-microsoft-giving-away-25-xbox-games-worth-over.html": {
-    "title": "Microsoft is giving away 25 Xbox games worth over $500 with new Windows PCs and handhelds",
-    "fingerprint": "df85fc08891fe3c7e4e5d615a046a1ab",
-    "timestamp": 1793810054.350803,
-    "date": "2026-11-04T16:34:14.350805"
-  },
-  "https://www.techspot.com/news/114438-apple-wont-merge-macos-ipados-despite-years-making.html": {
-    "title": "Apple says it won't merge macOS and iPadOS, despite years of making them increasingly similar",
-    "fingerprint": "b13212e7c365f67f764ab06db028b119",
-    "timestamp": 1793810054.35096,
-    "date": "2026-11-04T16:34:14.350961"
-  },
-  "https://www.techspot.com/news/114445-six-humanoid-robots-worked-24-hour-shift-convenience.html": {
-    "title": "Six humanoid robots worked a 24-hour shift at a convenience store, but two weren't good enough to keep their jobs",
-    "fingerprint": "92bf8674f48cddb5585f9f4664113821",
-    "timestamp": 1793810054.351061,
-    "date": "2026-11-04T16:34:14.351062"
-  },
-  "https://www.techspot.com/news/114442-microsoft-windows-11-now-20-more-responsive-40.html": {
-    "title": "Microsoft says Windows is now 20% more responsive and 40% faster at multitasking on 8GB PCs",
-    "fingerprint": "f744d9c029087d3ee11a9a73587efa12",
-    "timestamp": 1793810054.351153,
-    "date": "2026-11-04T16:34:14.351154"
-  },
-  "https://www.techspot.com/article/3188-history-video-game-parry/": {
-    "title": "A Brief History of the Video Game Parry",
-    "fingerprint": "f69dc7b4fe1b39fc3040af6d50e90d5e",
-    "timestamp": 1793810054.351223,
-    "date": "2026-11-04T16:34:14.351223"
-  },
-  "https://www.techspot.com/news/114435-bloodborne-reportedly-sold-more-than-250000-copies-2026.html": {
-    "title": "Bloodborne reportedly sold more than 250,000 copies in 2026, 11 years after launch and with no patch since 2015",
-    "fingerprint": "bc85b9f4641a366046305870babb014f",
-    "timestamp": 1793810054.351306,
-    "date": "2026-11-04T16:34:14.351306"
-  },
-  "https://www.techspot.com/news/114433-google-schools-ban-ai-also-lose-search.html": {
-    "title": "Google says schools that ban AI will also lose search",
-    "fingerprint": "9b8b528f13b012085fccf17ee0fb5197",
-    "timestamp": 1793810054.351377,
-    "date": "2026-11-04T16:34:14.351377"
-  },
-  "https://www.techspot.com/news/114423-anthropic-tells-claude-code-stop-recreating-existing-video.html": {
-    "title": "Anthropic tells Claude Code to stop recreating existing video games",
-    "fingerprint": "8ea23c43eb4259afd1e53bd5ad995a6f",
-    "timestamp": 1793810054.351454,
-    "date": "2026-11-04T16:34:14.351455"
-  },
-  "https://www.techspot.com/news/114427-vizio-smart-tvs-appear-ignore-tracking-opt-outs.html": {
-    "title": "Vizio smart TVs are ignoring tracking opt-outs, continue to send data even when sitting idle",
-    "fingerprint": "555b1d5312890a0ed74450769fc41b34",
-    "timestamp": 1793810054.351536,
-    "date": "2026-11-04T16:34:14.351537"
-  },
-  "https://www.techspot.com/news/114431-borderlands-now-100-million-copy-franchise-gearbox-isnt.html": {
-    "title": "Borderlands is now a 100 million-copy franchise, and Gearbox isn't done yet",
-    "fingerprint": "90e1a161cc4dbd360c4f4d4061529ed3",
-    "timestamp": 1793810054.351619,
-    "date": "2026-11-04T16:34:14.351619"
-  },
   "https://www.tomshardware.com/monitors/portable-monitors/uperfect-gr14bu-portable-monitor-review": {
     "title": "UPERFECT GR14BU portable monitor review: A 120 Hz 3K OLED touch display at a killer price",
     "fingerprint": "978cb7e90198c7d4f9f3a7b3df65bfd2",
@@ -5740,5 +5332,311 @@
     "fingerprint": "52751bb598a25024262c92be9912d3b2",
     "timestamp": 1796294308.815348,
     "date": "2026-12-03T10:38:28.815349"
+  },
+  "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo": {
+    "title": "Rockstar submits GTA 6 and previously unseen archive of game s creation to National Library of France on a hard drive",
+    "fingerprint": "ecd06978b9b23eef84e0ef61be6ecdc5",
+    "timestamp": 1796405125.08654,
+    "date": "2026-12-04T17:25:25.086544"
+  },
+  "https://www.tomshardware.com/tech-industry/lego-is-finally-selling-the-smart-brick-alone-for-usd30-including-an-all-in-one-activator-81-piece-set-with-a-smart-brick-and-charger-for-usd40": {
+    "title": "Lego is finally selling the SMART Brick alone for $30",
+    "fingerprint": "ca6e0a9aa05dde147ae3eadca0b525c1",
+    "timestamp": 1796405125.086676,
+    "date": "2026-12-04T17:25:25.086677"
+  },
+  "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered": {
+    "title": "Intel Foundry customers mulling equity investments, CFO reveals",
+    "fingerprint": "bad320b2b772c297b96eed4170297be1",
+    "timestamp": 1796405125.08679,
+    "date": "2026-12-04T17:25:25.086791"
+  },
+  "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market": {
+    "title": "AMD s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
+    "fingerprint": "7417414f5d67c9934afe13b603e0714e",
+    "timestamp": 1796405125.086907,
+    "date": "2026-12-04T17:25:25.086908"
+  },
+  "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned": {
+    "title": "US senators grill Jensen Huang on chip smuggling during brutal hearing",
+    "fingerprint": "ddda8fa35709f5b2bd8529ba07383d92",
+    "timestamp": 1796405125.08701,
+    "date": "2026-12-04T17:25:25.087011"
+  },
+  "https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0": {
+    "title": "Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS",
+    "fingerprint": "53df2801e51101de5f37081577407431",
+    "timestamp": 1796405125.087111,
+    "date": "2026-12-04T17:25:25.087111"
+  },
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more": {
+    "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
+    "fingerprint": "82297dd7a56c5033c06f90e138d7a32a",
+    "timestamp": 1796405125.087223,
+    "date": "2026-12-04T17:25:25.087223"
+  },
+  "https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call": {
+    "title": "UALink adopters drop the technology as Marvell cancels native UALink switches as they say in the networking business, Ethernet always wins says CEO during earnings call",
+    "fingerprint": "f839414dd0b916d14d2bb99e4715228a",
+    "timestamp": 1796405125.087341,
+    "date": "2026-12-04T17:25:25.087341"
+  },
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan": {
+    "title": "Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran",
+    "fingerprint": "add72a1e6994fc80ba83531e2b334bf9",
+    "timestamp": 1796405125.087464,
+    "date": "2026-12-04T17:25:25.087464"
+  },
+  "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit": {
+    "title": "Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck",
+    "fingerprint": "128546b72c40b8018a9ff176517614dc",
+    "timestamp": 1796405125.087585,
+    "date": "2026-12-04T17:25:25.087586"
+  },
+  "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks": {
+    "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China They were trying to do something illegal, says Gregory Meeks",
+    "fingerprint": "54a58f640abbf4ab466397d518aa3e1f",
+    "timestamp": 1796405125.087706,
+    "date": "2026-12-04T17:25:25.087707"
+  },
+  "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027": {
+    "title": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
+    "fingerprint": "407740c918c586c019310efb9645416b",
+    "timestamp": 1796405125.087816,
+    "date": "2026-12-04T17:25:25.087817"
+  },
+  "https://www.tomshardware.com/pc-components/save-usd90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-and-asus-tuf-gaming-motherboard-from-newegg-only-usd578-buys-your-way-into-a-capable-am4-based-rig": {
+    "title": "Save $90 on this 3-item gaming combo with Ryzen 7 5800X3D, 32GB RAM, and Asus TUF Gaming motherboard from Newegg",
+    "fingerprint": "f16443a4849383182de6efb23a6f0e99",
+    "timestamp": 1796405125.087925,
+    "date": "2026-12-04T17:25:25.087925"
+  },
+  "https://www.tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead": {
+    "title": "GameStop s 14,000-item eBay auction of gaming memorabilia reaches $100 million",
+    "fingerprint": "8aed7c4a61152b5fe3ac8de0c5b9f5e7",
+    "timestamp": 1796405125.088025,
+    "date": "2026-12-04T17:25:25.088025"
+  },
+  "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software": {
+    "title": "Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft",
+    "fingerprint": "73ef3882b25ba516c3e2492b1254a104",
+    "timestamp": 1796405125.088126,
+    "date": "2026-12-04T17:25:25.088127"
+  },
+  "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more": {
+    "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
+    "fingerprint": "06681a4b355c1ac6703838071da2a42c",
+    "timestamp": 1796405125.088225,
+    "date": "2026-12-04T17:25:25.088226"
+  },
+  "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income": {
+    "title": "Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm",
+    "fingerprint": "4a6eeda2f38e910e27997cf15a3f18ff",
+    "timestamp": 1796405125.088329,
+    "date": "2026-12-04T17:25:25.088329"
+  },
+  "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms": {
+    "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies",
+    "fingerprint": "bb29e6878e559dbfdc9b335cc69f1dc6",
+    "timestamp": 1796405125.088428,
+    "date": "2026-12-04T17:25:25.088428"
+  },
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls": {
+    "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model",
+    "fingerprint": "df91ec046dab35fa780cfd813ffffbda",
+    "timestamp": 1796405125.088541,
+    "date": "2026-12-04T17:25:25.088542"
+  },
+  "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month": {
+    "title": "China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims",
+    "fingerprint": "c54171f605598077a724a078a4aa22b0",
+    "timestamp": 1796405125.088655,
+    "date": "2026-12-04T17:25:25.088656"
+  },
+  "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court": {
+    "title": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out",
+    "fingerprint": "4dc0cc690200165222cf4b5004b98065",
+    "timestamp": 1796405125.088755,
+    "date": "2026-12-04T17:25:25.088756"
+  },
+  "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd": {
+    "title": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479",
+    "fingerprint": "dfe939071ccc63f99855daff992969e9",
+    "timestamp": 1796405125.088855,
+    "date": "2026-12-04T17:25:25.088856"
+  },
+  "https://www.cnx-software.com/2026/12/05/m5stack-corep4x-an-esp32-p4x-iot-controller-with-a-2-64-inch-touchscreen-ethernet-and-optional-wifi-6/": {
+    "title": "M5Stack CoreP4X An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6",
+    "fingerprint": "b411469fb48405d448efbb0dfa180cfb",
+    "timestamp": 1796405125.089252,
+    "date": "2026-12-04T17:25:25.089253"
+  },
+  "https://www.cnx-software.com/2026/12/04/allwinner-v883-soc-features-five-risc-v-cores-and-a-4-tops-npu-for-industrial-4k-ai-vision-applications/": {
+    "title": "Allwinner V883 SoC features five RISC-V cores and a 4 TOPS NPU for industrial 4K AI vision applications",
+    "fingerprint": "c8d59f4ebe89811d485b9a6bd76d02e3",
+    "timestamp": 1796405125.089421,
+    "date": "2026-12-04T17:25:25.089422"
+  },
+  "https://www.cnx-software.com/2026/12/04/betterspice-an-open-source-circuit-editor-and-simulator-with-mcu-code-support/": {
+    "title": "BetterSPICE An open-source circuit editor and simulator with MCU code support",
+    "fingerprint": "d3e41c1cb19c408f9a1f7fcca374effc",
+    "timestamp": 1796405125.089604,
+    "date": "2026-12-04T17:25:25.089604"
+  },
+  "https://www.cnx-software.com/2026/12/04/cogless-an-open-source-hardware-brushless-esc-based-on-wch-ch32m007-risc-v-motor-control-mcu/": {
+    "title": "Cogless An open-source hardware brushless ESC based on WCH CH32M007 RISC-V motor control MCU",
+    "fingerprint": "74842aa2068710023586a9927bccc96e",
+    "timestamp": 1796405125.089767,
+    "date": "2026-12-04T17:25:25.089767"
+  },
+  "https://www.cnx-software.com/2026/12/03/10-spi2hdmi-module-lets-you-connect-microcontrollers-to-hdmi-monitors-and-tvs/": {
+    "title": "$10 SPI2HDMI module lets you connect microcontroller boards to HDMI monitors and TVs",
+    "fingerprint": "ad9a126507a1a62791271e1a4490f428",
+    "timestamp": 1796405125.089926,
+    "date": "2026-12-04T17:25:25.089926"
+  },
+  "https://www.fiercesensors.com/ai/can-nvidia-really-track-where-its-ai-chips-end-0": {
+    "title": "Can Nvidia really track where its AI chips end up?",
+    "fingerprint": "8e0f930a0d364e8a63d58e239d606df6",
+    "timestamp": 1796405125.09079,
+    "date": "2026-12-04T17:25:25.090791"
+  },
+  "https://www.techspot.com/news/114830-alien-trilogy-definitive-edition-coming-consoles-pc-2027.html": {
+    "title": "Alien Trilogy: Definitive Edition is coming to consoles and PC in 2027",
+    "fingerprint": "3b1a183ac047df492c49bb85485e1dbc",
+    "timestamp": 1796405125.091098,
+    "date": "2026-12-04T17:25:25.091099"
+  },
+  "https://www.techspot.com/news/114822-74-enterprises-have-agentic-ai-production-42-expect.html": {
+    "title": "74% of enterprises have agentic AI in production, and 42% expect to cut headcount because of it",
+    "fingerprint": "a775951ecd37fa703019ed3d6a14137b",
+    "timestamp": 1796405125.091213,
+    "date": "2026-12-04T17:25:25.091213"
+  },
+  "https://www.techspot.com/news/114823-gamestop-auction-14000-gaming-collectibles-reaches-staggering-100.html": {
+    "title": "GameStop's auction of 14,000 gaming collectibles reaches a staggering $100 million",
+    "fingerprint": "13dab7176cd625a99d0ba4ccfbd98241",
+    "timestamp": 1796405125.091331,
+    "date": "2026-12-04T17:25:25.091332"
+  },
+  "https://www.techspot.com/news/114827-japanese-developer-creates-deliberately-vulnerable-website-filled-600.html": {
+    "title": "Japanese developer creates deliberately vulnerable website filled with 600 million AI-generated records to mess with hackers",
+    "fingerprint": "8018e04fa14945832e967e98d9e457c8",
+    "timestamp": 1796405125.09146,
+    "date": "2026-12-04T17:25:25.091461"
+  },
+  "https://www.techspot.com/news/114820-decommissioned-gaia-space-telescope-delivers-most-detailed-map.html": {
+    "title": "Decommissioned Gaia space telescope delivers the most detailed map of the Milky Way yet",
+    "fingerprint": "909fc9ade2c80eb05e56ceca3776b7eb",
+    "timestamp": 1796405125.091601,
+    "date": "2026-12-04T17:25:25.091602"
+  },
+  "https://www.techspot.com/news/114826-ps5-shortage-bad-sony-taking-pre-orders-refurbished.html": {
+    "title": "The PlayStation 5 shortage is so bad that Sony is taking pre-orders for refurbished consoles",
+    "fingerprint": "250551f2b3fe69f4c82e76e1f49207e1",
+    "timestamp": 1796405125.091718,
+    "date": "2026-12-04T17:25:25.091719"
+  },
+  "https://www.techspot.com/bestof/phones-26-27/": {
+    "title": "The Best Phones of 2026, If You Actually Need One",
+    "fingerprint": "f757b831610113dfce09b797927c2cf0",
+    "timestamp": 1796405125.091821,
+    "date": "2026-12-04T17:25:25.091821"
+  },
+  "https://www.techspot.com/news/114814-scientists-enlist-borderlands-3-players-make-new-discoveries.html": {
+    "title": "Scientists enlist Borderlands 3 players to make new discoveries about inflammatory bowel disease",
+    "fingerprint": "33cbcbacfd94fd8aa8613e743e20631e",
+    "timestamp": 1796405125.091955,
+    "date": "2026-12-04T17:25:25.091956"
+  },
+  "https://www.techspot.com/news/114813-windows-11-deprecates-apple-firewire-legacy-usb-drivers.html": {
+    "title": "Windows 11 deprecates Apple FireWire and legacy USB drivers, but here's why you shouldn't worry",
+    "fingerprint": "e3ac31adda83438fee483876de9f7675",
+    "timestamp": 1796405125.092077,
+    "date": "2026-12-04T17:25:25.092077"
+  },
+  "https://www.techspot.com/news/114808-robotaxi-race-heats-up-las-vegas-hyundai-uber.html": {
+    "title": "Robotaxi race heats up in Las Vegas as Hyundai and Uber enter, taking on Waymo and Zoox",
+    "fingerprint": "c7031214fcce6f2a877cd4b059583ca4",
+    "timestamp": 1796405125.092189,
+    "date": "2026-12-04T17:25:25.092189"
+  },
+  "https://www.techspot.com/downloads/7945-backbone-for-desktop.html": {
+    "title": "Backbone takes on Steam Link and Moonlight with free PC game streaming",
+    "fingerprint": "f6edfa2b554dd30a24dacfb2a6a1a89b",
+    "timestamp": 1796405125.092302,
+    "date": "2026-12-04T17:25:25.092302"
+  },
+  "https://www.techspot.com/news/114811-amazon-microsoft-cloud-services-reportedly-headed-dma-gatekeeper.html": {
+    "title": "Amazon and Microsoft's cloud services are reportedly headed for DMA \"gatekeeper\" status in the EU",
+    "fingerprint": "13dbb4c2fa2a40b5a4ee1bc9eb242c0e",
+    "timestamp": 1796405125.092417,
+    "date": "2026-12-04T17:25:25.092417"
+  },
+  "https://www.techspot.com/news/114815-gta-vi-pc-port-efforts-hitting-wall-claude.html": {
+    "title": "GTA VI PC port efforts are hitting a wall: Claude token costs",
+    "fingerprint": "59944634343193aabd583b514548053f",
+    "timestamp": 1796405125.092527,
+    "date": "2026-12-04T17:25:25.092527"
+  },
+  "https://www.techspot.com/products/smartphones/motorola-signature-27.330979/": {
+    "title": "Motorola returns to the flagship phone market with the $1,600 Signature 27",
+    "fingerprint": "1d57f38760fd63dc0277bf62788adf09",
+    "timestamp": 1796405125.092656,
+    "date": "2026-12-04T17:25:25.092657"
+  },
+  "https://www.techspot.com/news/114810-amazon-cracks-down-ai-toys-after-tests-expose.html": {
+    "title": "Amazon cracks down on AI toys after tests expose disturbing chatbot responses",
+    "fingerprint": "f33d02890ce7a71eaeb7736f6bdb8af7",
+    "timestamp": 1796405125.092775,
+    "date": "2026-12-04T17:25:25.092775"
+  },
+  "https://www.techspot.com/downloads/7901-openclaw.html": {
+    "title": "OpenClaw update makes AI agents faster and more token-efficient",
+    "fingerprint": "a8b861a7f3d06d48170e788c75610f98",
+    "timestamp": 1796405125.092886,
+    "date": "2026-12-04T17:25:25.092887"
+  },
+  "https://www.techspot.com/news/114800-keychron-takes-aim-logitech-superstrike-own-analog-gaming.html": {
+    "title": "Keychron takes aim at Logitech's Superstrike with its own analog gaming mouse",
+    "fingerprint": "46ba193ea4e5d3e5ee008d1c61bf1da4",
+    "timestamp": 1796405125.092999,
+    "date": "2026-12-04T17:25:25.092999"
+  },
+  "https://www.techspot.com/news/114803-bezos-unveils-free-trillion-parameter-ai-model-show.html": {
+    "title": "Bezos unveils a free trillion-parameter AI model to show off Amazon's chips",
+    "fingerprint": "e5d2528e85bd56d66b7b16a11b290512",
+    "timestamp": 1796405125.093113,
+    "date": "2026-12-04T17:25:25.093113"
+  },
+  "https://www.techspot.com/news/114802-jvc-new-8k-laser-projector-pushes-brightness-longevity.html": {
+    "title": "JVC's new 8K laser projector pushes brightness and longevity to new highs",
+    "fingerprint": "a405008f8458770d3b97255f62a4a3c4",
+    "timestamp": 1796405125.093227,
+    "date": "2026-12-04T17:25:25.093228"
+  },
+  "https://www.techspot.com/news/114809-uk-wants-punish-hospitals-schools-councils-pay-ransomware.html": {
+    "title": "The UK will penalize hospitals, schools, and councils that pay ransomware gangs",
+    "fingerprint": "fbe59f8ecd1e4eb9d4d99cb89ea5de1d",
+    "timestamp": 1796405125.093331,
+    "date": "2026-12-04T17:25:25.093332"
+  },
+  "https://www.techspot.com/news/114805-flock-cutting-more-than-quarter-workforce-after-year.html": {
+    "title": "Flock is cutting over a quarter of its workforce after a year of controversy",
+    "fingerprint": "ff3eddef6dc56df9a3932fffa02d71d9",
+    "timestamp": 1796405125.093431,
+    "date": "2026-12-04T17:25:25.093432"
+  },
+  "https://www.techspot.com/news/114807-tech-giants-nsa-urge-encryption-overhaul-following-undisclosed.html": {
+    "title": "Tech giants and NSA warn that AI advances could expose weaknesses in current encryption",
+    "fingerprint": "f3d6b10920a4f6678933134f7ef00f17",
+    "timestamp": 1796405125.093548,
+    "date": "2026-12-04T17:25:25.093549"
+  },
+  "https://www.techspot.com/news/114804-intel-flagship-nova-lake-desktop-cpus-could-pack.html": {
+    "title": "Intel's flagship Nova Lake desktop CPUs could pack up to 52 cores and 288 MB of cache",
+    "fingerprint": "f42f18e696333c3bc69073a11a719ccd",
+    "timestamp": 1796405125.093679,
+    "date": "2026-12-04T17:25:25.093680"
   }
 }
