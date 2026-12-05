@@ -1,542 +1,193 @@
 [
   {
-    "title": "Rockstar submits GTA 6 and previously unseen archive of game s creation to National Library of France on a hard drive",
-    "summary": "Rockstar donated a hard drive containing the documentation of how it built GTA VI over eight years, including design files and unreleased working versions of the game.",
-    "link": "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo",
+    "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
+    "summary": "The Corsair TC80 Gaming Chair is a budget-friendly option that prioritizes comfort over features.",
+    "link": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
     "categories": [
       "AI & ML",
-      "Tech News"
+      "Hardware"
     ],
-    "quality_score": 10,
-    "processed_date": "2026-12-04T17:25:25.086548"
+    "quality_score": 5,
+    "processed_date": "2026-12-05T17:29:46.064532"
   },
   {
-    "title": "Lego is finally selling the SMART Brick alone for $30",
-    "summary": "The LEGO SMART Brick you previously only get through dedicated sets is available as a standalone product next year.",
-    "link": "https://www.tomshardware.com/tech-industry/lego-is-finally-selling-the-smart-brick-alone-for-usd30-including-an-all-in-one-activator-81-piece-set-with-a-smart-brick-and-charger-for-usd40",
+    "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
+    "summary": "The HP HyperX Omen 15 combines a 16-core Ryzen 9 processor, RTX 5070 graphics, and an 180 Hz 2.5K display to deliver a compelling gaming experience.",
+    "link": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+    "categories": [
+      "GPUs",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-05T17:29:46.064606"
+  },
+  {
+    "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
+    "summary": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition, adding support for modern storage, audio, and input devices to the old OSes.",
+    "link": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
     "categories": [
       "AI & ML",
-      "Tech News"
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-05T17:29:46.064676"
+  },
+  {
+    "title": "China s scientific satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
+    "summary": "Beijing claims that the Shiyan-33 is for \"scientific experiments related to space environment exploration.\"",
+    "link": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
+    "categories": [
+      "Tech News",
+      "AI & ML"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-05T17:29:46.064743"
+  },
+  {
+    "title": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
+    "summary": "The AI tool used audio spectrography and NVH analysis to determine what's wrong with the car.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-05T17:29:46.064809"
+  },
+  {
+    "title": "Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories",
+    "summary": "With Tom's Hardware Premium, we don't simply offer ad-free reading across the entire website, but you can also feast upon our wealth of bonus stories ranging from exclusive local AI benchmarking and faceoffs to news analysis from the biggest topics of the week, which we've rounded up for you right here.",
+    "link": "https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic",
+    "categories": [
+      "Hardware",
+      "AI & ML"
+    ],
+    "quality_score": 15,
+    "processed_date": "2026-12-05T17:29:46.064877"
+  },
+  {
+    "title": "Pipeline feeding xAI s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
+    "summary": "The pipeline feeding xAI's Colossus 2 data center vented 219 tonnes of natural gas to the atmosphere, as loss of air pressure in safety systems triggered emergency discharge",
+    "link": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-05T17:29:46.064940"
+  },
+  {
+    "title": "Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather",
+    "summary": "Russian overclocker ilyakuz33 pushed their Ryzen 5 5600 to 5.3 GHz by setting the machine inside a kiddie pool sitting on a balcony in -8.5C weather.",
+    "link": "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-05T17:29:46.065007"
+  },
+  {
+    "title": "Intel s Nova Lake processors will not require new CPU cooler",
+    "summary": "Intel's next-generation chips will require a new motherboard, but manufacturers are confirming that existing LGA 1851-compatible coolers will support Nova Lake.",
+    "link": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
+    "categories": [
+      "Hardware",
+      "Semiconductors"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-05T17:29:46.065064"
+  },
+  {
+    "title": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
+    "summary": "Sogen Handa said that they built the website as a form of social activism.",
+    "link": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
+    "categories": [
+      "AI & ML"
     ],
     "quality_score": 0,
-    "processed_date": "2026-12-04T17:25:25.086679"
+    "processed_date": "2026-12-05T17:29:46.065125"
   },
   {
-    "title": "Intel Foundry customers mulling equity investments, CFO reveals",
-    "summary": "Intel is set to tangibly increase CapEx spending on new production capacity as some customers are mulling to make equity investments in the company to secure production capacity in the future.",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
+    "title": "Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers",
+    "summary": "The Kioxia CD9P-R 7.68TB E3.S data center SSD beats its rated speeds and holds a steady write rate, though sequential writes cap near 7.2 GB/s.",
+    "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
     "categories": [
-      "Semiconductors"
+      "Hardware",
+      "Tech News"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.086793"
+    "quality_score": 15,
+    "processed_date": "2026-12-05T17:29:46.065182"
   },
   {
-    "title": "AMD s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
-    "summary": "As Valve struggles to stock its Steam Deck due to ongoing supply chain problems, AMD has rereleased its APU as the Ryzen 5 7525U for budget laptops.",
-    "link": "https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market",
+    "title": "Gigabyte MO32U24 4K OLED gaming monitor review: Impressive color, brightness, speed, and value",
+    "summary": "The Gigabyte MO32U24 delivers speed, color, brightness and value in equal measure. It s a 32-inch QD-OLED with 4K resolution, 240 Hz, Adaptive-Sync, HDR10, DisplayHDR 500 and wide gamut color.",
+    "link": "https://www.tomshardware.com/monitors/gaming-monitors/gigabyte-mo32u24-32-inch-4k-oled-gaming-monitor-review",
     "categories": [
       "Hardware",
       "GPUs"
     ],
     "quality_score": 10,
-    "processed_date": "2026-12-04T17:25:25.086910"
+    "processed_date": "2026-12-05T17:29:46.065243"
   },
   {
-    "title": "US senators grill Jensen Huang on chip smuggling during brutal hearing",
-    "summary": "Jensen Huang stood in front of the U.S. Senate Banking committee as they investigated the allegations of chip smuggling into China.",
-    "link": "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned",
-    "categories": [
-      "Semiconductors"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.087012"
-  },
-  {
-    "title": "Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS",
-    "summary": "Where large enterprise SSD roadmaps stand on capacity and speed, from the NAND makers to DapuStor, Phison and FADU, date by date.",
-    "link": "https://www.tomshardware.com/pc-components/ssds/enterprise-ssd-roadmaps-examined-245tb-drives-shipping-now-512tb-dated-for-2027-and-the-race-to-100-million-iops-rests-on-pcie-7-0",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.087113"
-  },
-  {
-    "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
-    "summary": "A YouTuber has added AI agents to his 1994 Jeep Cherokee, originally using it to pass an emissions test; it now can control the entire vehicle.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
-    "categories": [
-      "AI & ML",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.087225"
-  },
-  {
-    "title": "UALink adopters drop the technology as Marvell cancels native UALink switches as they say in the networking business, Ethernet always wins says CEO during earnings call",
-    "summary": "Marvell abandons development of native UALink switches, set to focus on UALink-over-Ethernet, Ethernet for scale-up Networking, other Ethernet-based solutions for scale-up connectivity.",
-    "link": "https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call",
-    "categories": [
-      "Semiconductors"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-04T17:25:25.087343"
-  },
-  {
-    "title": "Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran",
-    "summary": "Chinese satellite company trains AI on Nvidia GPUs, then sells satellite images to Iran's Revolutionary Guard.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan",
-    "categories": [
-      "GPUs",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.087469"
-  },
-  {
-    "title": "Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck",
-    "summary": "Modder finally overclock his RTX 3050 after three years with Claude's help automating testing and data collection proved invaluable in locating hidden power limit",
-    "link": "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit",
-    "categories": [
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.087588"
-  },
-  {
-    "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China They were trying to do something illegal, says Gregory Meeks",
-    "summary": "Democrat Gregory Meeks questions how the U.S. government circumvented the law to get fees from AI accelerators sold to China as Nvidia donated $25 billion to Trump's White House ballroom project, participated in development of new export rules.",
-    "link": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
+    "title": "AMD is finally talking about DLSS 5-like neural rendering, just as Microsoft makes it easier to build for every GPU",
+    "summary": "AMD's Jack Huynh only briefly mentioned the company's ongoing work on neural rendering during a chat with Geoff Keighley previewing next week's Game Awards, but timing the statement with the launch of Shader Model 6.10 likely isn't a coincidence. Read Entire Article",
+    "link": "https://www.techspot.com/news/114835-amd-finally-talking-about-dlss-5-like-neural.html",
     "categories": [
       "GPUs",
       "AI & ML"
     ],
     "quality_score": 10,
-    "processed_date": "2026-12-04T17:25:25.087709"
+    "processed_date": "2026-12-05T17:29:46.066477"
   },
   {
-    "title": "Cloudflare accelerates full shift to post-quantum encryption amid AI-driven cracking fears TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
-    "summary": "Cloudflare moves up second half of shift to post-quantum encryption TLS certificates to be replaced with quantum-safe Merkle Tree Certificates in 2027",
-    "link": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027",
+    "title": "US banks are reportedly sending your Social Security number to social media sites before you hit submit",
+    "summary": "An investigation by cybersecurity researchers Sam Jadali and Subham Chatterjee uncovered the issue after monitoring network traffic from several financial institutions for more than two months. Eight US financial institutions were reportedly involved, but only one removed the offending code from its website after being contacted by the researchers. Read Entire Article",
+    "link": "https://www.techspot.com/news/114834-us-banks-reportedly-sending-social-security-number-social.html",
     "categories": [
-      "AI & ML"
+      "Tech News"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.087818"
+    "quality_score": 10,
+    "processed_date": "2026-12-05T17:29:46.066589"
   },
   {
-    "title": "Save $90 on this 3-item gaming combo with Ryzen 7 5800X3D, 32GB RAM, and Asus TUF Gaming motherboard from Newegg",
-    "summary": "This AM4-based combo is still plenty potent and a lot easier on the wallet. Save $90 on this potent AM4-based combo with a Ryzen 7 5800X3D, 32GB of Geil RAM, and an Asus motherboard for only $578.",
-    "link": "https://www.tomshardware.com/pc-components/save-usd90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-and-asus-tuf-gaming-motherboard-from-newegg-only-usd578-buys-your-way-into-a-capable-am4-based-rig",
-    "categories": [
-      "Hardware",
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.087927"
-  },
-  {
-    "title": "GameStop s 14,000-item eBay auction of gaming memorabilia reaches $100 million",
-    "summary": "GameStop is auctioning off the Game Informer Vault, an archive of 14,000 items from video gaming history and culture built by previous staff from the magazine it used to own.",
-    "link": "https://www.tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead",
-    "categories": [
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.088027"
-  },
-  {
-    "title": "Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft",
-    "summary": "Microsoft has updated its Release Health pages to inform users that updates delivered to Windows 11 since October can clash with older software that uses a CD/DVD burning driver from Sonic Solutions.",
-    "link": "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software",
+    "title": "Families who can't sleep near a New Jersey data center are now suing Microsoft",
+    "summary": "Homeowners Jason Hernandez, Amber Ayrer, and Sharon Freeman filed the proposed class action in federal court on Wednesday. Two earlier noise suits only went after campus owner DataOne. This one also names Microsoft and Nebius, the Dutch cloud provider that sells it the site's computing power. Read Entire Article",
+    "link": "https://www.techspot.com/news/114837-families-who-cant-sleep-near-new-jersey-data.html",
     "categories": [
       "Tech News"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.088128"
+    "processed_date": "2026-12-05T17:29:46.066687"
   },
   {
-    "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
-    "summary": "The House Select Committee on China accuses Nvidia of systematic negligence of U.S. national security concerns.",
-    "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+    "title": "NAND shortages are making Switch 2 game cards up to twice as costly as a game-key card",
+    "summary": "Kirby and the World Beyond is the first fully Nintendo-published game to use a game-key card, which only unlocks a digital download, and the physical version costs a $10 premium. Nintendo offered few details about the move, but the reason may be that the memory used in fully physical Switch... Read Entire Article",
+    "link": "https://www.techspot.com/news/114831-nand-shortages-making-switch-2-game-cards-up.html",
     "categories": [
-      "AI & ML",
-      "GPUs"
+      "AI & ML"
     ],
-    "quality_score": 0,
-    "processed_date": "2026-12-04T17:25:25.088227"
+    "quality_score": 5,
+    "processed_date": "2026-12-05T17:29:46.066783"
   },
   {
-    "title": "Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm",
-    "summary": "A British Columbia homeowner was thrown in jail for a day as a dozen Canadian Mounties uncovered a North Korean laptop farm at their property.",
-    "link": "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income",
+    "title": "Recent Windows 11 updates are sending PCs into boot loops, but Microsoft may not be responsible",
+    "summary": "According to Microsoft's updated Release Health Dashboard, some PCs running older versions of the PxHlpa64.sys driver fail to boot into Windows after installing the KB5127936 preview update, which rolled out for Windows 11 on October 28. Later updates, including KB5132061, are also reportedly being investigated for potentially contributing to boot... Read Entire Article",
+    "link": "https://www.techspot.com/news/114828-recent-windows-11-updates-sending-pcs-boot-loops.html",
+    "categories": [
+      "Hardware",
+      "Tech News"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-05T17:29:46.066888"
+  },
+  {
+    "title": "Nikon's new Z70 camera packs a 41MP APS-C sensor and can shoot at up to 120 FPS",
+    "summary": "Nikon said its Z70 camera will deliver the highest resolution and performance in the APS-C class to date. The new mirrorless model is no Z9, but it packs the same EXPEED 7 image processor found in the full-frame camera. Its back-illuminated CMOS sensor has a native resolution of 41 megapixels,... Read Entire Article",
+    "link": "https://www.techspot.com/news/114829-nikon-new-z70-camera-packs-41mp-aps-c.html",
     "categories": [
       "AI & ML",
       "Hardware"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.088331"
-  },
-  {
-    "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies",
-    "summary": "Cries of encryption-devouring AI wolves that turned out to be sheep a retrospective on the Anthropic paper that was rumored to break RSA",
-    "link": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.088430"
-  },
-  {
-    "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model",
-    "summary": "Nvidia made a number of open-model announcements at GTC Washington, including launching its own high-end Nemotron 4 and a new Nemotron 3.5 decision model. This comes in the wake of America shutting down routes to smuggle GPUs to China, and a subsequent fall in the rental prices of cloud-based GPUs in Asia.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
-    "categories": [
-      "AI & ML",
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.088543"
-  },
-  {
-    "title": "China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims",
-    "summary": "China recently tested a kinetic weapon system in space, according to insiders talking to news media.",
-    "link": "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month",
-    "categories": [
-      "AI & ML",
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.088657"
-  },
-  {
-    "title": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out",
-    "summary": "Epic Games has successfully tested EAC for Linux v2 and Fortnite on Bazzite, CachyOS, Fedora, Omarchy, and Ubuntu.",
-    "link": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.088760"
-  },
-  {
-    "title": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479",
-    "summary": "Pick up this impressive CyberPowerPC 4K gaming PC with an RTX 5070 Ti for just $2,479.99.",
-    "link": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
-    "categories": [
-      "GPUs",
-      "Hardware"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-04T17:25:25.088857"
-  },
-  {
-    "title": "M5Stack CoreP4X An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6",
-    "summary": "M5Stack has introduced the CoreP4X, an ESP32-P4X IoT controller with a 2.64-inch capacitive touchscreen, 10/100Mbps Ethernet, 16MB flash, and 32MB PSRAM. The device is built around the Stamp-P4X module and supports optional 2.4GHz WiFi 6 connectivity through an ESP32-C6 expansion module. The controller also includes two MEMS microphones with acoustic echo cancellation (AEC) support, a 1W speaker, a 6-axis IMU, an RTC, IR transmission and reception, and a microSD card slot. Expansion interfaces include three USB ports, a 30-pin M5-Bus connector, a Grove port, a two-lane MIPI CSI camera interface, and a connector for PoE expansion, making it suitable for smart home control panels, voice interaction terminals, and industrial HMI applications. M5Stack CoreP4X specifications: Core module Stamp-P4X SoC Espressif Systems ESP32-P4NRW32X CPU Dual-core 32-bit RISC-V high-performance processor @ 400 MHz Single-core RISC-V low-power processor @ 40 MHz Memory 32MB PSRAM Storage 16MB flash MicroSD card slot Display [...] The post M5Stack CoreP4X An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6 appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/05/m5stack-corep4x-an-esp32-p4x-iot-controller-with-a-2-64-inch-touchscreen-ethernet-and-optional-wifi-6/",
-    "categories": [
-      "Hardware",
-      "Semiconductors"
-    ],
-    "quality_score": 15,
-    "processed_date": "2026-12-04T17:25:25.089255"
-  },
-  {
-    "title": "Allwinner V883 SoC features five RISC-V cores and a 4 TOPS NPU for industrial 4K AI vision applications",
-    "summary": "Allwinner V883 is an industrial vision SoC comprised of five RISC-V cores (four 64-bit application cores at 1.8GHz, one MCU core at 600 MHz). It supports up to 4K video encoding and decoding, and features a 4 TOPS NPU. The company says the V883 can be integrated into solutions connecting to up to sixteen HD cameras and two HD displays. Target applications include handheld cameras, dash cams, AI livestreaming cameras, multi-channel edge detection devices, and machine control. Allwinner V883 specifications: CPU Quad-Core RISC-V XuanTie C907, up to 1.8GHz MCU RISC-V XuanTie E907, up to 600MHz VPU Video Encoder H.265 4K @ 75fps; H.264 4K @ 40fps; JPEG 4K @ 60fps Video Decoder H.265 4K @ 60fps; H.264 4K @ 30fps; JPEG 4K @ 30fps ISP 4K @ 30fps AI-ISP Multi-spectral fusion EIS 1x 4K @ 60fps or 2x 4K @ 30fps PDAF (phase-detect autofocus) up [...] The post Allwinner V883 SoC features five RISC-V cores and a 4 TOPS NPU for industrial 4K AI vision applications appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/04/allwinner-v883-soc-features-five-risc-v-cores-and-a-4-tops-npu-for-industrial-4k-ai-vision-applications/",
-    "categories": [
-      "Hardware",
-      "AI & ML"
-    ],
     "quality_score": 10,
-    "processed_date": "2026-12-04T17:25:25.089423"
-  },
-  {
-    "title": "BetterSPICE An open-source circuit editor and simulator with MCU code support",
-    "summary": "BetterSPICE is an open-source circuit simulator working natively on Windows, Linux, and macOS, and a web-based version is also available. The way it works is that you build the circuit in the drag-and-drop user interface, write the code for the microcontroller (if any), and run the firmware inside the circuit against the real pin voltages for GPIO, ADC, DAC, PWM, timers, UART, I2C, SPI, and CAN Bus. The circuit runs live while you draw with wires colored by voltage, current moving through the parts, and the developer, Arwid Vasilev, says it s fast enough to keep a 578-part board running live. BetterSPICE highlights: Circuit schematic editor Create and edit circuits using components, wires, hierarchical sheets, and interactive controls Import schematics from KiCad, LTspice, EasyEDA Pro, Altium, and Multisim. Live simulation Watch voltages, currents, and waveforms change in real time as you draw or modify a circuit. Adjust component values and [...] The post BetterSPICE An open-source circuit editor and simulator with MCU code support appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/04/betterspice-an-open-source-circuit-editor-and-simulator-with-mcu-code-support/",
-    "categories": [
-      "Hardware",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.089606"
-  },
-  {
-    "title": "Cogless An open-source hardware brushless ESC based on WCH CH32M007 RISC-V motor control MCU",
-    "summary": "Cogless is an open-source hardware brushless ESC (Electronic Speed Controller) built around the WCH CH32M007 RISC-V motor control MCU, which integrates a three-phase 48 V gate pre-driver, a current amplifier, and comparators wired to the PWM timer s break input, so everything is controlled through one chip. The board also features six MOSFETs and a few passives on a 45 x 40 mm, 4-layer board that can be powered by a 2S to 4S LiPo battery. It was designed to offer an open-source alternative to closed firmware and mostly undocumented hobby ESCs. Cogless specifications: MCU WCH CH32M007G8R6 (note: the WCH website would only load after I enabled the VPN (US) feature in Firefox) CPU QingKe RISC-V core at 48 MHz Memory 8KB SRAM Storage 65 KB flash Package QSOP28 Power stage 6x Alpha & Omega Semiconductor AOD514 MOSFETs (30 V, 46 A, 5.9 mOhm) Current [...] The post Cogless An open-source hardware brushless ESC based on WCH CH32M007 RISC-V motor control MCU appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/04/cogless-an-open-source-hardware-brushless-esc-based-on-wch-ch32m007-risc-v-motor-control-mcu/",
-    "categories": [
-      "Hardware",
-      "Semiconductors"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-04T17:25:25.089769"
-  },
-  {
-    "title": "$10 SPI2HDMI module lets you connect microcontroller boards to HDMI monitors and TVs",
-    "summary": "Sipeed s SPI2HDMI is a tiny GOWIN GW1NSR FPGA module that allows any microcontroller with SPI to connect to an HDMI monitor or TV for under $10. The SPI part is compatible with the ILI9341 display controller commands, so you can use your existing SPI driver implementation, and the HDMI part supports up to 720p. Performance should be decent as everything is handled by the small FPGA. Sipeed SPI2HDMI specifications: FPGA Gowin GW1NSR-LV4C as found in the Sipeed Tang Nano 4K board 4608 logical units (LUTs) 3456 registers 16 multiplier parameters 180Kbit block SRAM, 64Mbit PSRAM (used for the framebuffer in this board) 2x PLL Up to 44x user I/O Arm Cortex-M3 hard processor Video and audio output HDMI up to 640 480 @ 60 Hz or 1280 720 @ 30 Hz Color depth RGB565, 256 colors, grey, and monochrome Integer pixel zoom Audio 48 kHz 16-bit mono Host interface [...] The post $10 SPI2HDMI module lets you connect microcontroller boards to HDMI monitors and TVs appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/03/10-spi2hdmi-module-lets-you-connect-microcontrollers-to-hdmi-monitors-and-tvs/",
-    "categories": [
-      "Hardware",
-      "Semiconductors"
-    ],
-    "quality_score": 15,
-    "processed_date": "2026-12-04T17:25:25.089928"
-  },
-  {
-    "title": "Can Nvidia really track where its AI chips end up?",
-    "summary": "Nvidia's Fleet Intelligence can monitor and verify GPUs, but it isn't a GPS tracker or kill switch, and the complex chip supply chain leaves plenty of room for diversion.",
-    "link": "https://www.fiercesensors.com/ai/can-nvidia-really-track-where-its-ai-chips-end-0",
-    "categories": [
-      "GPUs",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.090794"
-  },
-  {
-    "title": "Alien Trilogy: Definitive Edition is coming to consoles and PC in 2027",
-    "summary": "Alien Trilogy was developed by Probe Entertainment, published by Acclaim Entertainment, and launched on the Sony PlayStation, Sega Saturn, and MS-DOS way back in 1996. It is based on the first three movies in the franchise, and the remaster will be no different. Read Entire Article",
-    "link": "https://www.techspot.com/news/114830-alien-trilogy-definitive-edition-coming-consoles-pc-2027.html",
-    "categories": [
-      "Hardware",
-      "AI & ML"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-04T17:25:25.091101"
-  },
-  {
-    "title": "74% of enterprises have agentic AI in production, and 42% expect to cut headcount because of it",
-    "summary": "For all the talk about the potential impact of agentic AI over the last year or so, there have been some legitimate questions about how much of that potential is actually being realized. As it turns out, quite a bit. However, some of the more challenging implications of agentic AI... Read Entire Article",
-    "link": "https://www.techspot.com/news/114822-74-enterprises-have-agentic-ai-production-42-expect.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.091215"
-  },
-  {
-    "title": "GameStop's auction of 14,000 gaming collectibles reaches a staggering $100 million",
-    "summary": "In an X post, GameStop revealed that the vault includes a wide range of rare games and several generations of consoles, including Atari, PlayStation 5, NES, and Nintendo Switch. The collection also includes controllers, accessories, statues, promotional materials, posters, strategy guides, and a host of other collectibles that are highly... Read Entire Article",
-    "link": "https://www.techspot.com/news/114823-gamestop-auction-14000-gaming-collectibles-reaches-staggering-100.html",
-    "categories": [
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.091333"
-  },
-  {
-    "title": "Japanese developer creates deliberately vulnerable website filled with 600 million AI-generated records to mess with hackers",
-    "summary": "The WordPress website created by Japanese artist Sogen Handa includes security vulnerabilities to entice hackers into seeking unauthorized access. There's even a live map that displays incoming connections and attempted attacks, letting viewers see the action in real time. Read Entire Article",
-    "link": "https://www.techspot.com/news/114827-japanese-developer-creates-deliberately-vulnerable-website-filled-600.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.091462"
-  },
-  {
-    "title": "Decommissioned Gaia space telescope delivers the most detailed map of the Milky Way yet",
-    "summary": "More than a year after being decommissioned and placed in its final heliocentric orbit, the Gaia space telescope is providing astronomers with an unprecedentedly detailed map of the Milky Way. ESA's Gaia mission collected precise astrometric data for more than 10 years, and yesterday's release is just one part of... Read Entire Article",
-    "link": "https://www.techspot.com/news/114820-decommissioned-gaia-space-telescope-delivers-most-detailed-map.html",
-    "categories": [
-      "AI & ML",
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.091604"
-  },
-  {
-    "title": "The PlayStation 5 shortage is so bad that Sony is taking pre-orders for refurbished consoles",
-    "summary": "Sony's PlayStation store lists both the PS5 and PS5 Pro as currently unavailable. If you want to buy a console from the site the only options are the two refurbished PS5 Slim models, which are available to pre-order as part of a bundle with a DualSense controller. Read Entire Article",
-    "link": "https://www.techspot.com/news/114826-ps5-shortage-bad-sony-taking-pre-orders-refurbished.html",
-    "categories": [
-      "AI & ML",
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.091721"
-  },
-  {
-    "title": "The Best Phones of 2026, If You Actually Need One",
-    "summary": "Phones are getting more expensive, but they're also lasting longer. If you're ready for an upgrade, we've rounded up the smartphones worth buying today, from $200 bargains to cutting-edge foldables. Read Entire Article",
-    "link": "https://www.techspot.com/bestof/phones-26-27/",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.091823"
-  },
-  {
-    "title": "Scientists enlist Borderlands 3 players to make new discoveries about inflammatory bowel disease",
-    "summary": "Researchers from the University of California San Diego and McGill University identified two potential culprits behind inflammatory bowel disease (IBD) by harnessing the collective brainpower of Borderlands players through the Borderlands Science program. The scientists used data collected during online gaming sessions to train an AI model, which was then... Read Entire Article",
-    "link": "https://www.techspot.com/news/114814-scientists-enlist-borderlands-3-players-make-new-discoveries.html",
-    "categories": [
-      "AI & ML",
-      "GPUs"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-04T17:25:25.091957"
-  },
-  {
-    "title": "Windows 11 deprecates Apple FireWire and legacy USB drivers, but here's why you shouldn't worry",
-    "summary": "According to an official Microsoft document, the full list of USB driver stacks deprecated this week includes the Type-C Port Controller Interface class extension (UcmTcpciCx.sys), the ChipIdea USB function controller driver (UfxChipidea.sys), legacy USB host controller drivers (EHCI, OHCI, and UHCI), and Serial Framework Extension version 1 (SerCx). Read Entire Article",
-    "link": "https://www.techspot.com/news/114813-windows-11-deprecates-apple-firewire-legacy-usb-drivers.html",
-    "categories": [
-      "Hardware",
-      "Semiconductors"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.092079"
-  },
-  {
-    "title": "Robotaxi race heats up in Las Vegas as Hyundai and Uber enter, taking on Waymo and Zoox",
-    "summary": "Motional has been testing its vehicles with Uber in Las Vegas since 2022, but those cars carried human safety monitors who could take control at any moment. This is the first time the two companies have offered Uber passengers rides without anyone behind the wheel, as well as the first... Read Entire Article",
-    "link": "https://www.techspot.com/news/114808-robotaxi-race-heats-up-las-vegas-hyundai-uber.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.092191"
-  },
-  {
-    "title": "Backbone takes on Steam Link and Moonlight with free PC game streaming",
-    "summary": "Backbone has launched PC Remote Play in beta, allowing gamers to stream their Windows game libraries to iOS, Android, Apple TV, and Roku devices. The software supports streaming at up to 120 FPS, and offers virtual displays, customizable streaming settings, and experimental remote play away from home. Read Entire Article",
-    "link": "https://www.techspot.com/downloads/7945-backbone-for-desktop.html",
-    "categories": [
-      "Hardware",
-      "Tech News"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-04T17:25:25.092304"
-  },
-  {
-    "title": "Amazon and Microsoft's cloud services are reportedly headed for DMA \"gatekeeper\" status in the EU",
-    "summary": "Two sources with direct knowledge of the matter confirmed to Reuters that the European Commission has reached a conclusion in its investigation into Amazon's and Microsoft's cloud services. The two major cloud providers in Europe will soon be reclassified as \"gatekeepers,\" a status that will force the US corporations to... Read Entire Article",
-    "link": "https://www.techspot.com/news/114811-amazon-microsoft-cloud-services-reportedly-headed-dma-gatekeeper.html",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.092419"
-  },
-  {
-    "title": "GTA VI PC port efforts are hitting a wall: Claude token costs",
-    "summary": "Two efforts to bring GTA VI to PC have hit major roadblocks tied to the cost of Claude tokens. One eventually resumed development after using up an entire company's weekly token budget, while the other shut down after its founder was allegedly arrested over a Claude exploit that has left... Read Entire Article",
-    "link": "https://www.techspot.com/news/114815-gta-vi-pc-port-efforts-hitting-wall-claude.html",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-04T17:25:25.092529"
-  },
-  {
-    "title": "Motorola returns to the flagship phone market with the $1,600 Signature 27",
-    "summary": "Motorola's most ambitious smartphone in years impresses reviewers with its gorgeous tandem OLED display, outstanding battery life, design, and flagship performance. Seven years of updates make it even more compelling, but a price that exceeds competing Apple and Samsung flagships make it a tough recommendation. Read Entire Article",
-    "link": "https://www.techspot.com/products/smartphones/motorola-signature-27.330979/",
-    "categories": [
-      "Hardware",
-      "Tech News"
-    ],
-    "quality_score": 15,
-    "processed_date": "2026-12-04T17:25:25.092659"
-  },
-  {
-    "title": "Amazon cracks down on AI toys after tests expose disturbing chatbot responses",
-    "summary": "Brands selling AI toys on the platform \"must be pre-approved and meet additional safety and privacy requirements,\" an Amazon spokesperson told NBC News. \"We support efforts across the industry to put appropriate guardrails in place as this technology develops,\" the spokesperson said. Read Entire Article",
-    "link": "https://www.techspot.com/news/114810-amazon-cracks-down-ai-toys-after-tests-expose.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.092777"
-  },
-  {
-    "title": "OpenClaw update makes AI agents faster and more token-efficient",
-    "summary": "OpenClaw is a free, open-source AI assistant that can automate everyday tasks, manage files, run commands, and interact with apps and services on your behalf. Popular with developers and power users, it can now execute multiple actions together, completing complex tasks faster while using fewer tokens. Read Entire Article",
-    "link": "https://www.techspot.com/downloads/7901-openclaw.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.092888"
-  },
-  {
-    "title": "Keychron takes aim at Logitech's Superstrike with its own analog gaming mouse",
-    "summary": "Keychron is entering the haptic mouse market with the G24 HE Haptic model. The newly introduced device is shaping up to be quite a competitor to Logitech's G Pro X2 and X3 Superstrike line, which introduced haptic feedback in gaming mice with the Haptic Inductive Trigger System. Here's hoping Keychron's... Read Entire Article",
-    "link": "https://www.techspot.com/news/114800-keychron-takes-aim-logitech-superstrike-own-analog-gaming.html",
-    "categories": [
-      "AI & ML",
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.093001"
-  },
-  {
-    "title": "Bezos unveils a free trillion-parameter AI model to show off Amazon's chips",
-    "summary": "Jeff Bezos unveiled Ergo himself in a four-part thread on X. He called it a high-performing US model that ranks first or second against other open models on benchmarks. It's text-only and built mostly for coding and AI agents. Despite its size, only 55 billion of its parameters actually switch... Read Entire Article",
-    "link": "https://www.techspot.com/news/114803-bezos-unveils-free-trillion-parameter-ai-model-show.html",
-    "categories": [
-      "AI & ML",
-      "Semiconductors"
-    ],
-    "quality_score": 15,
-    "processed_date": "2026-12-04T17:25:25.093115"
-  },
-  {
-    "title": "JVC's new 8K laser projector pushes brightness and longevity to new highs",
-    "summary": "JVC has released technical details for the DLA-VS7000, its latest simulation projector, which delivers an unprecedented 7,000 lumens of brightness and features a laser light source that can last for up to 40,000 hours. Pricing information isn't available, but the company's lower-end consumer models run in the tens of thousands,... Read Entire Article",
-    "link": "https://www.techspot.com/news/114802-jvc-new-8k-laser-projector-pushes-brightness-longevity.html",
-    "categories": [
-      "AI & ML",
-      "Tech News"
-    ],
-    "quality_score": 15,
-    "processed_date": "2026-12-04T17:25:25.093229"
-  },
-  {
-    "title": "The UK will penalize hospitals, schools, and councils that pay ransomware gangs",
-    "summary": "The UK's latest National Cyber Action Plan, set to be unveiled later this month, includes the ban as a way to \"undermine the business model\" of ransomware hackers. Read Entire Article",
-    "link": "https://www.techspot.com/news/114809-uk-wants-punish-hospitals-schools-councils-pay-ransomware.html",
-    "categories": [
-      "AI & ML",
-      "Tech News"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-04T17:25:25.093333"
-  },
-  {
-    "title": "Flock is cutting over a quarter of its workforce after a year of controversy",
-    "summary": "Flock told employees of the layoffs on Wednesday, after months in which the technology that made it a surveillance-industry standout turned into its biggest liability. Read Entire Article",
-    "link": "https://www.techspot.com/news/114805-flock-cutting-more-than-quarter-workforce-after-year.html",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.093433"
-  },
-  {
-    "title": "Tech giants and NSA warn that AI advances could expose weaknesses in current encryption",
-    "summary": "The warnings started on Wednesday when the National Security Agency said AI companies had privately disclosed discoveries affecting some cryptographic systems. However, in a joint statement with the Cybersecurity and Infrastructure Security Agency and the Office of the National Cyber Director, the NSA said the advances \"do not present an... Read Entire Article",
-    "link": "https://www.techspot.com/news/114807-tech-giants-nsa-urge-encryption-overhaul-following-undisclosed.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.093553"
-  },
-  {
-    "title": "Intel's flagship Nova Lake desktop CPUs could pack up to 52 cores and 288 MB of cache",
-    "summary": "In an X post, OneRaichu revealed that two of the high-end SKUs in the Nova Lake family will be marketed as the 4990X BFC and 4980X BFC. When asked about the core count, the tipster replied with a cryptic \"(8+12)x2,\" suggesting one of the chips will have a dual 8+12... Read Entire Article",
-    "link": "https://www.techspot.com/news/114804-intel-flagship-nova-lake-desktop-cpus-could-pack.html",
-    "categories": [
-      "Hardware",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-04T17:25:25.093681"
+    "processed_date": "2026-12-05T17:29:46.066984"
   }
 ]
