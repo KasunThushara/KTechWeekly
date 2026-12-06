@@ -1,193 +1,170 @@
 [
   {
-    "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
-    "summary": "The Corsair TC80 Gaming Chair is a budget-friendly option that prioritizes comfort over features.",
-    "link": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
+    "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
+    "summary": "Over 300 companies have sent Nvidia chips into Russia, although most of them have only exported the products once.",
+    "link": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
     "categories": [
-      "AI & ML",
-      "Hardware"
+      "GPUs",
+      "Semiconductors"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-05T17:29:46.064532"
+    "quality_score": 0,
+    "processed_date": "2026-12-06T17:27:29.137769"
   },
   {
-    "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
-    "summary": "The HP HyperX Omen 15 combines a 16-core Ryzen 9 processor, RTX 5070 graphics, and an 180 Hz 2.5K display to deliver a compelling gaming experience.",
-    "link": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+    "title": "Edifier Hecate G5 Max review: Battery for weeks",
+    "summary": "The Edifier Hecate G5 Max offers quality sound and a giant battery at a reasonable price.",
+    "link": "https://www.tomshardware.com/peripherals/gaming-headsets/edifier-hecate-g5-max-review",
+    "categories": [
+      "Hardware",
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-06T17:27:29.137897"
+  },
+  {
+    "title": "U.S. nuclear missile base orders seven DJI drones despite Pentagon ban",
+    "summary": "The USAF will use the DJI drones to familiarize its security forces with their RF signature and flight characteristics.",
+    "link": "https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-06T17:27:29.138008"
+  },
+  {
+    "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
+    "summary": "A new device called the EpiPad allows users to interact with their forearms for device control.",
+    "link": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
+    "categories": [
+      "Semiconductors"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-06T17:27:29.138116"
+  },
+  {
+    "title": "Steam game lets you build your own GPU from scratch",
+    "summary": "It's an engineering game, a puzzle game, a logic game, a systems optimization game, and a factory simulation game, all in one.",
+    "link": "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
+    "categories": [
+      "GPUs"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-06T17:27:29.138214"
+  },
+  {
+    "title": "Homemade Pentium Pro-class PC released for Xilinx FPGA users",
+    "summary": "An entire late-90s Pentium Pro-class PC has been built for users of Xilinx UltraScale+ FPGA boards.",
+    "link": "https://www.tomshardware.com/video-games/retro-gaming/homemade-pentium-pro-class-pc-released-for-xilinx-fpga-users-z86-pc-platform-demonstrated-running-windows-95-nt-4-and-quake",
+    "categories": [
+      "Hardware",
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-06T17:27:29.138314"
+  },
+  {
+    "title": "Enthusiast showcases their lavish 100+ graphics card collection",
+    "summary": "Graphics card collector Ornstein6990 has an enviable collection of boards, and doesn t shy away from showcasing all 100+ of them.",
+    "link": "https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples",
     "categories": [
       "GPUs",
       "Hardware"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-05T17:29:46.064606"
+    "quality_score": 0,
+    "processed_date": "2026-12-06T17:27:29.138415"
   },
   {
-    "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
-    "summary": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition, adding support for modern storage, audio, and input devices to the old OSes.",
-    "link": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+    "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+    "summary": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
+    "link": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+    "categories": [
+      "GPUs",
+      "AI & ML"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-06T17:27:29.138525"
+  },
+  {
+    "title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV",
+    "summary": "It only needs a few seconds of audio to figure out what's on your screen.",
+    "link": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-06T17:27:29.138621"
+  },
+  {
+    "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers",
+    "summary": "Chinese gamers, who officially do not have access to the GTA franchise because it's not licensed in China, are complaining about the presence of a Taiwanese flag in a minor auto shop in Vice City.",
+    "link": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-06T17:27:29.138723"
+  },
+  {
+    "title": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair",
+    "summary": "The laptop owner claims the Best Buy repair center replaced their 4TB Samsung SSD with an OEM 1TB drive, when it was submitted for repairs.",
+    "link": "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware",
     "categories": [
       "AI & ML",
       "Hardware"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-05T17:29:46.064676"
+    "processed_date": "2026-12-06T17:27:29.138822"
   },
   {
-    "title": "China s scientific satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
-    "summary": "Beijing claims that the Shiyan-33 is for \"scientific experiments related to space environment exploration.\"",
-    "link": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
-    "categories": [
-      "Tech News",
-      "AI & ML"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-05T17:29:46.064743"
-  },
-  {
-    "title": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
-    "summary": "The AI tool used audio spectrography and NVH analysis to determine what's wrong with the car.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-05T17:29:46.064809"
-  },
-  {
-    "title": "Go ad-free with Tom's Hardware Premium and unlock this week's bonus stories",
-    "summary": "With Tom's Hardware Premium, we don't simply offer ad-free reading across the entire website, but you can also feast upon our wealth of bonus stories ranging from exclusive local AI benchmarking and faceoffs to news analysis from the biggest topics of the week, which we've rounded up for you right here.",
-    "link": "https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic",
-    "categories": [
-      "Hardware",
-      "AI & ML"
-    ],
-    "quality_score": 15,
-    "processed_date": "2026-12-05T17:29:46.064877"
-  },
-  {
-    "title": "Pipeline feeding xAI s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
-    "summary": "The pipeline feeding xAI's Colossus 2 data center vented 219 tonnes of natural gas to the atmosphere, as loss of air pressure in safety systems triggered emergency discharge",
-    "link": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-05T17:29:46.064940"
-  },
-  {
-    "title": "Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather",
-    "summary": "Russian overclocker ilyakuz33 pushed their Ryzen 5 5600 to 5.3 GHz by setting the machine inside a kiddie pool sitting on a balcony in -8.5C weather.",
-    "link": "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-05T17:29:46.065007"
-  },
-  {
-    "title": "Intel s Nova Lake processors will not require new CPU cooler",
-    "summary": "Intel's next-generation chips will require a new motherboard, but manufacturers are confirming that existing LGA 1851-compatible coolers will support Nova Lake.",
-    "link": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
+    "title": "Radxa CM-A7 An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards",
+    "summary": "Radxa has introduced the CM-A7, a Raspberry Pi CM5-compatible Compute Module powered by an Allwinner A733 octa-core Arm Cortex-A76/A55 SoC with a 3 TOPS NPU, paired with up to 16GB of LPDDR5 memory and optional eMMC flash. The 55 x 40 mm compute module supports the Raspberry Pi Compute Module 5 IO board and other CM5 carrier boards, and targets embedded vision, robotics, and edge AI applications. The module also integrates a Gigabit Ethernet PHY, WiFi 6 and Bluetooth 5.4 wireless connectivity, and an audio codec, while HDMI 2.0, DisplayPort 1.4, MIPI DSI and CSI, USB 3.1 Gen 2, PCIe Gen 3, UFS 3.0 storage, and various low-speed peripherals are accessible through three 100-pin board-to-board connectors. Radxa CM-A7 specifications: SoC Allwinner A733 CPU Dual-core Arm Cortex-A76 @ up to 2.00 GHz Hexa-core Arm Cortex-A55 @ up to 1.80 GHz Coprocessor Single-core RISC-V E902 real-time core @ up to 200 [...] The post Radxa CM-A7 An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/06/radxa-cm-a7-an-allwinner-a733-compute-module-compatible-with-raspberry-pi-cm5-carrier-boards/",
     "categories": [
       "Hardware",
       "Semiconductors"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-05T17:29:46.065064"
+    "quality_score": 10,
+    "processed_date": "2026-12-06T17:27:29.139350"
   },
   {
-    "title": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
-    "summary": "Sogen Handa said that they built the website as a form of social activism.",
-    "link": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
+    "title": "Sensors for all! From banana ripening to cornstalk monitoring",
+    "summary": "An automated electronic nose can tell the difference between naturally ripened bananas and those treated with chemical ripening agents.",
+    "link": "https://www.fiercesensors.com/sensors-fusion/sensors-all-banana-ripening-cornstalk-monitoring",
     "categories": [
-      "AI & ML"
+      "Tech News"
     ],
     "quality_score": 0,
-    "processed_date": "2026-12-05T17:29:46.065125"
+    "processed_date": "2026-12-06T17:27:29.140590"
   },
   {
-    "title": "Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers",
-    "summary": "The Kioxia CD9P-R 7.68TB E3.S data center SSD beats its rated speeds and holds a steady write rate, though sequential writes cap near 7.2 GB/s.",
-    "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
+    "title": "PC shipments are headed for their lowest level since 2005, and the AI memory crunch is why",
+    "summary": "IDC's latest forecasts point to a steep decline in PC and smartphone shipments in 2026 and 2027, before a slight rebound in 2028. Unfortunately for customers looking to buy a brand-new phone or build a new computer, the light at the end of the tunnel looks considerably brighter for memory... Read Entire Article",
+    "link": "https://www.techspot.com/news/114833-pc-shipments-headed-their-lowest-level-since-2005.html",
     "categories": [
       "Hardware",
-      "Tech News"
-    ],
-    "quality_score": 15,
-    "processed_date": "2026-12-05T17:29:46.065182"
-  },
-  {
-    "title": "Gigabyte MO32U24 4K OLED gaming monitor review: Impressive color, brightness, speed, and value",
-    "summary": "The Gigabyte MO32U24 delivers speed, color, brightness and value in equal measure. It s a 32-inch QD-OLED with 4K resolution, 240 Hz, Adaptive-Sync, HDR10, DisplayHDR 500 and wide gamut color.",
-    "link": "https://www.tomshardware.com/monitors/gaming-monitors/gigabyte-mo32u24-32-inch-4k-oled-gaming-monitor-review",
-    "categories": [
-      "Hardware",
-      "GPUs"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-05T17:29:46.065243"
-  },
-  {
-    "title": "AMD is finally talking about DLSS 5-like neural rendering, just as Microsoft makes it easier to build for every GPU",
-    "summary": "AMD's Jack Huynh only briefly mentioned the company's ongoing work on neural rendering during a chat with Geoff Keighley previewing next week's Game Awards, but timing the statement with the launch of Shader Model 6.10 likely isn't a coincidence. Read Entire Article",
-    "link": "https://www.techspot.com/news/114835-amd-finally-talking-about-dlss-5-like-neural.html",
-    "categories": [
-      "GPUs",
       "AI & ML"
     ],
-    "quality_score": 10,
-    "processed_date": "2026-12-05T17:29:46.066477"
+    "quality_score": 5,
+    "processed_date": "2026-12-06T17:27:29.140774"
   },
   {
-    "title": "US banks are reportedly sending your Social Security number to social media sites before you hit submit",
-    "summary": "An investigation by cybersecurity researchers Sam Jadali and Subham Chatterjee uncovered the issue after monitoring network traffic from several financial institutions for more than two months. Eight US financial institutions were reportedly involved, but only one removed the offending code from its website after being contacted by the researchers. Read Entire Article",
-    "link": "https://www.techspot.com/news/114834-us-banks-reportedly-sending-social-security-number-social.html",
+    "title": "The US government thinks the Moon could be a $300 billion business",
+    "summary": "Congress' watchdog, the Government Accountability Office, published the two-page report on December 3. The $300 billion figure didn't come from the agency's own math, though. The GAO told 404 Media it took the number from an August report by Deloitte. That report puts the lunar economy anywhere from $343 billion... Read Entire Article",
+    "link": "https://www.techspot.com/news/114836-us-government-thinks-moon-could-300-billion-business.html",
     "categories": [
-      "Tech News"
+      "Semiconductors"
     ],
-    "quality_score": 10,
-    "processed_date": "2026-12-05T17:29:46.066589"
+    "quality_score": 5,
+    "processed_date": "2026-12-06T17:27:29.140994"
   },
   {
-    "title": "Families who can't sleep near a New Jersey data center are now suing Microsoft",
-    "summary": "Homeowners Jason Hernandez, Amber Ayrer, and Sharon Freeman filed the proposed class action in federal court on Wednesday. Two earlier noise suits only went after campus owner DataOne. This one also names Microsoft and Nebius, the Dutch cloud provider that sells it the site's computing power. Read Entire Article",
-    "link": "https://www.techspot.com/news/114837-families-who-cant-sleep-near-new-jersey-data.html",
+    "title": "Scientists have finally achieved a \"time reflection\" of light",
+    "summary": "This is called a time reflection, since the light bounces off a sudden change rather than a surface. When the whole material suddenly changes, part of the wave keeps going while the rest flips around and retraces its exact path. Despite the name, nothing actually goes back to the past... Read Entire Article",
+    "link": "https://www.techspot.com/news/114832-scientists-have-finally-achieved-time-reflection-light.html",
     "categories": [
       "Tech News"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-05T17:29:46.066687"
-  },
-  {
-    "title": "NAND shortages are making Switch 2 game cards up to twice as costly as a game-key card",
-    "summary": "Kirby and the World Beyond is the first fully Nintendo-published game to use a game-key card, which only unlocks a digital download, and the physical version costs a $10 premium. Nintendo offered few details about the move, but the reason may be that the memory used in fully physical Switch... Read Entire Article",
-    "link": "https://www.techspot.com/news/114831-nand-shortages-making-switch-2-game-cards-up.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-05T17:29:46.066783"
-  },
-  {
-    "title": "Recent Windows 11 updates are sending PCs into boot loops, but Microsoft may not be responsible",
-    "summary": "According to Microsoft's updated Release Health Dashboard, some PCs running older versions of the PxHlpa64.sys driver fail to boot into Windows after installing the KB5127936 preview update, which rolled out for Windows 11 on October 28. Later updates, including KB5132061, are also reportedly being investigated for potentially contributing to boot... Read Entire Article",
-    "link": "https://www.techspot.com/news/114828-recent-windows-11-updates-sending-pcs-boot-loops.html",
-    "categories": [
-      "Hardware",
-      "Tech News"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-05T17:29:46.066888"
-  },
-  {
-    "title": "Nikon's new Z70 camera packs a 41MP APS-C sensor and can shoot at up to 120 FPS",
-    "summary": "Nikon said its Z70 camera will deliver the highest resolution and performance in the APS-C class to date. The new mirrorless model is no Z9, but it packs the same EXPEED 7 image processor found in the full-frame camera. Its back-illuminated CMOS sensor has a native resolution of 41 megapixels,... Read Entire Article",
-    "link": "https://www.techspot.com/news/114829-nikon-new-z70-camera-packs-41mp-aps-c.html",
-    "categories": [
-      "AI & ML",
-      "Hardware"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-05T17:29:46.066984"
+    "processed_date": "2026-12-06T17:27:29.141189"
   }
 ]
