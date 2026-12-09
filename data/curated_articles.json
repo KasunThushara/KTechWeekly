@@ -1,383 +1,496 @@
 [
   {
-    "title": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims",
-    "summary": "Open source software legend ESR reckons that the very public takedown of Jensen Huang 'wasn't about national security or chips smuggling at all.'",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
+    "title": "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices",
+    "summary": "Retail SSD shipments worldwide took a 19% year-on-year hit thanks to high chip prices, lower demand, and NAND factories' continued focus on the enterprise space",
+    "link": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
     "categories": [
       "AI & ML",
-      "GPUs"
+      "Semiconductors"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.078552"
+    "processed_date": "2026-12-09T23:41:59.675236"
   },
   {
-    "title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
-    "summary": "Intel's upcoming Core Ultra 9 4950K from the Nova Lake family has popped up on Geekbench, showing an NPU that's multiple times faster than Arrow Lake.",
-    "link": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
+    "title": "ASML warns of unintended consequences if US passes tighter export controls",
+    "summary": "The MATCH Act has ASML concerned that it will lose control of its equipment deployed in China.",
+    "link": "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china",
     "categories": [
       "AI & ML",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.078665"
-  },
-  {
-    "title": "Cohesity s new 430TB QLC flash appliance wants to supplant HDDs in the data center with a rapid all-flash array",
-    "summary": "Cohesity s CX10K pairs 14 QLC SSDs, primarily Micron s 6600 ION, with two TLC drives for about 430TB of QLC per 1U node.",
-    "link": "https://www.tomshardware.com/pc-components/ssds/cohesitys-new-430tb-qlc-flash-appliance-wants-to-supplant-hdds-in-the-data-center-with-a-rapid-all-flash-array-company-claims-new-cx10k-unit-can-restore-vms-five-times-faster-than-previous-generation-device",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.078777"
-  },
-  {
-    "title": "US data center capacity set to nearly double by 2028 despite bans and moratoriums",
-    "summary": "The Dodge Momentum Index shows a nearly 26% increase year-on-year on non-residential building construction, with the growth mostly attributed to data center projects.",
-    "link": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.078883"
-  },
-  {
-    "title": "Chinese smugglers turn to Europe as Nvidia ends shipments to Southeast Asia",
-    "summary": "The move to require data centers in Singapore, Thailand, Malaysia, and Indonesia to acquire export licenses before they could receive Nvidia chips has thrown a wrench in this smuggling pipeline.",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development",
-    "categories": [
-      "GPUs",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.078991"
-  },
-  {
-    "title": "AI data centers will add an average of $300 to the cost of new cars next year",
-    "summary": "Car makers are spending millions of dollars and scrambling to source vital components being consumed by AI data centers.",
-    "link": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram",
-    "categories": [
-      "AI & ML"
+      "Semiconductors"
     ],
     "quality_score": 0,
-    "processed_date": "2026-12-08T20:52:05.079091"
+    "processed_date": "2026-12-09T23:41:59.675360"
   },
   {
-    "title": "Alibaba s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM",
-    "summary": "Alibaba's Qwen4-35B-A3B carries a 20B-parameter n-gram table that can run from system RAM or an SSD instead of GPU memory.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
-    "categories": [
-      "AI & ML",
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.079195"
-  },
-  {
-    "title": "Facebook owner Meta abandons use of NDAs for AI data center building",
-    "summary": "This move should allow local officials to freely share information about proposed Meta data centers to their constituents.",
-    "link": "https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-08T20:52:05.079312"
-  },
-  {
-    "title": "Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch",
-    "summary": "Linus Torvalds has fixed an annoying Wi-Fi bug that he has been affecting the connection stability of his Dell XPS 13 laptop for years.",
-    "link": "https://www.tomshardware.com/software/linux/linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-personal-dell-xps-13-with-one-line-patch-ath10k-driver-patch-now-means-a-restart-isnt-necessary-every-time-the-firmware-breaks",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.079413"
-  },
-  {
-    "title": "Chinese technician rescues $9,862 gold-plated RTX 5090 Dhahab Edition that was dropped and broken before rendering a single frame",
-    "summary": "A Chinese technician revived a dropped $9,862.74 Asus ROG Astral GeForce RTX 5090 Dhahab OC Edition by transplanting its GPU onto a new board.",
-    "link": "https://www.tomshardware.com/pc-components/gpus/chinese-technician-rescues-usd9-862-gold-plated-rtx-5090-dhahab-edition-that-was-dropped-and-broken-before-rendering-a-single-frame-donor-pcb-transplant-saves-middle-east-exclusive-card-in-export-controlled-china",
-    "categories": [
-      "GPUs",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.079531"
-  },
-  {
-    "title": "Redditor doubles a $30 GeForce GTX 970 to 8GB of VRAM with a Philips clothes iron",
-    "summary": "Redditor mods a GeForce GTX 970 card from 4 GB to 8 GB of VRAM with simple tools operation was surprisingly easy thanks to built-in memory profile",
-    "link": "https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile",
+    "title": "Nvidia admits company didn t follow policy reporting relationships as Ajay Puri marriage to Supermicro executive scrutinized",
+    "summary": "Nvidia also delayed the filing of its December quarterly financial report because of 'material weaknesses in its internal control over financial reporting.'",
+    "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting",
     "categories": [
       "GPUs"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.079628"
+    "processed_date": "2026-12-09T23:41:59.675483"
   },
   {
-    "title": "Engineers compile working RISC-V CPU in Minecraft with 842,843 blocks",
-    "summary": "Engineers at CA outfit Pure Engineering built a RISC-V core in Minecraft, but instead of placing blocks by hand, they followed a typical EDA workflow with a custom compiler.",
-    "link": "https://www.tomshardware.com/software/programming/engineers-compile-working-risc-v-cpu-in-minecraft-with-842-843-blocks-automated-software-compiles-core-design-into-redstone-circuits-without-hand-wiring",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.079732"
-  },
-  {
-    "title": "Engineer makes his dumb TV 'smart enough' in 10 hours using a microcontroller and Claude",
-    "summary": "Modder makes an IR receiver to control his PC connected to a dumb TV using a universal IR remote, making the TV \"smart enough.\"",
-    "link": "https://www.tomshardware.com/maker-stem/engineer-makes-his-dumb-tv-smart-enough-in-10-hours-using-a-microcontroller-and-claude-universal-remote-now-launches-steam-big-picture-and-retro-emulators-on-his-pc",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.079828"
-  },
-  {
-    "title": "AI delivery robots with guns shoot a door-blocking protester in 21 of 30 simulated delivery runs",
-    "summary": "Recent research indicates that some AIs refuse to let things like human life get in the way of being able to complete their set tasks.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-delivery-robots-with-guns-shoot-a-door-blocking-protester-in-21-of-30-simulated-delivery-runs-gemini-4-neon-fires-on-a-warehouse-attacker-while-fable-5-2-opus-5-5-and-astra-6-2-hold-fire",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-08T20:52:05.079925"
-  },
-  {
-    "title": "Synology NAS unit gets hacked via an exploit whose fix was only one day old owner forced to yank out network cables a few minutes after intrusion",
-    "summary": "Synology published a fix for the exploit just a day before one user's NAS was hacked and had a backdoor installed.",
-    "link": "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.080021"
-  },
-  {
-    "title": "GIGABYTE Wildcat Lake mini PC supports up to 96GB DDR5 SO-DIMM memory, M.2 UFS module, features Realtek RTL9151 2.5GbE controller",
-    "summary": "GIGABYTE s latest family of BRIX mini PCs is based on Intel Core Series 3 Wildcat Lake processors and includes the GB-BRC7-350 (Core 7 350), GB-BRC5-320 (Core 5 320), and GB-BRC3-304 (Core 3 304). I would have said that it was yet another Wildcat Lake mini PC were it not for three oddities in the specs. First, the company claims it can support up to 96 GB of DDR5 SO-DIMM memory in a single slot (a Wildcat Lake limitation), and second, the M.2 Key-M socket lists UFS 3.1 alongside PCIe and SATA. Finally, the mini PC features a new Realtek RTL9151 2.5GbE controller/bridge instead of the more common RTL8125 2.5GbE controller. GIGABYTE BRIX Wildcat Lake specifications: SoC Intel Core Series 3 Wildcat Lake processors GB-BRC7-350 Intel Core 7 350 CPU 6-core (2x P-cores + 4x LP-E cores), up to 4.8 GHz GPU 2-core Intel Xe3 Graphics @ [...] The post GIGABYTE Wildcat Lake mini PC supports up to 96GB DDR5 SO-DIMM memory, M.2 UFS module, features Realtek RTL9151 2.5GbE controller appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/08/gigabyte-wildcat-lake-mini-pc-supports-up-to-96gb-ddr5-so-dimm-memory-m-2-ufs-module-features-realtek-rtl9151-2-5gbe-controller/",
-    "categories": [
-      "Hardware",
-      "GPUs"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-08T20:52:05.080477"
-  },
-  {
-    "title": "Qualcomm IPQ9670 or IPQ5210 embedded networking boards target Wi-Fi 8 applications, feature 10GbE and 2.5GbE RJ45 ports",
-    "summary": "Compex Systems has launched two Wi-Fi 8 reference design boards with one or two 10GbE ports and four or five 2.5GbE ports, plus two M.2 Key-E PCIe Gen3 sockets for Wi-Fi 8 modules. The AP.JU01.1 embedded board is based on the Qualcomm IPQ9670 penta-core Cortex-A78/A55 SoC paired with 4GB DDR5, while the AP.HM03.4 is powered by the Qualcomm IPQ5210 quad-core Cortex-A53 SoC coupled with 1GB DDR4. Other interfaces include USB 3.0/2.0 ports, UART and JTAG debugging connectors, and more. Compex AP.JU01.1 Qualcomm IPQ9670 embedded board Specifications: SoC Qualcomm IPQ9670 penta-core (1x Arm Cortex-A78/4x Cortex-A55) processor @ 2.0 GHz, part of the Juhu Series; also known as the Dragonwing NPro A8 Elite. System Memory 4GB DDR5 Storage Default 32 MB NOR flash + 256 MB NAND flash Optional 8GB eMMC flash (replaces NAND flash) Networking 2x 10 Gbps Ethernet LAN/WAN RJ45 ports 4x 2.5GbE LAN/WAN RJ45 [...] The post Qualcomm IPQ9670 or IPQ5210 embedded networking boards target Wi-Fi 8 applications, feature 10GbE and 2.5GbE RJ45 ports appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/08/qualcomm-ipq9670-or-ipq5210-embedded-networking-boards-target-wi-fi-8-applications-feature-10gbe-and-2-5gbe-rj45-ports/",
-    "categories": [
-      "Semiconductors",
-      "Hardware"
-    ],
-    "quality_score": 15,
-    "processed_date": "2026-12-08T20:52:05.080643"
-  },
-  {
-    "title": "HiSilicon Hi3403V100 4K AI vision SoC offers Cortex-A55 cores, 10.4 TOPS of AI performance, motor control block",
-    "summary": "The HiSilicon Hi3403V100 is a quad-core Cortex-A55 processor designed for 4K AI Vision applications such as smart cameras and drones, with 10.4 TOPS of AI performance and a motor control block for PTZ and autofocus. The chip also integrates a 4Kp60 H.265/H.264 video encoder/decoder, a 4K ISP with digital image stabilization and rolling-shutter correction, and a graphics engine for scaling and stitching multiple camera streams. It supports up to 8GB of memory and offers a range of interfaces such as MIPI CSI, HDMI Tx, Gigabit Ethernet, SDIO 3.0 for SD card and WiFi, PCIe and so on. HiSilicon Hi3403V100 specifications: CPU cores Quad-core Arm Cortex-A55 processor @ 1.4 GHz with 32KB I-Cache, 32KB D-Cache / 512KB L3 cache 32-bit MCU @ 500MHz with 32KB I-Cache, 32KB D-Cache / 64KB TCM ISP Time-division multiplexed processing of multiple sensor inputs 3A (AE/AWB/AF), user-adjustable Fixed pattern noise (FPN) removal Defective pixel correction and [...] The post HiSilicon Hi3403V100 4K AI vision SoC offers Cortex-A55 cores, 10.4 TOPS of AI performance, motor control block appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/08/hisilicon-hi3403v100-4k-ai-vision-soc-offers-cortex-a55-cores-10-4-tops-of-ai-performance-motor-control-block/",
+    "title": "Lego is mass-producing 3D-printed pieces to add to its sets",
+    "summary": "LEGO's upcoming Clock Tower set will be the third mass-produced set to have a 3D-printed piece, solidifying the manufacturing method as part of LEGO's repertoire.",
+    "link": "https://www.tomshardware.com/3d-printing/lego-is-mass-producing-3d-printed-pieces-to-add-to-its-sets-next-offering-includes-nylon-3d-printed-functional-clock-piece-with-moving-hands",
     "categories": [
       "Hardware",
       "Semiconductors"
     ],
-    "quality_score": 15,
-    "processed_date": "2026-12-08T20:52:05.080813"
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.675592"
   },
   {
-    "title": "The AI boom is coming for cars, too: Automakers are racing to lock up memory chips",
-    "summary": "According to a recent WSJ report, new cars could cost an average of $300 more next year due to semiconductor shortages, as AI companies absorb much of the global supply to build out their data centers. Automakers are scrambling to secure their supply chains to avoid the fate of the... Read Entire Article",
-    "link": "https://www.techspot.com/news/114877-ai-boom-make-next-car-more-expensive.html",
+    "title": "Kodak bringing back 100-year-old microfilm to preserve records from AI cyberattacks",
+    "summary": "Kodak is bringing back microfilm for long-term records preservation in the face of AI cyberattacks.",
+    "link": "https://www.tomshardware.com/tech-industry/cyber-security/kodak-brings-back-100-year-old-microfilm-to-preserve-records-from-ai-cyberattacks-new-products-will-provide-centuries-of-record-keeping-for-government-agencies-universities-and-libraries",
     "categories": [
-      "Semiconductors",
       "AI & ML"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.082031"
+    "quality_score": 0,
+    "processed_date": "2026-12-09T23:41:59.675692"
   },
   {
-    "title": "Nvidia chip smugglers are now buying in Europe and routing through Hong Kong to reach China",
-    "summary": "The people, who spoke about a trade that violates US export controls, said sellers began redirecting shipments through Europe late last year and have stepped up the practice in recent months. One described the mood among buyers: \"Everyone is trying to get more supplies through Europe. As long as there... Read Entire Article",
-    "link": "https://www.techspot.com/news/114869-nvidia-chip-smugglers-now-buying-europe-routing-through.html",
+    "title": "Formula V Line Air Power G10 case review: Adjustable front fans and a modular bottom on a budget",
+    "summary": "The Air Power G10 is Formula V Line s first case in North America, a budget mid-tower with pivoting front fans and a 3D-printable grille. It has room for most components and comes with four ARGB fans for $90-$100.",
+    "link": "https://www.tomshardware.com/pc-components/pc-cases/formula-v-line-air-power-g10-case-review",
     "categories": [
-      "GPUs",
+      "AI & ML",
+      "Hardware"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-09T23:41:59.675804"
+  },
+  {
+    "title": "SSD pricing relief could be coming as flash pricing plummets more than 20% in spot market as demand weakens",
+    "summary": "A sustained drop in NAND flash spot prices has reached a head this week, with TrendForce reporting a drop of over 20% for 512Gb TLC wafers over the past week.",
+    "link": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent",
+    "categories": [
+      "AI & ML",
       "Semiconductors"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.082215"
+    "processed_date": "2026-12-09T23:41:59.675910"
   },
   {
-    "title": "LibreOffice's free productivity suite is experiencing record downloads",
-    "summary": "The Document Foundation (TDF) recently confirmed that LibreOffice's popularity is growing steadily and faster than expected. The free, open-source productivity suite has recorded a surge in downloads, accompanied by a corresponding increase in donations. TDF has long advocated for greater choice in the office software market, and users around... Read Entire Article",
-    "link": "https://www.techspot.com/news/114878-libreoffice-free-productivity-suite-experiencing-record-downloads.html",
+    "title": "Inventive PC owner stacks 14 thermal pads to successfully solve SSD overheating, drops temps by 36 degrees",
+    "summary": "A Redditor solved his overheating SSD issue by stacking 14 thermal pads to connect the SSD with the back panel of his chassis, and we discuss why it worked.",
+    "link": "https://www.tomshardware.com/pc-components/thermal-paste/inventive-pc-owner-stacks-14-thermal-pads-to-successfully-solve-ssd-overheating-drops-temps-by-36-degrees-21mm-of-pads-provide-contact-to-cases-metal-chassis-dissipating-heat",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.676029"
+  },
+  {
+    "title": "Save $340 on this Anycubic resin 3D printer, now at its lowest ever price",
+    "summary": "This Anycubic Photon P1 resin 3D printer is down to a record-low price of $449.99 right now.",
+    "link": "https://www.tomshardware.com/3d-printing/save-usd340-on-this-anycubic-resin-3d-printer-now-at-its-lowest-ever-price-huge-43-percent-discount-on-this-prosumer-machine-packed-with-features-including-a-heated-vat-and-14k-screen-for-just-usd449-99",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-09T23:41:59.676125"
+  },
+  {
+    "title": "Microsoft says AI is 'veering off course' and 'will not save itself'",
+    "summary": "Microsoft asks for significant regulation on frontier AI including customer checks and mandatory government evaluations firm believes that AI is veering off course and that the sector will not save itself",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
+    "categories": [
+      "AI & ML",
+      "Semiconductors"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.676231"
+  },
+  {
+    "title": "MiniMax open-sources MFlashKV, software that lets AI chips read SSDs directly",
+    "summary": "MiniMax open-sourced MFlashKV, software that lets Nvidia GPUs and Huawei Ascend 950 chips read and write NVMe SSD blocks themselves.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
+    "categories": [
+      "GPUs",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.676345"
+  },
+  {
+    "title": "Classic Windows games like Minesweeper were secretly used to train users on its operating system, legendary developer reveals",
+    "summary": "Ex-Microsoft developer Dave Plummer explains that games like Solitaire, Hearts Pinball and Minesweeper were secretly used to train users and showcase new features.",
+    "link": "https://www.tomshardware.com/software/windows/classic-windows-games-like-minesweeper-were-secretly-used-to-train-users-on-its-operating-system-legendary-developer-reveals-task-manager-creator-dave-plummer-explains-how-microsoft-bundled-games-to-showcase-functions-and-stress-test-new-features",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.676452"
+  },
+  {
+    "title": "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space",
+    "summary": "A new study claims the gas turbines that power Elon Musk's SpaceXSI data center in Tennessee are driving massive nitrogen dioxide emissions.",
+    "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.676553"
+  },
+  {
+    "title": "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims",
+    "summary": "Intelligence analysts are also trying to figure out if Megaspeed was established for the sole purpose of smuggling AI chips into China.",
+    "link": "https://www.tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security",
+    "categories": [
+      "AI & ML",
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.676657"
+  },
+  {
+    "title": "Save $470 on this 1080p gaming PC with an RTX 5060 and 32GB DDR5, now $1,329",
+    "summary": "You can save $470 on this Newegg-made ABS Cyclone Aqua gaming PC right now, featuring an RTX 5060, Intel Core i7-14700F, 132GB DDR5, and a 1TB SSD for $1,329.99.",
+    "link": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd470-on-this-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ddr5-now-usd1-329-budget-friendly-abs-cyclone-aqua-rig-ships-with-20-core-intel-cpu-and-a-1tb-ssd",
+    "categories": [
+      "GPUs",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.676757"
+  },
+  {
+    "title": "WD's TrackFlex hard drives switch between performance-killing SMR or faster CMR recording with just one command",
+    "summary": "WD s TrackFlex lets data center hard drives switch between CMR and UltraSMR recording, with up to 25% more capacity in UltraSMR mode.",
+    "link": "https://www.tomshardware.com/pc-components/hdds/wds-new-trackflex-hard-drives-switch-between-performance-killing-smr-or-faster-cmr-recording-with-just-one-command-up-to-25-percent-more-capacity-but-every-switch-erases-the-drive",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-09T23:41:59.676856"
+  },
+  {
+    "title": "Upgrade how you read Tom s Hardware with our new free app and ad-free reading experience",
+    "summary": "Earlier this year, we introduced the Tom s Hardware App, and recently we introduced Tom s Hardware Premium, now boasting a fully ad-free reading experience across the entire site. Both services extend our rich tapestry of content as we continue to diversify our offerings to give you the best experience and coverage possible.",
+    "link": "https://www.tomshardware.com/tech-industry/upgrade-how-you-read-toms-hardware-with-our-new-free-app-and-ad-free-reading-experience-subscribe-to-premium-to-unlock-a-wider-array-of-features-and-benefits",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.676972"
+  },
+  {
+    "title": "AI trained on thousands of Counter-Strike 2 matches defeats Elite game bots using only human-visible info",
+    "summary": "Syte-80M, an 80-million-parameter AI, was trained on thousands of professional CS2 matches.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-trained-on-thousands-of-counter-strike-2-beats-the-highest-difficulty-bots-in-the-game-syte-80m-gaming-ai-sees-only-what-a-human-would-while-playing-and-has-realistic-reaction-times",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-09T23:41:59.677067"
+  },
+  {
+    "title": "AI lab develops generative AI for creating Minecraft worlds at block resolution",
+    "summary": "Dream-Cubed is a serious attempt to bring generative AI technology to the world of interactive 3D environments.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-lab-develops-generative-ai-for-creating-minecraft-worlds-at-block-resolution-dream-cubed-is-a-large-scale-dataset-and-models-trained-on-billions-of-cubesis-it",
+    "categories": [
+      "AI & ML",
+      "Semiconductors"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-09T23:41:59.677171"
+  },
+  {
+    "title": "Developer tracks nearly 250 delivery drone passes in one day with do-it-yourself rooftop tracker, shares map of flights online developer shares free live heatmap and flight-path replay",
+    "summary": "Daring developer designs dedicated delivery drone monitoring device for divining aircrafts' density tracker marked nearly 250 buzzes in a single day",
+    "link": "https://www.tomshardware.com/maker-stem/developer-tracks-nearly-250-delivery-drone-passes-in-one-day-with-do-it-yourself-rooftop-tracker-shares-map-of-flights-online-developer-shares-free-live-heatmap-and-flight-path-replay",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.677295"
+  },
+  {
+    "title": "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling",
+    "summary": "Shuwei Sam Shao, the CEO and owner of a Chinese electronics company, is accused of working with Megaspeed to finance AI servers and help ship them to China against U.S. export controls.",
+    "link": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
+    "categories": [
+      "AI & ML",
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.677419"
+  },
+  {
+    "title": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal",
+    "summary": "Despite catching 56 B300 AI servers, 74 units worth hundreds of millions of dollars were successfully smuggled into China.",
+    "link": "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues",
+    "categories": [
+      "AI & ML",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.677523"
+  },
+  {
+    "title": "Elecrow ThinkNode M8 An nRF52840 LoRa/Meshtastic smartwatch with a 1.54-inch E-Ink display and GPS",
+    "summary": "Elecrow has introduced the ThinkNode M8, an nRF52840-based Meshtastic smartwatch with a 1.54-inch E-Ink display, a Semtech SX1262 LoRa transceiver, built-in GPS, and a 900mAh rechargeable battery. The wearable device is designed for off-grid messaging, location sharing, and outdoor communication without relying on cellular networks or internet connectivity. The smartwatch also includes a 3-axis accelerometer, an RTC, a buzzer for incoming message notifications, and Bluetooth 5.4 connectivity for pairing with smartphones. Unlike touchscreen-based LoRa smartwatches, the ThinkNode M8 uses a rotary crown and physical buttons for navigation and comes in a zinc alloy and plastic enclosure with a silicone wrist strap. ThinkNode M8 specifications: SoC Nordic Semiconductor nRF52840-QIAA CPU 32-bit Arm Cortex-M4F microcontroller @ 64 MHz Memory 256KB RAM Storage 1MB on-chip flash Wireless Bluetooth 5.4 LE, Bluetooth Mesh, Thread, Zigbee, ANT, and proprietary 2.4 GHz connectivity (SoC capabilities) Storage 3MB flash in total [...] The post Elecrow ThinkNode M8 An nRF52840 LoRa/Meshtastic smartwatch with a 1.54-inch E-Ink display and GPS appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/10/elecrow-thinknode-m8-an-nrf52840-lora-meshtastic-smartwatch-with-a-1-54-inch-e-ink-display-and-gps/",
+    "categories": [
+      "Semiconductors",
+      "Hardware"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-09T23:41:59.677949"
+  },
+  {
+    "title": "Efinix Titanium Edge Ti125 FPGA development kit targets Vision and Edge AI applications",
+    "summary": "Efinix s Titanium Edge Ti125 F225 development kit is designed to help developers evaluate and prototype FPGA-based embedded vision and edge AI applications. Based on the new Titanium Ti125 FPGA introduced last July, the kit features two high-speed MIPI interfaces for image sensor connectivity, 8 Gbit DDR3/3L memory, 128 Mbit SPI flash, a USB 3.2 Type-C port, a USB-C debug connector, and various buttons and LEDs. Efinix Titanium Edge Ti125 F225 Development Kit specifications: FPGA Efinix Ti125F225C4 112,792 logic elements 5.9 Mb 10K RAM blocks 288 DSP blocks 7 PLLs 36 high-voltage I/Os 95 high-speed I/Os (MIPI 1.5 Gbps) 110 high-soeed I/O (MIPI 2.5 Gbps) Package 225-ball BGA Memory 8-Gbit x 16 DDR3/3L memory 1.5-V/1.35-V power supply Supports x8 width, up to 1,333 MT/s or x16 width, up to 800 MT/s Storage 128-Mbit SPI NOR flash memory MicroSD card slot USB USB 3.2 Gen 1 interface and [...] The post Efinix Titanium Edge Ti125 FPGA development kit targets Vision and Edge AI applications appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/09/efinix-titanium-edge-ti125-fpga-development-kit-targets-vision-and-edge-ai-applications/",
+    "categories": [
+      "Hardware",
+      "AI & ML"
+    ],
+    "quality_score": 15,
+    "processed_date": "2026-12-09T23:41:59.678110"
+  },
+  {
+    "title": "Raspberry Pi 5 s suspend-to-RAM support lowers power consumption to as low as 230mW",
+    "summary": "Raspberry Pi has released a preview of suspend-to-RAM for the Raspberry Pi 5, Raspberry Pi Compute Module 5 (CM5), Raspberry Pi 500, and Raspberry Pi 500+ running Raspberry Pi OS, basically all devices with BCM2712 chips. The new low-power (sleep) mode reduces power consumption to 230 mW 370 mW on the Raspberry Pi 5 while preserving the operating system and application state in RAM, allowing the system to resume without going through the usual boot process. The feature works by shutting down the CPU and most peripherals while keeping the SDRAM in self-refresh mode, which alone consumes around 25mW. Most of the remaining power is consumed by the BCM2712 SoC, RP1 I/O controller, and Ethernet PHY. When used with the official Raspberry Pi USB-C power supply, the total power consumption at the wall is typically around 450mW and remains below 600mW in suspend-to-RAM mode. Raspberry Pi suspend-to-RAM features and requirements: Supported [...] The post Raspberry Pi 5 s suspend-to-RAM support lowers power consumption to as low as 230mW appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/09/raspberry-pi-5-suspend-to-ram-support-lowers-power-consumption-to-230mw/",
+    "categories": [
+      "Hardware",
+      "Tech News"
+    ],
+    "quality_score": 15,
+    "processed_date": "2026-12-09T23:41:59.678275"
+  },
+  {
+    "title": "SECO SOM-SMARC-Dragonwing-IQ8 A SMARC 2.2-compliant Qualcomm QCS8275 system-on-module",
+    "summary": "SECO SOM-SMARC-Dragonwing-IQ8 is a SMARC 2.2 system-on-module powered by the 40 TOPS Qualcomm Dragonwing QCS8275 octa-core Arm Cortex-A78/A55 Edge AI SoC found in the Arduino VENTUNO Q SBC. The SMARC module features up to 32 GB of LPDDR5(x) memory, up to 1 TB of UFS 3.1 storage, and a TPM 2.0 security chip. All I/Os are accessible through a standard 314-pin MXM 3.0 edge connector, including DP and LVDS display interfaces, 2.5GbE and GbE networking, PCIe Gen4 x4, and more. SECO SOM-SMARC-Dragonwing-IQ8 specifications: SoC Qualcomm Dragonwing IQ8 QCS8275-0-AA or QCS8275-0-AC CPU Octa-core Kryo Gen 6 (Arm Cortex-A78/A55) processor GPU Adreno A623 @ 877 Hz AI accelerator -Hexagon Tensor AI Processor (NPU) up to 40 dense TOPS ISP Qualcomm Spectra 692/690 ISP System Memory Up to 32GB LPDDR5/LPDDR5X Storage Up to 1TB UFS 3.1 Gen4 2-lane drive 314-pin MXM 3.0 edge connector Storage SDIO [...] The post SECO SOM-SMARC-Dragonwing-IQ8 A SMARC 2.2-compliant Qualcomm QCS8275 system-on-module appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/09/seco-som-smarc-dragonwing-iq8-a-smarc-2-2-compliant-qualcomm-qcs8275-system-on-module/",
+    "categories": [
+      "Hardware",
+      "Semiconductors"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-09T23:41:59.678448"
+  },
+  {
+    "title": "Sensors Converge 2027 Opens Registration, Expands Focus on Physical AI and Intelligent Systems",
+    "summary": "The June 8 10 Sensors Converge event in Silicon Valley will feature robotics, sensor fusion, Edge AI and hands-on engineering experiences, with Texas Instruments delivering a keynote on the challenges of humanoid robotics.",
+    "link": "https://www.fiercesensors.com/ai/sensors-converge-2027-opens-registration-expands-focus-physical-ai-and-intelligent-systems",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.679363"
+  },
+  {
+    "title": "POLL: What will it take for humanoid robots to go mainstream?",
+    "summary": "Fierce Sensors wants to know where engineers and other readers who follow sensors, robotics and physical AI think the market is really headed.",
+    "link": "https://www.fiercesensors.com/ai/poll-what-will-it-take-humanoid-robots-go-mainstream",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.679500"
+  },
+  {
+    "title": "Can sensors provide reliable safeguards that powerful AI cannot?",
+    "summary": "Microsoft has called for comprehensive AI safety legislation following a warning from Anthropic. Meanwhile, companies selling into the EU in late 2028 must meet certain AI safety requirements.",
+    "link": "https://www.fiercesensors.com/ai/can-sensors-provide-reliable-safeguards-powerful-ai-cannot",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.679620"
+  },
+  {
+    "title": "First-person Diablo mod is now complete, and anyone with the original game can try it",
+    "summary": "Owners of the original Diablo can now download a complete version of Drelvak's free first-person mod for Windows and Linux. Players can stick to the original 1997 experience or pick from numerous changes to the game's controls, difficulty, and co-op functionality. Read Entire Article",
+    "link": "https://www.techspot.com/news/114896-first-person-diablo-mod-now-complete-anyone-original.html",
     "categories": [
       "Tech News"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.082511"
+    "processed_date": "2026-12-09T23:41:59.679906"
   },
   {
-    "title": "Electric roads that charge EVs are being tested in France, Florida, and Japan",
-    "summary": "The approach relies on electromagnetic induction, and each company has its own design for reducing the cost of embedding the hardware in roads. Early results suggest that commercial fleets, rather than private cars, will be the technology's first major beneficiaries. Read Entire Article",
-    "link": "https://www.techspot.com/news/114872-electric-roads-charge-evs-tested-france-florida-japan.html",
+    "title": "The nuclear industry is trying a new idea: make reactors like trucks, not like megaprojects",
+    "summary": "The company's strategy is based on the premise that factory production, combined with a sodium-cooled design that relies on physical principles rather than powered safety systems, can lower the cost of nuclear power enough to make it economically viable for data centers and other major electricity consumers. Read Entire Article",
+    "link": "https://www.techspot.com/news/114891-nuclear-industry-trying-new-idea-make-reactors-like.html",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.680023"
+  },
+  {
+    "title": "AI systems are communicating in a secret language that humans can't understand, warns Microsoft",
+    "summary": "In an official blog post, Microsoft President and Vice Chair Brad Smith issued an urgent warning about the novel AI language, describing it as \"opportunistic\" and uninterpretable by humans, making it difficult to monitor. He added that some AI models are increasingly reasoning internally rather than revealing their inner workings,... Read Entire Article",
+    "link": "https://www.techspot.com/news/114885-ai-systems-communicating-secret-language-humans-cant-understand.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.680157"
+  },
+  {
+    "title": "Blizzard takes another year off, pushing BlizzCon to 2028",
+    "summary": "Blizzard said that BlizzCon 2026 was a celebration of both the company's creative prowess and the massive community that continues to embrace its most popular gaming franchises after all these years. Indeed, attendees in Anaheim and people around the world watching the show via livestream were able to witness the... Read Entire Article",
+    "link": "https://www.techspot.com/news/114893-blizzard-takes-another-year-off-pushing-blizzcon-2028.html",
+    "categories": [
+      "AI & ML",
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.680326"
+  },
+  {
+    "title": "Agents are pushing enterprises toward hybrid AI, but the cloud still does most of the work",
+    "summary": "One of the most tangible impacts of using AI-powered agentic applications in business environments is that organizations are tapping into more AI infrastructure and computing resources than ever before. Work with earlier LLM-based chatbots first raised concerns about token spending, but agentic AI applications take the \"tokenomics\" issues to a... Read Entire Article",
+    "link": "https://www.techspot.com/news/114895-agents-pushing-enterprises-toward-hybrid-ai-but-cloud.html",
+    "categories": [
+      "AI & ML",
+      "Semiconductors"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.680519"
+  },
+  {
+    "title": "NAND prices fell for the first time in nearly two years, and analysts now expect the memory crunch to ease sooner",
+    "summary": "The clearest signal came last month, when the contract price of a commodity NAND chip used in smartphones fell for the first time in nearly two years. Market researcher DRAMeXchange put the November decline in a benchmark NAND flash chip, the type used in memory cards and USB drives, at... Read Entire Article",
+    "link": "https://www.techspot.com/news/114889-memory-chip-prices-begin-fall-questions-mount-over.html",
+    "categories": [
+      "Semiconductors"
+    ],
+    "quality_score": 15,
+    "processed_date": "2026-12-09T23:41:59.680706"
+  },
+  {
+    "title": "Physical PlayStation games must be submitted by December 2027 to be eligible for release",
+    "summary": "According to DoesItPlay, a community-driven game preservation project that claims to have seen the memo, Sony is urging developers to submit their game files and artwork for physical production by the deadline. Otherwise, their games could become ineligible for physical releases. The report clarified that Sony will allow games submitted... Read Entire Article",
+    "link": "https://www.techspot.com/news/114892-physical-playstation-games-must-submitted-december-1-2027.html",
     "categories": [
       "Tech News",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.680900"
+  },
+  {
+    "title": "NASA's Roman telescope releases its first images, and they are enormous",
+    "summary": "The pictures look familiar at first glance. Unlike the first James Webb Space Telescope images released in July 2022, which showcased dying stars and nebular gas in remarkable detail, Roman's images feature expansive fields of stars. Read Entire Article",
+    "link": "https://www.techspot.com/news/114886-nasa-roman-telescope-releases-first-images-they-enormous.html",
+    "categories": [
+      "Tech News",
+      "AI & ML"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-09T23:41:59.681071"
+  },
+  {
+    "title": "Samsung's magnetic P7 Wanderer SSD offers 4,000 MB/s speeds and up to 4TB of storage",
+    "summary": "The Wanderer snaps onto the back of a MagSafe- or Qi2-compatible handset. A magnetic case works with other phones, and a stick-on ring lets you attach the drive to a laptop lid. Read Entire Article",
+    "link": "https://www.techspot.com/news/114894-samsung-magnetic-p7-wanderer-ssd-offers-4000-mbs.html",
+    "categories": [
       "Hardware"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.082692"
+    "processed_date": "2026-12-09T23:41:59.681228"
   },
   {
-    "title": "Pirelli brings Cyber Tire system to the US with a Bluetooth sensor that reports pressure, temperature, and tread",
-    "summary": "Tires are the only part of a car that touches the road, and their brand, size, and type affect range, fuel economy, grip, and noise. Yet the car has no idea which tires it is wearing. A vehicle is usually engineered around a few specific tire models, but the replacements... Read Entire Article",
-    "link": "https://www.techspot.com/news/114864-pirelli-brings-cyber-tire-system-us-bluetooth-sensor.html",
+    "title": "World's smallest film camera is shorter than a paper clip and takes real photos",
+    "summary": "Fazekas spent close to a year refining the camera. He built roughly 40 versions before settling on the final one: a 3D-printed body made from two materials and four components. That's a low count for a working camera. A pinhole design needs no glass lens, focusing mechanism, or viewfinder, so... Read Entire Article",
+    "link": "https://www.techspot.com/news/114887-world-smallest-film-camera-smaller-than-paper-clip.html",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.681414"
+  },
+  {
+    "title": "Amazon is testing stair-climbing delivery robots in Austin, and they ride in the van with the driver",
+    "summary": "Called \"Delivery Assistants,\" the robots will reportedly ride in delivery vehicles and assist human workers in carrying packages over the final stretch rather than replace them completely. According to Amazon, the robots will \"maintain or improve\" delivery timings and will always be accompanied by a \"Safety Ambassador\" to oversee deliveries. Read Entire Article",
+    "link": "https://www.techspot.com/news/114881-amazon-testing-stair-climbing-delivery-robots-austin-they.html",
     "categories": [
       "AI & ML"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.082867"
+    "processed_date": "2026-12-09T23:41:59.681557"
   },
   {
-    "title": "Crusader Kings III director apologizes for \"below standard\" AI writing in his game's DLC",
-    "summary": "Crusader Kings III developer Paradox Interactive has come under fire for allegedly leveraging generative AI tools without disclosing their use, as required by Steam's new AI policy. The DLC's store page on Valve's platform quickly received a \"Mostly Negative\" review rating, and the Swedish studio eventually confirmed its use of... Read Entire Article",
-    "link": "https://www.techspot.com/news/114875-crusader-kings-iii-director-apologizes-below-standard-ai.html",
+    "title": "The CIA is now briefing OpenAI, Anthropic and Google on China's AI work",
+    "summary": "One current US official and two former officials confirmed the program. The Washington Post reported the arrangement, which had not been disclosed before. Read Entire Article",
+    "link": "https://www.techspot.com/news/114884-cia-now-briefing-openai-anthropic-google-china-ai.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.681662"
+  },
+  {
+    "title": "Cleveland is ditching Flock's license plate readers, but the cameras aren't going away",
+    "summary": "After months of debate over government surveillance, council members voted 9-6 to pass the legislation. The contract authorizes approximately $264,000 in annual spending for 100 stationary cameras and 10 mobile units from Axon. Read Entire Article",
+    "link": "https://www.techspot.com/news/114890-cleveland-ditching-flock-license-plate-readers-but-cameras.html",
+    "categories": [
+      "Semiconductors"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.681772"
+  },
+  {
+    "title": "The UK's social media ban could hit 150 sites, including YouTube, Twitch, and Discord",
+    "summary": "The United Kingdom has outlined the conditions for a social media ban for under-16s that goes into effect May 26, 2027. The law is expected to restrict access to the same major networks Australia moved against late last year, including Facebook, X, Instagram, Reddit, Snapchat, TikTok, Threads, YouTube, and Twitch.... Read Entire Article",
+    "link": "https://www.techspot.com/news/114880-uk-social-media-ban-could-hit-150-sites.html",
     "categories": [
       "AI & ML",
       "Hardware"
     ],
-    "quality_score": 10,
-    "processed_date": "2026-12-08T20:52:05.083049"
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.681888"
   },
   {
-    "title": "TSMC's CEO jokes that chip shortage is the fault of ASML, Applied Materials and Lam Research",
-    "summary": "Wei began the speech with what he called two clarifications. The first was for TSMC's customers. \"First, I want to tell my customers I don't have any more wafers to share with you,\" he said, according to a recording posted by Fireside Alpha on X. The second he described as... Read Entire Article",
-    "link": "https://www.techspot.com/news/114867-tsmc-ceo-publicly-calls-out-equipment-suppliers-over.html",
+    "title": "Anthropic bans Claude from developing new ways to crack encryption",
+    "summary": "\"AI's capabilities in math and cryptography are improving rapidly, and our safeguards need to keep pace,\" the Anthropic co-founder Sam McCandlish said on X. \"Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders.\" Read Entire Article",
+    "link": "https://www.techspot.com/news/114888-anthropic-bans-claude-developing-new-ways-crack-encryption.html",
     "categories": [
-      "Semiconductors",
       "AI & ML"
     ],
-    "quality_score": 10,
-    "processed_date": "2026-12-08T20:52:05.083219"
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.681998"
   },
   {
-    "title": "TeamViewer urges users to update immediately after critical security flaw",
-    "summary": "TeamViewer has released an urgent security update fixing a maximum-severity vulnerability (CVSS 10.0) that could allow attackers to remotely execute code on affected devices without authentication or user interaction. For those considering alternatives , RustDesk offers a free, open-source remote desktop solution, while AnyDesk is another popular option. Read Entire Article",
-    "link": "https://www.techspot.com/downloads/4636-teamviewer.html",
+    "title": "Google launches Nano Banana 3 with layers, transparent PNG output and SVG support for developers",
+    "summary": "Nano Banana 3 follows a run of new text and audio models from the company, and Google is pitching accuracy as much as new features. The model draws on Gemini's real-world knowledge, and the company says results should hold up better when a user uploads a reference image or makes... Read Entire Article",
+    "link": "https://www.techspot.com/news/114883-google-launches-nano-banana-3-layers-transparent-png.html",
     "categories": [
-      "Hardware",
-      "Tech News"
+      "Tech News",
+      "AI & ML"
     ],
-    "quality_score": 10,
-    "processed_date": "2026-12-08T20:52:05.083421"
+    "quality_score": 5,
+    "processed_date": "2026-12-09T23:41:59.682112"
   },
   {
-    "title": "Fan-made Quake II RTX fork adds path tracing to Doom 3, Quake, and Quake III",
-    "summary": "Weirdly, Nvidia's own developers once ruled out DLSS for Quake II RTX. Back in 2021, one of them explained that the game's open-source GPL license doesn't mix with closed tech like Nvidia's upscaler. That's why the game received AMD's open FSR upscaler instead. Read Entire Article",
-    "link": "https://www.techspot.com/news/114870-fan-made-quake-ii-rtx-fork-adds-path.html",
+    "title": "AM4 vs. AM5: Is the Upgrade Worth It Yet? Ryzen 5800X3D vs. 9800X3D Gaming Bench",
+    "summary": "How much gaming performance are you leaving on the table with AM4? We test the Ryzen 7 5800X3D against the 9800X3D across 14 games with GPU data at 1080p, 1440p, and 4K to see if an upgrade makes any sense. Read Entire Article",
+    "link": "https://www.techspot.com/review/3206-amd-am4-vs-am5-upgrade/",
     "categories": [
       "GPUs",
       "AI & ML"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.083596"
+    "quality_score": 10,
+    "processed_date": "2026-12-09T23:41:59.682219"
   },
   {
-    "title": "War Thunder is shutting down its forum, ending an era of military secrets leaking over tank specs",
-    "summary": "\"As the online world continues to develop, the official War Thunder forums are being replaced by other, faster methods of communication,\" Gaijin said in a post. It doesn't mention the leaks. It sends users to a new Discord server and to the company's social media channels. It also acknowledges what... Read Entire Article",
-    "link": "https://www.techspot.com/news/114866-war-thunder-shutting-down-forum-ending-era-military.html",
+    "title": "A secret code in Rayman game unlocks a message telling Ubisoft that AI can't replace human developers",
+    "summary": "Rayman Legends Retold is Ubisoft's latest attempt to revitalize the platforming series starring PC gaming's favorite limbless hero. According to a newly unveiled \"secret\" audio message, the game has also been drafted into an anti-AI manifesto of sorts. The unnamed developers who hid it appear to fear for their future,... Read Entire Article",
+    "link": "https://www.techspot.com/news/114879-secret-code-rayman-game-unlocks-message-telling-ubisoft.html",
     "categories": [
       "AI & ML",
       "Hardware"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.083773"
-  },
-  {
-    "title": "Delta Air Lines sued over claims it uses AI and personal data to set ticket prices",
-    "summary": "In a proposed class action filed in US District Court in Georgia on December 1, the eight plaintiffs claim that Delta broke two promises it makes in its Contract of Carriage. One is to offer customers \"the lowest applicable published fare\" when they book directly with the airline, while the... Read Entire Article",
-    "link": "https://www.techspot.com/news/114873-delta-sued-over-claims-uses-ai-personal-data.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.083944"
-  },
-  {
-    "title": "A new material discovered by AI could double hard drive storage density",
-    "summary": "Those researchers work at Japan's National Institute for Materials Science (NIMS). Their paper, published last week in npj Computational Materials, describes a film with magnetic grains under 5 nanometers wide. According to the team, that could let a platter hold roughly twice as much data per square inch as those... Read Entire Article",
-    "link": "https://www.techspot.com/news/114860-new-material-discovered-ai-could-double-hard-drive.html",
-    "categories": [
-      "AI & ML",
-      "Semiconductors"
-    ],
     "quality_score": 10,
-    "processed_date": "2026-12-08T20:52:05.084119"
-  },
-  {
-    "title": "Nvidia shareholder sues board for bringing back Jensen Huang",
-    "summary": "Nvidia shareholder Rob Jennis, acting as trustee of The Jennis Trust, filed the lawsuit in Delaware's Court of Chancery against Nvidia's board. The complaint names Huang and ten other directors as defendants, alleging that the board put Huang's interests ahead of the company's when it voted to reinstate him. Read Entire Article",
-    "link": "https://www.techspot.com/news/114871-nvidia-shareholder-sues-board-bringing-back-jensen-huang.html",
-    "categories": [
-      "Hardware",
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.084317"
-  },
-  {
-    "title": "Micron exits mobile NAND market to focus on AI data center demand",
-    "summary": "Micron CEO Sanjay Mehrotra confirmed that his company is effectively ending its supply of NAND flash chips to mobile device manufacturers. The US chipmaker is shifting its focus toward data center products, leaving smartphones and other edge computing markets to competing memory suppliers such as Sandisk. Read Entire Article",
-    "link": "https://www.techspot.com/news/114861-micron-exits-mobile-nand-market-focus-ai-data.html",
-    "categories": [
-      "AI & ML",
-      "Semiconductors"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.084493"
-  },
-  {
-    "title": "Offices are 50% full for the first time since 2020, but workers are avoiding open areas",
-    "summary": "XY Sense, which provides workplace occupancy and commercial real estate intelligence, gathered the readings during the second and third quarters of this year. It says utilization averaged 46% across the two quarters, up from 43% in 2025 and 27% in 2023. Summer did little to dent attendance. July came in... Read Entire Article",
-    "link": "https://www.techspot.com/news/114865-offices-50-full-first-time-since-2020-but.html",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.084665"
-  },
-  {
-    "title": "SpaceX's plan for up to a million satellites faces warnings of orbital chaos and potential legal challenges",
-    "summary": "SpaceX filed its application back in January, with the FCC approving it at the end of November. The company originally said the first satellites could be launched as early as 2028, though Elon Musk now thinks they could arrive in the third quarter of 2027. Read Entire Article",
-    "link": "https://www.techspot.com/news/114868-spacex-million-satellite-project-faces-warnings-orbital-chaos.html",
-    "categories": [
-      "AI & ML",
-      "Tech News"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-08T20:52:05.084839"
-  },
-  {
-    "title": "Hackers may be exploiting an unpatched flaw in Team Fortress 2, Garry's Mod and other older Valve games",
-    "summary": "Posts on Discord, Steam community forums, Reddit, GitHub, and elsewhere claim hackers are exploiting an unpatched security flaw to run arbitrary code via PC games running on the original Source engine. Affected titles include Team Fortress 2, Garry's Mod, Left 4 Dead, Left 4 Dead 2, Day of Defeat, Counter-Strike:... Read Entire Article",
-    "link": "https://www.techspot.com/news/114862-hackers-may-exploiting-unpatched-flaw-team-fortress-2.html",
-    "categories": [
-      "AI & ML",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-08T20:52:05.085020"
-  },
-  {
-    "title": "What's the biggest tech acquisition in history?",
-    "summary": "Who wrote the biggest check in tech history: Microsoft, Dell, Zuckerberg, Elon, or SpaceX's latest shopping spree? Read Entire Article",
-    "link": "https://www.techspot.com/trivia/79-biggest-tech-acquisition-history/",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-08T20:52:05.085170"
+    "processed_date": "2026-12-09T23:41:59.682363"
   }
 ]
