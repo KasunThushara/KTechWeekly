@@ -1,225 +1,349 @@
 [
   {
-    "title": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028",
-    "summary": "In 2028, F1 teams can finally use GPUs and machine learning to speed up aerodynamics simulations.",
-    "link": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
+    "title": "Intel Nova Lake CPUs unlock native DDR5-8000, but 32GB kits start at $710",
+    "summary": "Leaked motherboard diagram suggests next-generation Intel Nova Lake desktop processors will natively support DDR5-8000, meaning memory could easily cost more than the flagship SKU.",
+    "link": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.133994"
+  },
+  {
+    "title": "Bipartisan SAFE and TRACE bills target AI with strict developer liability",
+    "summary": "The pair of U.S. bipartisan bills, SAFE AI and TRACE Acts, both seek to begin tighter regulation over AI models in the nation, with controversial proposals in tow.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.134084"
+  },
+  {
+    "title": "Modder builds functioning PS2 emulator inside GTA 6's in-game console",
+    "summary": "The mod lets you play various PS2 games without ever exiting GTA 6.",
+    "link": "https://www.tomshardware.com/video-games/console-gaming/modder-runs-a-ps2-emulator-inside-gta-6s-in-game-console-gta-vice-city-stories-is-among-the-games-you-can-play-on-jasons-tv",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-15T05:39:59.134152"
+  },
+  {
+    "title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
+    "summary": "Larger CoWoS packages, advanced HBM base dies, and vertically integrated memory enable unprecedented bandwidth for future AI accelerators.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
     "categories": [
       "AI & ML",
+      "Semiconductors"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.134232"
+  },
+  {
+    "title": "Wikipedia owner says hardware costs have tripled in one year, pushing $13 million",
+    "summary": "Wikimedia estimates a tripling in hardware costs due to the AI data center craze.",
+    "link": "https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers",
+    "categories": [
+      "Hardware",
+      "AI & ML"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-15T05:39:59.134307"
+  },
+  {
+    "title": "Enthusiast builds open-source photogrammetry 3D scanner using Lego and an ESP32",
+    "summary": "This open-source 3D scanner is made of LEGO and affordable electronics to capture 3D objects using photogrammetry.",
+    "link": "https://www.tomshardware.com/3d-printing/3d-scanning/enthusiast-builds-open-source-photogrammetry-3d-scanner-using-lego-and-an-esp32-microcontroller-handles-servo-motors-to-manipulate-subject-automatically-captures-images-on-smartphone-via-bluetooth",
+    "categories": [
       "Hardware"
     ],
     "quality_score": 0,
-    "processed_date": "2026-12-14T00:08:06.578991"
+    "processed_date": "2026-12-15T05:39:59.134396"
   },
   {
-    "title": "Uniformation S10 resin 3D printer review: Less mess with automated washing and drying",
-    "summary": "Uniformation s S10 is a resin 3D printer with a built-in wash station and heated drying. However, you still remove the supports and cure the print yourself. The S10 also has a heated vat, air filtration, and a camera.",
-    "link": "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying",
+    "title": "Sapphire Japan warns that AMD Radeon graphics card prices will get another hike soon",
+    "summary": "Sapphire Japan has dropped a heavy hint to suggest that its Radeon graphics card prices are set to rise again soon.",
+    "link": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
+    "categories": [
+      "GPUs",
+      "AI & ML"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-15T05:39:59.134471"
+  },
+  {
+    "title": "Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually much lower than 10%, but warns AI is still unpredictable",
+    "summary": "In an interview with CBS' 60 Minutes program, Anthropic CEO Dario Amodei shared his belief that AI has a \"much lower\" than 10% chance of eliminating the human race, but that government regulation needs to be better.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-ceo-dario-amodei-says-the-risk-of-human-extinction-from-ai-is-actually-much-lower-than-10-percent-but-warns-ai-is-still-unpredictable-claims-rival-tech-leaders-treat-safety-like-a-simple-bug-to-fix-and-calls-for-regulatory-speed-limit",
+    "categories": [
+      "AI & ML",
+      "Semiconductors"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.134558"
+  },
+  {
+    "title": "U.S. imposes worldwide export curbs on backside power delivery EDA tools and process node recipes",
+    "summary": "U.S. introduces worldwide export controls on EDA tools that are used to design backside power delivery networks, process recipes.",
+    "link": "https://www.tomshardware.com/tech-industry/semiconductors/u-s-imposes-worldwide-export-curbs-on-backside-power-delivery-eda-tools-and-process-node-recipes-rules-hit-intels-overseas-fabs-and-tsmc-a16-customers",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.134639"
+  },
+  {
+    "title": "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC",
+    "summary": "Kamil Skowron s open-source VRAMShare lets Nvidia and AMD Radeon GPUs in one Linux PC share VRAM directly, skipping system RAM.",
+    "link": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
+    "categories": [
+      "GPUs",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.134720"
+  },
+  {
+    "title": "Solidigm packs 2.5 Tb into 240-layer PLC 3D NAND for hyperscale SSDs",
+    "summary": "Solidigm is set to disclose its PLC 3D NAND memory device at the International Solid-State Circuits Conference (ISSCC) next February. The device features an unprecedented 2.5 Tb capacity using just 240 layers and will be used for hyperscale SSDs to provide industry-leading storage density.",
+    "link": "https://www.tomshardware.com/pc-components/storage/solidigm-packs-2-5-tb-into-240-layer-plc-3d-nand-for-hyperscale-ssds-5-bit-per-cell-floating-gate-memory-targets-read-intensive-hyperscale-ssds",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.134806"
+  },
+  {
+    "title": "Save $100 on Bambu Lab's award-winning P2S 3D printer and AMS 2 Pro multicolor combo at Best Buy now just $649",
+    "summary": "Bambu Lab's P1S refresh, the P2S, is available in a combo bundle with the AMS 2 Pro multicolor unit at Best Buy with a $100 saving.",
+    "link": "https://www.tomshardware.com/3d-printing/save-usd100-on-bambu-labs-award-winning-p2s-3d-printer-and-ams-2-pro-multicolor-combo-at-best-buy-now-just-usd649",
+    "categories": [
+      "AI & ML",
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.134880"
+  },
+  {
+    "title": "Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia s vGPU license",
+    "summary": "Open-IOV-RS, a Rust fork of Open-IOV, lets four VMs share one GeForce RTX 3090 with stock Nvidia drivers and no vGPU license.",
+    "link": "https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance",
+    "categories": [
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.134950"
+  },
+  {
+    "title": "Orange Pi 4 Pro SBC used as a ~5W network-connected AI accelerator",
+    "summary": "Many Arm Linux SBCs come with an SoC featuring an AI accelerator for computer vision or LLM/VLM workloads, and implementations usually work in a standalone way with all processing happening on the board itself. But Jeremy Ray had another idea and decided to leverage the 3 TOPS NPU in the Allwinner A733 SoC by transforming its Orange Pi 4 Pro SBC into a low-power, network-connected AI accelerator, offloading processing of four concurrent RTSP video feeds using the YOLOv5s model. Jeremy could have added a graphics card to a PCIe slot in his workstation and used an AI cloud service. Instead, he selected a cheap Orange Pi 4 Pro SBC with 4GB of RAM, an active cooler, and a dedicated Gigabit Ethernet connection on his local network. The workstation supplies the workload, namely four concurrent RTSP video feeds encoded and streamed on the fly at 640 640 input resolution, while [...] The post Orange Pi 4 Pro SBC used as a ~5W network-connected AI accelerator appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/15/orange-pi-4-pro-sbc-used-as-a-5w-network-connected-ai-accelerator/",
+    "categories": [
+      "Hardware",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.135356"
+  },
+  {
+    "title": "Ronetix OSM v1.2 carrier board with LGA662 socket enables module switching without soldering",
+    "summary": "Ronetix RNX-OSM-CARRIER v2.0 is a carrier board for Open Standard Modules (OSM v1.2) in sizes S, M, and L that features an LGA622 socket to easily switch between modules. OSM modules are designed to be soldered on a carrier board, but during development and when testing OSM modules during production, it s not always practical to solder modules on a carrier board, especially when evaluating multiple OSM solutions. The Ronetix carrier board fixes that. Ronetix RNX-OSM-CARRIER v2.0 specifications: LGA662 socket for OSM v1.2 modules compatible with sizes S, M, and L. Custom-designed press plate in the lid made to fit a specific module (made from a 3D STEP model) Storage MicroSD card slot Display Interfaces HDMI, dual-channel LVDS, MIPI-DSI (Raspberry Pi CM4 IO board pinout), RGB display headers Camera Interfaces 2x 4-lane MIPI-CSI connectors (Raspberry Pi CM4 IO board pinout) Audio PMOD Type 7 (I2S) connector, e.g., [...] The post Ronetix OSM v1.2 carrier board with LGA662 socket enables module switching without soldering appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/14/ronetix-osm-v1-2-carrier-board-with-lga662-socket-enables-module-switching-without-soldering/",
+    "categories": [
+      "Hardware",
+      "AI & ML"
+    ],
+    "quality_score": 15,
+    "processed_date": "2026-12-15T05:39:59.135503"
+  },
+  {
+    "title": "Pironman 5 Ultra A Raspberry Pi 5 enclosure with built-in UPS, two M.2 PCIe sockets",
+    "summary": "When I reviewed the Pironman 5 Pro MAX Raspberry Pi 5 enclosure, I was also sent a PiPower 5 UPS board. While the UPS solution worked, it wasn t ideal because the board had to connect to the 40-pin GPIO connector, and both the batteries and UPS board were mounted outside the enclosure instead of inside. SunFounder has now launched a proper Raspberry Pi 5 case with a built-in UPS using a 7.4V/2000 mAh battery. The Pironman 5 Ultra still features two M.2 PCIe sockets for NVMe storage or AI accelerators, three PWM Fans, a small information OLED, built-in speakers, full-size HDMI ports, and more. Pironman 5 Ultra enclosure specifications: Designed for the Raspberry Pi 5 and compatible SBCs Storage Pironman 5 Dual NVMe PiP supporting 2x M.2 2230, 2242, 2260, or 2280 NVMe SSDs at up to PCIe 2.0 x1 speeds due to the switch used; RAID 0/1 support MicroSD [...] The post Pironman 5 Ultra A Raspberry Pi 5 enclosure with built-in UPS, two M.2 PCIe sockets appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/14/pironman-5-ultra-a-raspberry-pi-5-enclosure-with-built-in-ups-two-m-2-pcie-sockets/",
     "categories": [
       "Hardware",
       "Tech News"
     ],
     "quality_score": 10,
-    "processed_date": "2026-12-14T00:08:06.579100"
+    "processed_date": "2026-12-15T05:39:59.135635"
   },
   {
-    "title": "Tesla Cybercab rider held hostage by a cat during $5-per-ride Miami launch",
-    "summary": "A stalled robotaxi rider declared 'OMG, I'm being held hostage by a cat!' in a video clip that struck Elon Musk's funny bone.",
-    "link": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
+    "title": "GeoShake T1 Pro earthquake monitoring sensor features a 4.5 Hz geophone, 32-bit ADC, WiFi 6, and PoE",
+    "summary": "The GeoShake T1 Pro is an earthquake-monitoring and early-warning sensor with a 4.5 Hz vertical geophone, a 32-bit delta-sigma ADC, and a three-axis MEMS accelerometer. The specifications also list a dual-core RISC-V processor clocked up to 400 MHz (most likely an ESP32-P4), with 32MB PSRAM, 32MB flash, and a separate wireless module (likely an ESP32-C6) providing WiFi 6, Bluetooth LE, and IEEE 802.15.4 connectivity. Designed for residential, scientific, and industrial applications, the seismic monitoring sensor supports local earthquake detection without relying on a cloud service and features a microSD card slot for local data storage, an optional GNSS module for precise time synchronization, two isolated RS485 interfaces, two digital inputs, and two relay outputs for integration with building automation systems. GeoShake T1 Pro specifications: MCU Dual-core RISC-V microcontroller (probably Espressif Systems ESP32-P4) @ up to 400 MHz System Memory 32MB PSRAM Storage 32MB onboard flash microSD card slot Networking [...] The post GeoShake T1 Pro earthquake monitoring sensor features a 4.5 Hz geophone, 32-bit ADC, WiFi 6, and PoE appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/14/geoshake-t1-pro-earthquake-monitoring-sensor-features-a-4-5-hz-geophone-32-bit-adc-wifi-6-and-poe/",
     "categories": [
-      "Tech News"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-14T00:08:06.579186"
-  },
-  {
-    "title": "Electronics whiz stranded by proprietary Sony SSD, so they built their own",
-    "summary": "Electronics wizard Dosdude1 gave a retrolicious Sony Vaio P-Series UMPC a new lease of life after its SSD failed and has shared the custom replacement drive design on GitHub.",
-    "link": "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again",
-    "categories": [
-      "AI & ML",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-14T00:08:06.579278"
-  },
-  {
-    "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
-    "summary": "City defense game Kyiv 2027 is scheduled for launch at the end of 2027.",
-    "link": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
-    "categories": [
-      "AI & ML",
-      "Tech News"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-14T00:08:06.579356"
-  },
-  {
-    "title": "China showcases 1,010-drone swarm warfare drill at Airshow China 2026",
-    "summary": "A video from Airshow China 2026 captures a simulated assault on a strategic Chinese facility by a 400-strong drone swarm being countered by a throng of 610 interceptor drones.",
-    "link": "https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense",
-    "categories": [
-      "AI & ML",
+      "Hardware",
       "Semiconductors"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-14T00:08:06.579458"
+    "quality_score": 10,
+    "processed_date": "2026-12-15T05:39:59.135794"
   },
   {
-    "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
-    "summary": "SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up from one year at its best.",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
-    "categories": [
-      "Semiconductors"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-14T00:08:06.579540"
-  },
-  {
-    "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
-    "summary": "Huawei set to detail its custom high-bandwidth memory with a 4,096 interface at the ISSCC 2027.",
-    "link": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-14T00:08:06.579619"
-  },
-  {
-    "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
-    "summary": "Five TSMC Lego sets are up for pre-order on the official employee store.",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
-    "categories": [
-      "Semiconductors"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-14T00:08:06.579694"
-  },
-  {
-    "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
-    "summary": "Deleted lines in GitHub posts say Baidu trained ERNIE-5.5-Omni-Flash on 768 nodes of Nvidia B300-class B30Z GPUs.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
-    "categories": [
-      "AI & ML",
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-14T00:08:06.579773"
-  },
-  {
-    "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
-    "summary": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
-    "link": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
+    "title": "Huang s exit gives physical AI firms reason to break the Nvidia habit",
+    "summary": "Some companies had already wanted to move away from Nvidia s CUDA software, and might want to further diversify architectures in robots and other machines.",
+    "link": "https://www.fiercesensors.com/sensors-fusion/huangs-exit-gives-physical-ai-firms-reason-break-nvidia-habit",
     "categories": [
       "GPUs",
-      "Tech News"
+      "AI & ML"
     ],
     "quality_score": 10,
-    "processed_date": "2026-12-14T00:08:06.579855"
+    "processed_date": "2026-12-15T05:39:59.136797"
   },
   {
-    "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond",
-    "summary": "The games delayed the AI agents by over 45 minutes and reduced their success rate by 21%.",
-    "link": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+    "title": "A Bitcoin exodus may be underway and even the diehards are moving coins",
+    "summary": "Bitcoin can't seem to catch a break in 2026. High interest rates, the lack of clear US government policy on cryptocurrency, a record-setting heist and outflows from major investors have erased most of its value since last year's peak. With big investors heading for the exits, some might say Bitcoin's... Read Entire Article",
+    "link": "https://www.techspot.com/news/114961-bitcoin-exodus-may-underway-even-diehards-moving-coins.html",
+    "categories": [
+      "Semiconductors"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.136963"
+  },
+  {
+    "title": "OpenAI's Skydive lets ChatGPT operate your computer, but this time it's 20x faster than before",
+    "summary": "OpenAI has introduced Skydive, a new ChatGPT feature that lets you control your computer by speaking or typing instructions. Unlike previous iterations of the technology, Skydive responds almost instantaneously, moving the cursor, typing, and navigating applications while users are still describing what they want to accomplish. Read Entire Article",
+    "link": "https://www.techspot.com/news/114962-openai-skydive-chatgpt-operate-computer-but-time-20x.html",
+    "categories": [
+      "AI & ML",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.137103"
+  },
+  {
+    "title": "Fujifilm warns customers against installing vibe-coded firmware on its cameras",
+    "summary": "Fujifilm's latest official notice is all about vibe coding and the issues that firmware modified by AI agents can cause for the company's digital cameras. The manufacturer highlights how \"certain\" websites, social media platforms, and forums are spreading modified versions of the built-in software included with its cameras. Of course,... Read Entire Article",
+    "link": "https://www.techspot.com/news/114958-fujifilm-warns-customers-against-installing-vibe-coded-firmware.html",
     "categories": [
       "AI & ML"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-14T00:08:06.579933"
+    "processed_date": "2026-12-15T05:39:59.137237"
   },
   {
-    "title": "Meta Muse Charm A Snapdragon Wear Elite-powered pocket AI assistant with 5G RedCap cellular connectivity",
-    "summary": "Meta Muse Charm is a keychain-sized AI assistant built around a Qualcomm Snapdragon Wear Elite SoC with 4GB RAM and 64GB of onboard storage. Designed to give access to the company s Muse personal AI agent without needing a nearby smartphone, the device features a 2-inch OLED touchscreen, 5G RedCap, WiFi 6, Bluetooth 6.0, and GPS. The device also integrates a 9MP rear camera, a 5MP front-facing camera, a three-microphone array and a speaker for voice interaction, and a fingerprint sensor for authentication. The 72-gram device features a translucent enclosure with an IP54 rating and a rechargeable battery good for up to 24 hours on a single charge. Meta Muse Charm specifications: SoC Qualcomm Snapdragon Wear Elite CPU Five-core Arm processor with one Cortex-A78 core at up to 2.1 GHz and four Cortex-A55 cores GPU Qualcomm Adreno GPU AI accelerator Qualcomm Hexagon NPU delivering up to 12 [...] The post Meta Muse Charm A Snapdragon Wear Elite-powered pocket AI assistant with 5G RedCap cellular connectivity appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/13/meta-muse-charm-a-snapdragon-wear-elite-powered-pocket-ai-assistant-with-5g-redcap-cellular-connectivity/",
+    "title": "Texas grid operator says most planned data centers don't even have a customer yet",
+    "summary": "The survey traces back to August, when Governor Greg Abbott paused new data center approvals until every project waiting for power could be audited. ERCOT, which runs most of the state's grid, published the results last week. Of the 429 facilities it analyzed, 286 said no one had signed on... Read Entire Article",
+    "link": "https://www.techspot.com/news/114957-texas-grid-operator-most-planned-data-centers-dont.html",
     "categories": [
-      "Semiconductors",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.137404"
+  },
+  {
+    "title": "Cinebench R23 remains a favorite for testing CPU performance",
+    "summary": "Want to see how your CPU stacks up against others? Cinebench R23 remains a popular, free benchmarking tool for enthusiasts, with single- and multi-core tests and years of results available for comparison. It's also useful for monitoring temperatures and sustained performance under load. While the newer Cinebench 2026 adds GPU testing and a more demanding rendering engine, R23 remains a reliable choice for CPU testing and tuning. Read Entire Article",
+    "link": "https://www.techspot.com/downloads/7579-cinebench-r23.html",
+    "categories": [
+      "AI & ML",
+      "Hardware"
+    ],
+    "quality_score": 15,
+    "processed_date": "2026-12-15T05:39:59.137561"
+  },
+  {
+    "title": "Server makers just had a record $227.6 billion quarter, up 97% year over year",
+    "summary": "According to IDC's latest tracking data, the server market amounted to $227.6 billion in vendor revenue during the third quarter of 2026. The research firm has never tracked a quarter this big the previous record, $166.3 billion, was set in the second quarter of 2026. Vendors have almost doubled... Read Entire Article",
+    "link": "https://www.techspot.com/news/114955-server-makers-had-record-2276-billion-quarter-up.html",
+    "categories": [
       "Hardware"
     ],
     "quality_score": 10,
-    "processed_date": "2026-12-14T00:08:06.580472"
+    "processed_date": "2026-12-15T05:39:59.137692"
   },
   {
-    "title": "Nvidia CEO Jensen is out after reports of affairs; focus shifts to replacement, probes",
-    "summary": "CFO Colette Kress was named interim CEO as long-term replacement search begins.",
-    "link": "https://www.fiercesensors.com/sensors-fusion/nvidia-ceo-jensen-out-after-reports-affairs-focus-shifts-replacement-probes",
+    "title": "Apple is preparing a massive product blitz for the iPhone's 20th anniversary",
+    "summary": "Bloomberg's Mark Gurman believes Apple will go all-out for the 20th anniversary of the iPhone. The festivities will start early in the year with the introduction of the standard iPhone and the iPhone 18e, an entry-level iPad refresh, the launch of an updated MacBook Neo, and a MacBook Air refresh... Read Entire Article",
+    "link": "https://www.techspot.com/news/114956-apple-preparing-massive-product-blitz-iphone-20th-anniversary.html",
+    "categories": [
+      "AI & ML",
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.137826"
+  },
+  {
+    "title": "AI chatbots are leading hikers up mountains they can't get back down",
+    "summary": "That cliff nearly killed 41-year-old hiker Scott DeCordova in July. When he asked ChatGPT for a quicker way up California's Carson Peak, it presented its answer as the route local climbers use. It even mapped out an alternative way down, claiming it was safer than descending the loose face. Read Entire Article",
+    "link": "https://www.techspot.com/news/114953-ai-chatbots-leading-hikers-up-mountains-they-cant.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.137957"
+  },
+  {
+    "title": "GZDoom is officially dead, a year after AI-generated code tore its community apart",
+    "summary": "GZDoom creator Christoph \"Graf Zahl\" Oelckers has recently \"archived\" the project's GitHub repository , putting an end to one of the most popular porting projects of Doom's original source code. Read Entire Article",
+    "link": "https://www.techspot.com/news/114947-gzdoom-officially-dead-year-after-ai-generated-code.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.138078"
+  },
+  {
+    "title": "Asus teases \"next-generation graphics cards\" for CES 2027, sparking RDNA 5 speculation",
+    "summary": "Asus writes that its CES 2027 lineup will feature next-generation graphics cards and power solutions, the latest additions to the ROG Zephyrus lineup, cutting-edge ROG Swift OLED displays, immersive extended reality (XR) experiences, and a broad portfolio of gaming peripherals. Read Entire Article",
+    "link": "https://www.techspot.com/news/114954-asus-teases-next-generation-graphics-cards-ces-2027.html",
+    "categories": [
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.138204"
+  },
+  {
+    "title": "Xbox suspended players for unlocking a GTA VI achievement containing profanity",
+    "summary": "The achievement is awarded for completing the main missions in chapter 2 of Rockstar's smash hit, so a lot of people have earned it. But some of these players discovered that their accounts had been suspended. Read Entire Article",
+    "link": "https://www.techspot.com/news/114951-xbox-suspended-players-unlocking-gta-vi-achievement-containing.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.138325"
+  },
+  {
+    "title": "F1 teams will finally be allowed to use GPUs and AI to design their cars",
+    "summary": "F1's governing body signed off on the change last Thursday at the same meeting where it confirmed the sport's return to V8 engines in 2030. An FIA spokesperson told The Race that the current aero testing limits were \"originally designed around CPU-based computing.\" Read Entire Article",
+    "link": "https://www.techspot.com/news/114952-f1-teams-finally-allowed-use-gpus-ai-design.html",
     "categories": [
       "AI & ML",
       "GPUs"
     ],
-    "quality_score": 0,
-    "processed_date": "2026-12-14T00:08:06.581732"
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.138478"
   },
   {
-    "title": "Physical AI depends on sensor redundancy. Does it need Nvidia redundancy too?",
-    "summary": "Robot makers increasingly rely on Nvidia not only for compute, but for simulation, training and AI software. Recent reports of CEO Jensen Huang's affairs raise questions about how much of physical AI should depend on one company.",
-    "link": "https://www.fiercesensors.com/sensors-fusion/physical-ai-depends-sensor-redundancy-does-it-need-nvidia-redundancy-too",
+    "title": "Flock cameras are still recording months after Illinois city banned police from using them",
+    "summary": "In September, Berwyn, Illinois, Mayor Robert Lovero issued an executive order prohibiting the city's police department from using the installed Flock cameras. He said he did not intend for the city to resume or renew the program. Read Entire Article",
+    "link": "https://www.techspot.com/news/114950-flock-cameras-recording-months-after-illinois-city-banned.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-15T05:39:59.138607"
+  },
+  {
+    "title": "This browser extension automatically claims free games from Steam, Epic, and more",
+    "summary": "Free Game Claimer does exactly what its name suggests. Available for free through the Chrome Web Store or Firefox, it checks Steam, the Epic Games Store, GOG, IndieGala, and Prime Gaming for any free games and automatically adds them to user accounts. Read Entire Article",
+    "link": "https://www.techspot.com/news/114949-browser-extension-automatically-claims-free-games-steam-epic.html",
     "categories": [
       "AI & ML",
       "GPUs"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-14T00:08:06.581837"
+    "processed_date": "2026-12-15T05:39:59.138733"
   },
   {
-    "title": "HDMI copy protection wasn't cracked monitor makers left the keys in plain sight",
-    "summary": "HDCP sits between a playback device a PC, console or streaming box and the screen attached to it. The video signal is scrambled as it crosses the cable so it cannot be recorded. Before sending anything, the source verifies that the display is licensed by DCP, the consortium... Read Entire Article",
-    "link": "https://www.techspot.com/news/114943-hdcp-2x-copy-protection-cracked-keys-ai-agent.html",
+    "title": "How Much More Expensive Can GPUs Get?",
+    "summary": "Graphics card prices have already blown past our worst-case predictions . With memory costs still climbing, we revisit our pricing models to see just how much worse things could get for PC gamers. Read Entire Article",
+    "link": "https://www.techspot.com/article/3207-how-much-more-expensive-gpu/",
     "categories": [
-      "AI & ML",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-14T00:08:06.581933"
-  },
-  {
-    "title": "Someone finally made Samsung's Galaxy Watch 7 work with an iPhone",
-    "summary": "Developer Sherif Rahim has released a free open-source app named Galaxios that helps pair a Galaxy Watch 7 to an iPhone. Based on the WatchBridge project, Galaxios comes as a two-app bundle one for the watch and an optional one for the iPhone \"mostly\" vibe-coded using Claude. Do... Read Entire Article",
-    "link": "https://www.techspot.com/news/114940-someone-finally-made-samsung-galaxy-watch-7-work.html",
-    "categories": [
-      "AI & ML",
-      "Tech News"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-14T00:08:06.582026"
-  },
-  {
-    "title": "IBM says quantum computing will be a $30 billion business within a decade",
-    "summary": "CEO Arvind Krishna told analysts that clients are already getting advantages from the technology, even though it isn't ready for broad commercial use. \"We're not saying that it's commercial yet, but it will be in about two years,\" he said. He added that the case for scaling goes beyond the... Read Entire Article",
-    "link": "https://www.techspot.com/news/114944-ibm-quantum-computing-30-billion-business-within-decade.html",
-    "categories": [
+      "GPUs",
       "AI & ML"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-14T00:08:06.582118"
-  },
-  {
-    "title": "VMware Workstation Pro lets you experiment with Windows and Linux without risking your PC",
-    "summary": "Want to try Linux, test unfamiliar software, or experiment with system settings without messing up your PC? VMware Workstation lets you create virtual machines, each running its own operating system. You can take snapshots, roll back when something breaks, and even clone entire setups for testing. Best of all, it's free. Read Entire Article",
-    "link": "https://www.techspot.com/downloads/189-vmware-workstation-for-windows.html",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-14T00:08:06.582216"
-  },
-  {
-    "title": "This new DOS emulator builds a virtual retro PC tailored to each game",
-    "summary": "The project comes from a developer named Nacho S nchez Gin s, better known online as DrHelius. He already runs a whole family of \"Gear\" emulators for systems like the Game Boy, Sega Master System and FM Towns. His newest one stretches from a 386SX-20 all the way up to a Pentium... Read Entire Article",
-    "link": "https://www.techspot.com/news/114942-new-dos-emulator-builds-virtual-retro-pc-tailored.html",
-    "categories": [
-      "AI & ML",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-14T00:08:06.582307"
-  },
-  {
-    "title": "Microsoft Solitaire now costs $20 a year to play without ads",
-    "summary": "Microsoft Solitaire is one of the most popular games ever made, with more than 100 million unique players as of 2016 and a history stretching back over 35 years. In fact, the \"casual game\" is so popular that Redmond is now squeezing its most loyal players for ad views, subscriptions,... Read Entire Article",
-    "link": "https://www.techspot.com/news/114938-microsoft-solitaire-now-costs-20-year-play-without.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-14T00:08:06.582419"
+    "processed_date": "2026-12-15T05:39:59.138853"
   }
 ]
