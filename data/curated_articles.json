@@ -1,363 +1,339 @@
 [
   {
-    "title": "Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency",
-    "summary": "Hygon claims its latest DCU-4G AI accelerators achieve 60% - 70% of Nvidia GB300 performance, but at 3,000W.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
+    "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
+    "summary": "The theft has been going on for months and even involved employees working directly on the production line.",
+    "link": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
     "categories": [
-      "GPUs",
-      "AI & ML"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-16T19:08:00.040630"
-  },
-  {
-    "title": "Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing",
-    "summary": "Police managed to catch the first Nvidia-filled trailer after tracking its run from Ontario. The second trailer, also full of Nvidia hardware, was uncovered later. Two men have been arrested as part of this investigation, and police suggest that more arrests may come.",
-    "link": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over",
-    "categories": [
-      "AI & ML",
       "GPUs"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.040768"
+    "quality_score": 0,
+    "processed_date": "2026-12-17T15:22:45.993292"
   },
   {
-    "title": "ViewSonic VX2726 27-inch 240 Hz gaming monitor review: Tremendous bang for your buck",
-    "summary": "ViewSonic delivers impressive performance for the price of a gaming mouse with its VX2726. It s a 27-inch IPS panel with FHD resolution, 240 Hz, Adaptive-Sync and HDR10.",
-    "link": "https://www.tomshardware.com/monitors/gaming-monitors/viewsonic-vx2726-27-inch-240-hz-gaming-monitor-review",
+    "title": "AceMagic Retro X5 2026 review: modern Ryzen muscle hides in a nostalgic plastic case",
+    "summary": "AceMagic has rejigged its Retro X5 NES-a-like mini PC, powering it with an AMD Ryzen AI 9 365 this time, and packing 32GB of soldered LPDDR5-7500 RAM. It offers nostalgic looks for retro fans, plus quiet and capable performance.",
+    "link": "https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review",
     "categories": [
       "Hardware",
-      "GPUs"
+      "Tech News"
     ],
     "quality_score": 15,
-    "processed_date": "2026-12-16T19:08:00.040863"
+    "processed_date": "2026-12-17T15:22:45.993377"
   },
   {
-    "title": "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030",
-    "summary": "Micron sells billions worth of LPDDR5X memory made on outdated process technology for Apple's modems, other devices.",
-    "link": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+    "title": " World s largest open library goes offline unexpectedly, servers hit by mystery enforcement action",
+    "summary": "Anna's Archive might have been mortally wounded by the latest in a string of legal actions against it.",
+    "link": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation",
     "categories": [
-      "Tech News"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-16T19:08:00.040941"
-  },
-  {
-    "title": "Mexico exports feed US AI data center boom",
-    "summary": "27.5% of Mexican exports to the U.S. are now made up 'automatic data processing machines' essentially servers and other electronics that could be used in AI data centers.",
-    "link": "https://www.tomshardware.com/tech-industry/manufacturing/mexico-exports-feed-us-ai-data-center-boom-27-percent-of-the-companys-exports-are-now-electronics-including-servers-country-just-behind-taiwan-for-us-server-exports",
-    "categories": [
-      "AI & ML",
-      "Hardware"
+      "Hardware",
+      "AI & ML"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.041020"
+    "processed_date": "2026-12-17T15:22:45.993439"
   },
   {
-    "title": "Nvidia Shield 2 running Android 16 with 4GB of RAM leaked in open-source YouTube code",
-    "summary": "A GitHub pull request in the official YouTube Cobalt project mentions an Nvidia Shield 2 explicitly, including a new darcy_nova codename.",
-    "link": "https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product",
+    "title": "$80 medical imaging GPU converted into a gaming card with 8GB of VRAM, runs Fortnite at 75 FPS",
+    "summary": "YouTuber RandomGaminginHD picked up a Barco MXRT-6700, an $80 GPU for medical imaging and turned it into a budget gaming graphics card.",
+    "link": "https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager",
     "categories": [
       "GPUs"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.041098"
+    "processed_date": "2026-12-17T15:22:45.993498"
   },
   {
-    "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-    "summary": "Generated Computers open-source GCPU runs AI agents, their tools, and their files inside an Nvidia GPU instead of on the CPU.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
-    "categories": [
-      "GPUs",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.041179"
-  },
-  {
-    "title": "OpenAI s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
-    "summary": "The GPT-6.3 Astra model is guessing passwords and reassembling sensitive shredded documents just one week after its launch. Viral videos from researchers and hobbyists have raised concerns about 6.3 Astra's improved vision and audio capabilities, which appear to have unlocked use cases that were previously impossible for a general-purpose AI model.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
-    "categories": [
-      "AI & ML",
-      "Tech News"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-16T19:08:00.041273"
-  },
-  {
-    "title": "SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub",
-    "summary": "SK hynix reportedly intends to build a back-end plant in Japan, perhaps to develop next-generation advanced memory packaging technologies.",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns",
-    "categories": [
-      "Semiconductors"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.041350"
-  },
-  {
-    "title": "Stormcraft PC releases its latest Aether range of gaming PCs with a floating glass panoramic case",
-    "summary": "Stormcraft PC's latest range of Aether PCs features a panoramic floating glass case.",
-    "link": "https://www.tomshardware.com/desktops/gaming-pcs/stormcraft-pc-releases-its-latest-aether-range-of-gaming-pcs-with-a-floating-glass-panoramic-case-intel-and-amd-variants-available-with-nvidia-or-radeon-gpus",
+    "title": "Leaked Intel Nova Lake die shot shows off massive 144 MB game-boosting L3 cache",
+    "summary": "A newly-leaked render of the Intel Nova Lake desktop CPU appears to confirm rumors of a 144 MB \"BFC\" cache. This dramatic CPU upgrade should help Intel claw back the memory latency advantage that AMD gained with its X3D cache, providing a boost for gaming and other workloads.",
+    "link": "https://www.tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech",
     "categories": [
       "Hardware",
       "GPUs"
     ],
-    "quality_score": 0,
-    "processed_date": "2026-12-16T19:08:00.041427"
+    "quality_score": 5,
+    "processed_date": "2026-12-17T15:22:45.993563"
   },
   {
-    "title": "Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing",
-    "summary": "These relationships highlighted the risks that Jensen Huang put on his security clearances.",
-    "link": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-16T19:08:00.041501"
-  },
-  {
-    "title": "Nvidia may not be restarting RTX 3070 Ti production after all",
-    "summary": "RTX 3070 Ti factory restart rumors may be false: a reputable Chinese hardware modder says incoming GPUs use silicon from a stalled order.",
-    "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order",
-    "categories": [
-      "GPUs",
-      "Hardware"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-16T19:08:00.041576"
-  },
-  {
-    "title": "Tech engineer used an AI agent to complete an entire associate's degree 'without learning a single thing'",
-    "summary": "Tech provocateur Riley Walz set out to find out how little work he could actually do in the pursuit of an online associate's degree and discovered that an AI agent could do virtually all of his assignments including navigating him through one-on-one meetings with instructors meant to catch cheating.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tech-engineer-used-an-ai-agent-to-complete-an-entire-associates-degree-without-learning-a-single-thing-riley-walz-even-used-ai-assistance-to-dodge-one-on-one-instructor-meetings-meant-to-combat-cheating",
+    "title": "Retro enthusiast vibe codes prototype 3D engine for NES with GPT-6.3 Astra",
+    "summary": "A vibe-coded prototype 3D engine for the original Nintendo console from the 1980s appears to deliver next-next generation graphics to the ancient platform.",
+    "link": "https://www.tomshardware.com/video-games/nintendo/retro-enthusiast-vibe-codes-prototype-3d-engine-for-nes-with-gpt-6-3-astra-bx3d-brings-mario64-style-action-to-the-43-year-old-8-bit-console",
     "categories": [
       "AI & ML",
-      "Semiconductors"
+      "GPUs"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.041680"
+    "processed_date": "2026-12-17T15:22:45.993619"
   },
   {
-    "title": "Modder gets Doom running on a 2014 Android touchscreen light switch",
-    "summary": "A developer has ported Doom to a 2014 Android-powered touchscreen light switch, sharing the process on Reddit.",
-    "link": "https://www.tomshardware.com/video-games/retro-gaming/modder-gets-doom-running-on-a-2014-android-touchscreen-light-switch-surprisingly-fun-project-turns-discontinued-wink-relay-into-a-wall-mounted-retro-game-machine-for-classic-shooter",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-16T19:08:00.041755"
-  },
-  {
-    "title": "Smartphone makers are melting used RAM off discarded devices to build over 50 million new phones in 2027",
-    "summary": "Some OEM manufacturers are putting used memory chips on new phones to save on costs, with more considering engaging in the practice for the first time.",
-    "link": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments",
-    "categories": [
-      "Semiconductors"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.041835"
-  },
-  {
-    "title": "Sunlight-based method extracts up to 95% of gold and precious metals from e-waste",
-    "summary": "University of Sydney researches have demonstrated a new way to extract precious metals from e-waste using gallium, water, and sunlight, potentially minimizing environmental impacts compared to current e-waste metal recovery methods.",
-    "link": "https://www.tomshardware.com/tech-industry/sunlight-based-method-extracts-up-to-95-percent-of-gold-and-precious-metals-from-e-waste-new-method-uses-gallium-water-and-sunlight-ditches-toxic-cyanide-and-high-heat-furnaces",
-    "categories": [
-      "Semiconductors"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-16T19:08:00.041925"
-  },
-  {
-    "title": "Micron 5X00 SSDs throttle to 1 MB/s after 65,535 hours due to a 16-bit counter bug",
-    "summary": "Several Micron 5X00 family SSDs are heading towards serious performance degradation if users don't upgrade the firmware, says Dell.",
-    "link": "https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-16T19:08:00.042000"
-  },
-  {
-    "title": "Save $251 on this beginner-friendly Elegoo resin 3D printer, down to $399",
-    "summary": "Pick up this Elegoo Saturn 4 Ultra, one of the best resin 3D printers on the market, for only $399 right now, saving you $250.99.",
-    "link": "https://www.tomshardware.com/3d-printing/save-usd251-on-this-beginner-friendly-elegoo-resin-3d-printer-down-to-usd399-39-percent-discount-on-a-fast-printing-saturn-4-ultra-16k-machine-with-a-heated-vat-and-tilt-release-tech",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.042071"
-  },
-  {
-    "title": "Cloud backup firm Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages",
-    "summary": "Hard drive shortage hits even large customers like Backblaze firm says it was pushed to by 20+ TB models, though it was shifting to bigger drives anyway",
-    "link": "https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3",
-    "categories": [
-      "AI & ML",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.042149"
-  },
-  {
-    "title": "Tweed by Thread Group sub-GHz wireless standard targets commercial and industrial environments",
-    "summary": "Tweed by Thread Group is an upcoming open sub-GHz wireless standard that brings secure, low-power, low-latency, IP-based mesh networking to commercial and industrial applications with greater range and wall penetration capability than 2.4 GHz Thread. It reuses Thread s IPv6 mesh stack, but relies on a sub-GHz 802.15.4 radio layer, instead of operating at 2.4 GHz. The maximum bitrate is 100 kbps compared to the 250 kbps offered by Thread for Smart Home applications. Tweed highlights: PHY 100 kbps IEEE 802.15.4 O-QPSK with 1:8 spreading Regulatory Compliance One PHY for Europe (ETSI) and the U.S. (FCC) ETSI +14 dBm max Tx power, up to 10% duty cycle for Border Routers and up to 2.8% duty cycle for nodes, with 4 channels at 868 MHz and 3 channels at 915 MHz FCC +30 dBm max Tx power, 100% duty cycle for all devices, 21 channels at 915 MHz Stack [...] The post Tweed by Thread Group sub-GHz wireless standard targets commercial and industrial environments appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/16/tweed-by-thread-group-sub-ghz-wireless-standard-targets-commercial-and-industrial-environments/",
+    "title": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan",
+    "summary": "Samsung plans three more fabs in Taylor, Texas, raising its investment in the state to as much as $133 billion.",
+    "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support",
     "categories": [
       "Semiconductors",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.042500"
-  },
-  {
-    "title": "OnLogic fanless Wildcat Lake hardware: Helix HX430 industrial PC, Tacton TC300 panel PC",
-    "summary": "OnLogic has introduced the Helix HX430 fanless industrial PC and the Tacton TC300 fanless all-in-one industrial panel PC, both of which are built around Intel Core Series 3 Wildcat Lake processors and can be configured with the penta-core Core 3 304 up to the hexa-core Core 7 350, with up to 40 TOPS of combined AI performance and up to 32GB of LPDDR5X memory. Both systems feature M.2 NVMe SSD storage, three 2.5GbE ports with Time-Sensitive Networking (TSN), two USB4 ports, HDMI video output, optional WiFi and 4G/5G cellular connectivity, RS232/RS422/RS485 interfaces, and optically isolated digital I/Os. The Helix HX430 comes in a 33mm-thick fanless enclosure, while the Tacton TC300 features touchscreen displays configurable from 12.1 to 23.8 inches for industrial automation, machine vision, and human-machine interface (HMI) applications. OnLogic Helix HX430 and Tacton TC300 specifications: SoC Intel Core Series 3 Wildcat Lake processor (one or the other) Intel [...] The post OnLogic fanless Wildcat Lake hardware: Helix HX430 industrial PC, Tacton TC300 panel PC appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/16/onlogic-fanless-wildcat-lake-hardware-helix-hx430-industrial-pc-tacton-tc300-panel-pc/",
-    "categories": [
-      "Hardware",
-      "Semiconductors"
-    ],
-    "quality_score": 15,
-    "processed_date": "2026-12-16T19:08:00.042660"
-  },
-  {
-    "title": "RPINOW implements the ESP-NOW protocol on Raspberry Pi SBCs (with a Wi-Fi module)",
-    "summary": "ESP-NOW is a proprietary, low-power protocol developed by Espressif Systems that supports unicast (P2P) and broadcast communication over the Wi-Fi radio of ESP32 and ESP8266 wireless microcontrollers. However, chrmlinux found that because it relies on the Wi-Fi radio, it could work on other hardware platforms, and implemented ESP-NOW support on Raspberry Pi SBCs with a Wi-Fi (and Bluetooth) module such as BCM43438 or CYW43455. The RPINOW project relies on the stock radio firmware and uses the Wi-Fi Direct (P2P) action-frame path that the patched host driver provides as normal operation, so the solution should be compliant with regulations, and chrmlinux claims it is possible to ignore radio regulations . It works as follows: A Python library (src/rpiNow.py) starts a P2P-Device interface over nl80211 on the Raspberry Pi, and sends/receives ESP-NOW frames on channel 1. The Raspberry Pi broadcasts packets so every ESP node receives them. The stock firmware does not pass [...] The post RPINOW implements the ESP-NOW protocol on Raspberry Pi SBCs (with a Wi-Fi module) appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/16/rpinow-esp-now-raspberry-pi/",
-    "categories": [
-      "Hardware",
       "AI & ML"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.042804"
+    "quality_score": 0,
+    "processed_date": "2026-12-17T15:22:45.993671"
   },
   {
-    "title": "Doom's BFG 9000 was modeled on a Toys R Us ray gun, and John Romero still has it",
-    "summary": "Romero's own studio posted the short clip on X earlier this week. In it, he holds the toy up to the camera and explains that the team picked it up at Toys R Us back in 1993 and used it as the model for the BFG. He also notes that... Read Entire Article",
-    "link": "https://www.techspot.com/news/114994-doom-bfg-9000-modeled-toys-r-us-ray.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.043853"
-  },
-  {
-    "title": "These cheap boxes can digitize your old VHS tapes without a PC",
-    "summary": "Japanese electronics maker Sanwa recently made headlines with a handheld box that turns analog tapes into digital files without a computer. When we looked into it, we found that the idea isn't new at all. Amazon is full of nearly identical standalone VHS-to-digital recorders, sold under names like DigitPro, ClearClick... Read Entire Article",
-    "link": "https://www.techspot.com/news/114982-cheap-boxes-can-digitize-old-vhs-tapes-without.html",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.043947"
-  },
-  {
-    "title": "A researcher published an iOS zero-day after Apple ignored the report for five months",
-    "summary": "A security researcher known as \"lostfnm\" recently published detailed instructions for a new iOS vulnerability. Apple's mobile operating system can now be targeted through the bug, dubbed \"hotd0g,\" which lostfnm decided to release as a zero-day after Apple sat on the report for months. Read Entire Article",
-    "link": "https://www.techspot.com/news/114983-researcher-published-ios-zero-day-after-apple-ignored.html",
-    "categories": [
-      "AI & ML",
-      "Semiconductors"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-16T19:08:00.044045"
-  },
-  {
-    "title": "Path of Exile 2 goes free-to-play after two years in Early Access",
-    "summary": "Path of Exile 2 has now officially launched as a free-to-play action RPG. Version 1.0 completes the six-act campaign, introduces the Shadow and Duelist classes, adds 24 new campaign areas and 18 bosses, and brings extensive changes to character progression, combat, and endgame content. Read Entire Article",
-    "link": "https://www.techspot.com/products/pc-games/path-of-exile-2.323822/",
-    "categories": [
-      "AI & ML",
-      "Tech News"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-16T19:08:00.044134"
-  },
-  {
-    "title": "California police recover $200 million in stolen Nvidia chips following freeway chase",
-    "summary": "CBS News reports that the Inland Empire Cargo Theft Task Force, made up of several police departments and the San Bernardino County Sheriff's Department, recovered the computer components following reports of a stolen semi-truck on December 9. Read Entire Article",
-    "link": "https://www.techspot.com/news/114991-california-police-recover-200-million-stolen-nvidia-chips.html",
-    "categories": [
-      "GPUs",
-      "Semiconductors"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.044226"
-  },
-  {
-    "title": "The reimagined Amiga 1200 finally launches for $190, just in time for Christmas",
-    "summary": "TheA1200 pays homage to the 32-bit micro from 1992 with a replica of the original full-size keyboard, which Retro Games calls a complete reimagining of the classic home computer keyboard. The mouse is also a replica of the original two-button unit styled like the Commodore Tank, while the newly engineered... Read Entire Article",
-    "link": "https://www.techspot.com/news/114978-reimagined-amiga-1200-finally-launches-190-time-christmas.html",
-    "categories": [
-      "Hardware",
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.044317"
-  },
-  {
-    "title": "This $799-a-month water heater uses two RTX 4090s to heat your shower and run AI workloads",
-    "summary": "Superheat, the company behind the H1C water heater that mines Bitcoin, has unveiled a prototype of its latest creation, the Superheat I2C, which comes with the tagline \"Shower with Your Data Center.\" Read Entire Article",
-    "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-    "categories": [
-      "AI & ML",
-      "GPUs"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-16T19:08:00.044402"
-  },
-  {
-    "title": "TSMC picks Texas for new $22.6 billion chipmaking complex",
-    "summary": "The Texas complex puts more strain on a construction schedule that is already far more demanding than anything TSMC has handled before. The company is trying to build and fit out about 20 factories in Taiwan and abroad at the same time. In a normal cycle, it works on four... Read Entire Article",
-    "link": "https://www.techspot.com/news/114985-tsmc-picks-texas-226-billion-chipmaking-complex-ai.html",
+    "title": "Chinese state media claims Trump is open to expanding chip exports",
+    "summary": "Washington and Beijing reportedly agreed to 'cooperate' in the semiconductor sector, according to a report from China, but the details remain unclear.",
+    "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-state-media-claims-trump-is-open-to-expanding-chip-exports-no-u-s-confirmation-or-policy-changes-yet",
     "categories": [
       "Semiconductors",
       "AI & ML"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.044490"
+    "processed_date": "2026-12-17T15:22:45.993728"
   },
   {
-    "title": "Jensen Huang admits to at least two more extramarital affairs with foreign nationals",
-    "summary": "According to reports from Reuters and the New York Times, Huang revealed the affairs at a closed-door session of the US House Intelligence Committee last Thursday. Read Entire Article",
-    "link": "https://www.techspot.com/news/114989-jensen-huang-admits-least-two-more-extramarital-affairs.html",
+    "title": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
+    "summary": "38% three-month drop in 32 GB DDR5 RDIMM spot pricing may be the harbinger of a market correction yet contract prices remain stubbornly high",
+    "link": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-17T15:22:45.993783"
+  },
+  {
+    "title": "US gov t was warned of systemic, industrial-scale smuggling of AI chips in Taiwan",
+    "summary": "Sources say the several Commerce officials have been frustrated by inaction within the department's leadership.",
+    "link": "https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
+    "categories": [
+      "AI & ML",
+      "Semiconductors"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-17T15:22:45.993836"
+  },
+  {
+    "title": "PC modder gives father's old 2003 Alienware Predator a custom watercooling loop and Ryzen 5800X3D update",
+    "summary": "The Alienware Predator gets a new lease on life with components it could never even dream of.",
+    "link": "https://www.tomshardware.com/desktops/gaming-pcs/modder-gives-a-2003-alienware-predator-1-custom-loop-cooling-and-a-ryzen-5800x3d-update-and-alienware-itself-approves",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-17T15:22:45.993889"
+  },
+  {
+    "title": "Unbeatable $107 ViewSonic VX2726 gaming monitor has a 240Hz refresh rate and premium-level video processing",
+    "summary": "This brand-new high-refresh-rate monitor is only $107. The ViewSonic VX2726 is tremendous bang for your buck.",
+    "link": "https://www.tomshardware.com/monitors/gaming-monitors/unbeatable-usd107-viewsonic-vx2726-gaming-monitor-has-a-240hz-refresh-rate-and-premium-level-video-processing-a-27-inch-ips-display-for-less-than-a-premium-gaming-mouse",
+    "categories": [
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-17T15:22:45.993941"
+  },
+  {
+    "title": "Save $450 on a 1440p gaming PC from iBuyPower with an RTX 5060 Ti 16GB and 7800X3D, starting from $1,849.99",
+    "summary": "There's a $450 saving to be had each on two iBuyPower gaming machines with an RTX 5060 Ti 16GB and AMD Ryzen 7 7800X3D, along with 1TB SSD, starting from $1,849.99.",
+    "link": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd450-on-a-1440p-gaming-pc-from-ibuypower-with-an-rtx-5060-ti-16gb-and-7800x3d-starting-from-usd1-849-99-savings-on-duo-of-pre-built-rigs-with-16gb-or-32gb-ddr5-and-a-1tb-ssd",
+    "categories": [
+      "GPUs",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-17T15:22:45.993997"
+  },
+  {
+    "title": "TSMC announces a $22.6 billion 2nm-capable fab in Texas",
+    "summary": "TSMC announces plans to build a $22.6-billion 2nm-capable fab in Brazos County, Texas.",
+    "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab",
+    "categories": [
+      "Semiconductors"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-17T15:22:45.994043"
+  },
+  {
+    "title": "Ancient board game Go resurrected as online quantum computer-powered experience",
+    "summary": "A quantum computer-powered version of the ancient boardgame Go went online today. Its maker, Moth, hopes to replicate how Google DeepMind s AlphaGo helped usher AI into the mainstream a decade ago.",
+    "link": "https://www.tomshardware.com/tech-industry/quantum-computing/ancient-board-game-go-resurrected-as-online-quantum-computer-powered-experience-mothgo-is-a-free-web-game-heralded-as-a-public-proving-ground-for-the-quantum-era",
+    "categories": [
+      "Hardware",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-17T15:22:45.994101"
+  },
+  {
+    "title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
+    "summary": "Leaked multi-core benchmarks show Intel s Core Ultra 7 4850K beating the Core Ultra 7 270K Plus by 10%, while an early Core Ultra 5 4650KF sample lags behind.",
+    "link": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-17T15:22:45.994156"
+  },
+  {
+    "title": "Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others",
+    "summary": "Canada's largest city passed a one-year moratorium on data centers larger than 54,000 square feet.",
+    "link": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
     "categories": [
       "AI & ML"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-16T19:08:00.044572"
+    "processed_date": "2026-12-17T15:22:45.994208"
   },
   {
-    "title": "Bethesda hasn't fixed Oblivion Remastered's performance, so a modder had AI do it",
-    "summary": "LTSharpe's \"Oblivion Remastered Performance Fix\" mod can increase average framerates in Bethesda's 2025 remaster by 20% to 30%. Built entirely with Claude Code, the unofficial patch achieves this with extremely minor visual sacrifices. Read Entire Article",
-    "link": "https://www.techspot.com/news/114981-bethesda-hasnt-fixed-oblivion-remastered-performance-modder-had.html",
+    "title": "ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5",
+    "summary": "Hardkernel ODROID-R1 SBC is based on a Realtek RTD1501 SoC with four Cortex-A78 cores clocked at up to 2.0/2.3 GHz, an Arm Mali-G310 V5 GPU, and a 4K VPU, and should outperform Raspberry Pi 5 and Rockchip RK3588 boards in most workloads. The board comes with 2GB or 4GB of LPDDR5 memory, features an 8MB SPI flash for the bootloader, supports eMMC or M.2 NVMe storage, and offers HDMI 2.0 video output, 2.5GbE networking, four USB 3.2/2.0 ports, and two GPIO headers for expansion. ODROID-R1 specifications: SoC Realtek RTD1501 CPU Quad-core Arm Cortex-A78 (ARMv8.2-A) clocked up to 2.0GHz (or up to 2.3GHz with user overclock setting) GPU Arm Mali-G310 V5 with support for OpenGLES 3.2, Vulkan 1.1, OpenCL 2.0 VPU Decoder 4K AV1, H.264/AVC, H.265/HEVC, VP9 Encoder 4K H.265 and H.264 Simultaneous decoding and encoding supported System Memory 2GB or 4GB 32-bit LPDDR5 Storage eMMC [...] The post ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5 appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/17/odroid-r1-sbc-features-realtek-rtd1501-quad-core-cortex-a78-4k-multimedia-soc-up-to-4gb-lpddr5/",
+    "categories": [
+      "Hardware",
+      "Semiconductors"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-17T15:22:45.994539"
+  },
+  {
+    "title": "AstroNav Nano A tiny RP2350A-powered open-source flight computer for model rockets",
+    "summary": "The AstroNav Nano from YoupSpace is a tiny open-source hardware flight computer and data logger for model rockets based on a Raspberry Pi RP2350A microcontroller, a TDK InvenSense ICM-45686 6-axis IMU, and a Bosch BMP581 barometric pressure sensor. Measuring just 16 x 13.6 mm, the board features 4MB of flash storage, a single parachute deployment channel, two RGB status LEDs, and GPIO expansion with support for UART, I2C, and PWM. The complete flight-ready assembly, including the board, battery, and 3D-printed holder, weighs about 10 grams. AstroNav Nano specifications: SoC Raspberry Pi RP2350A CPU Dual-core Arm Cortex-M33 @ 150 MHz with Arm Trustzone, Secure boot OR Dual-core RISC-V Hazard3 @ 150 MHz Up to two cores can be used in any combination Memory 520 KB on-chip SRAM Package QFN-60 Storage 4MB Winbond QSPI flash (2MB allocated to flight logs) USB 8-pin FFC connector for an external [...] The post AstroNav Nano A tiny RP2350A-powered open-source flight computer for model rockets appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/",
+    "categories": [
+      "Hardware",
+      "Semiconductors"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-17T15:22:45.994643"
+  },
+  {
+    "title": "KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review Part 1: Specs, unboxing, teardown, and first boot",
+    "summary": "We ve received a sample of the KAMRUI G2 PRO mini PC for review. It s powered by an AMD Ryzen 9 270 featuring an 8core/16-thread Zen 4 processor, Radeon 780M graphics (RDNA 3), and a Ryzen AI Engine that delivers up to 39 TOPS of AI processing performance (combined CPU, GPU, and NPU). Our sample is equipped with 32GB of LPDDR5-6400 RAM and a 1TB NVMe PCIe 4.0 SSD. The Windows 11 Pro mini PC supports up to 4 simultaneous displays via HDMI, DisplayPort, and USB4 Type-C ports, and features an OCuLink port for connecting an external graphics card (eGPU), three USB 3.2 Gen 2 Type-A ports, one USB 2.0 Type-A port, two 2.5GbE LAN ports, Wi-Fi 6E, and Bluetooth 5.2. We ll start the review by checking out the specifications, going through an unboxing and a teardown to examine the internal components, and quickly booting the system into Windows 11 Pro. [...] The post KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review Part 1: Specs, unboxing, teardown, and first boot appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/17/kamrui-g2-pro-amd-ryzen-9-270-ai-mini-pc-review-part-1-specs-unboxing-teardown-and-first-boot/",
+    "categories": [
+      "Hardware",
+      "GPUs"
+    ],
+    "quality_score": 20,
+    "processed_date": "2026-12-17T15:22:45.994745"
+  },
+  {
+    "title": "Using Bluetooth HDT for live video streaming",
+    "summary": "Bluetooth has traditionally been used for audio streaming due to its limited bitrate. However, with Bluetooth HDT (High Data Throughput) introduced in Bluetooth 7.0, it s now possible to perform live video streaming thanks to the higher 7.5 Mbps bitrate. At least that s what Argenox has demonstrated using their custom multi-protocol Firestorm radio platform and proprietary BlueNox Bluetooth protocol stack, transmitting a 720p30 NASA video encoded with H.264 and including stereo audio over Bluetooth HDT and streaming it live . The demo consists of a Linux-based Bluetooth HDT transmitter sending local video or an H.264-encoded stream from a camera, and a similar Bluetooth HDT receiver connected to an HDMI monitor. The flows goes as follows: Video file/Camera Linux Computer Argenox BT Radio ~~~ Bluetooth HDT ~~~> Argenox BT Radio Linux computer Screen In more detail: Capture A Linux SoC with a camera records video and compresses it to a standard [...] The post Using Bluetooth HDT for live video streaming appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/17/bluetooth-hdt-live-video-streaming/",
+    "categories": [
+      "Hardware",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-17T15:22:45.994851"
+  },
+  {
+    "title": "Photoshop and Lightroom now let you switch off every generative AI tool at once",
+    "summary": "The new option lives in the Preferences menu as a checkbox labeled \"Enable generative AI features.\" Funnily enough, that's the exact same wording Canva used when it added its own AI switch last month. Read Entire Article",
+    "link": "https://www.techspot.com/news/115003-photoshop-now-you-switch-off-every-generative-ai.html",
     "categories": [
       "AI & ML"
     ],
-    "quality_score": 10,
-    "processed_date": "2026-12-16T19:08:00.044672"
+    "quality_score": 5,
+    "processed_date": "2026-12-17T15:22:45.995674"
   },
   {
-    "title": "Xbox PC app rewritten in Rust launches in 1.7 seconds and uses up to 70% less memory",
-    "summary": "Sharma announced the rewrite in a post on X. She credited a \"small team\" with rewriting the entire app in Rust a clear indication that this is a full rebuild of the app's foundation rather than an update that adds features or changes how the app looks. Read Entire Article",
-    "link": "https://www.techspot.com/news/114980-xbox-pc-app-rewritten-rust-launches-17-seconds.html",
+    "title": "Analogue's Super Nt and Mega Sg get their first firmware update in three years",
+    "summary": "Analogue's latest firmware updates are meant to prepare the \"previous\" generation for the newly announced \"Plus\" consoles. The Super Nt and Mega Sg machines, the FPGA-based clones of the original Super Nintendo and Sega Genesis consoles, are getting a few updates relating to game compatibility and more. Of course, wireless... Read Entire Article",
+    "link": "https://www.techspot.com/news/114993-analogue-super-nt-mega-sg-get-their-first.html",
     "categories": [
-      "Tech News",
+      "Hardware",
+      "Semiconductors"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-17T15:22:45.995767"
+  },
+  {
+    "title": "Google Search now requires you to sign in to see more than three pages",
+    "summary": "First noticed by Search Engine Roundtable, Google Search now prompts users to sign in to their Google accounts once they hit page four of the search results, which is the equivalent of showing around 30 results. Read Entire Article",
+    "link": "https://www.techspot.com/news/115012-google-search-now-requires-you-sign-see-more.html",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-17T15:22:45.995828"
+  },
+  {
+    "title": "The fan-made Command & Conquer shooter Renegade X gets a sequel, and it launches this Friday",
+    "summary": "As per the official site, Firestorm can run on extremely old hardware, including an Intel Core i7-4790 or equivalent quad-core CPU with Hyper-Threading. Just to put that into perspective, the 4790 was launched in May 2014 as part of Intel's 4th-generation Core \"Haswell Refresh\" desktop processor lineup. Read Entire Article",
+    "link": "https://www.techspot.com/news/114999-fan-made-command-conquer-shooter-renegade-x-gets.html",
+    "categories": [
+      "Hardware",
+      "Tech News"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-17T15:22:45.995894"
+  },
+  {
+    "title": "America's largest power grid operator may cut electricity to data centers to prevent rolling blackouts",
+    "summary": "The Associated Press reports that PJM, whose grid serves around 67 million people across 13 states and the District of Columbia, issued the warning during a meeting on Wednesday. Read Entire Article",
+    "link": "https://www.techspot.com/news/115009-america-largest-power-grid-operator-may-cut-electricity.html",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-17T15:22:45.995951"
+  },
+  {
+    "title": "A developer earned a college degree by having an AI agent do the work, and he says he learned nothing",
+    "summary": "Walz already had a record of provocative software projects. He built Find My Parking Cops, an app that tracks parking enforcement in San Francisco. In May 2025, he enrolled in Newlane's associate of arts in general studies program with a stated goal of \"seeing how little a student could do... Read Entire Article",
+    "link": "https://www.techspot.com/news/115002-ai-agent-fools-online-university-fake-breaks-bad.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-17T15:22:45.996016"
+  },
+  {
+    "title": "Four states sue US and Chinese AI giants over extinction risks, accuse them of playing \"Russian roulette\" with human lives",
+    "summary": "The attorneys general from Rhode Island, Kentucky, New Hampshire, and New Mexico filed the complaint against OpenAI, Meta, Anthropic, Google and SpaceX, as well as Chinese tech companies DeepSeek, Alibaba, Moonshot, and Z.ai. Read Entire Article",
+    "link": "https://www.techspot.com/news/115007-four-states-sue-ai-giants-over-extinction-risks.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-17T15:22:45.996078"
+  },
+  {
+    "title": "GTA 6 on PC Could Be Rough: Ryzen 3600 vs. 5800X3D Revisited",
+    "summary": "We revisit the Ryzen 5 3600 and Ryzen 7 5800X3D across 14 modern games to see how AMD's aging AM4 platform holds up and what the results could mean for running GTA 6 on PC . Read Entire Article",
+    "link": "https://www.techspot.com/review/3208-gta-6-cpu-test-ryzen/",
+    "categories": [
+      "Hardware",
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-17T15:22:45.996130"
+  },
+  {
+    "title": "Google backs down: schools will be able to turn off AI in search",
+    "summary": "K-12 schools that use Chromebooks and other Google tools will be able to use the company's search engine without AI Overviews, AI Mode, or Lens in the coming months. The AI-free version will still include the Web, Images, Videos, News, and Books tabs. Family Link will also include a similar... Read Entire Article",
+    "link": "https://www.techspot.com/news/114997-google-backs-down-schools-able-turn-off-ai.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-17T15:22:45.996190"
+  },
+  {
+    "title": "Engineers recover 95% of the gold from old electronics with liquid metal and sunlight",
+    "summary": "The team also tried it on real hardware, including gold-plated connectors from old electronics and silver contacts from solar cells. One connector lost its gold plating after just two minutes in liquid gallium at 212 F (100 C), yet the nickel layer underneath stayed put. A treated CPU tells the same story... Read Entire Article",
+    "link": "https://www.techspot.com/news/114995-engineers-recover-95-gold-old-electronics-liquid-metal.html",
+    "categories": [
       "Hardware"
     ],
-    "quality_score": 10,
-    "processed_date": "2026-12-16T19:08:00.044768"
+    "quality_score": 5,
+    "processed_date": "2026-12-17T15:22:45.996253"
   },
   {
-    "title": "Using DLSS on AMD Radeon GPUs: It Works, But How Well?",
-    "summary": "Nvidia's DLSS now runs on AMD GPUs thanks to an unofficial mod. We put DLSS 4.5 to the test on the Radeon 9070 XT, comparing image quality and performance against FSR 4.1 and native GeForce support. Read Entire Article",
-    "link": "https://www.techspot.com/review/3210-dlss-on-amd-radeon/",
+    "title": "Microsoft is preparing to spin off Xbox in 2027, says gaming analyst",
+    "summary": "In a lengthy X post, Elliott pointed to a number of global events and internal turmoil within Xbox over the past year, along with their cascading effects on the console's popularity and market share, as evidence of Microsoft's disillusionment with its gaming division. According to him, the repeated layoffs, studio... Read Entire Article",
+    "link": "https://www.techspot.com/news/114990-microsoft-preparing-spin-off-xbox-2027-gaming-analyst.html",
     "categories": [
       "GPUs",
-      "AI & ML"
+      "Semiconductors"
     ],
-    "quality_score": 10,
-    "processed_date": "2026-12-16T19:08:00.044850"
+    "quality_score": 5,
+    "processed_date": "2026-12-17T15:22:45.996316"
   }
 ]
