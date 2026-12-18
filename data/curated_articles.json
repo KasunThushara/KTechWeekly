@@ -1,339 +1,444 @@
 [
   {
-    "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
-    "summary": "The theft has been going on for months and even involved employees working directly on the production line.",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
-    "categories": [
-      "GPUs"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-17T15:22:45.993292"
-  },
-  {
-    "title": "AceMagic Retro X5 2026 review: modern Ryzen muscle hides in a nostalgic plastic case",
-    "summary": "AceMagic has rejigged its Retro X5 NES-a-like mini PC, powering it with an AMD Ryzen AI 9 365 this time, and packing 32GB of soldered LPDDR5-7500 RAM. It offers nostalgic looks for retro fans, plus quiet and capable performance.",
-    "link": "https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review",
+    "title": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey",
+    "summary": "The Acer Predator Atlas 8 matches the MSI Claw 8 EX AI+ with Intel's Arc G3 Extreme at 1200p and costs $350 less at $1,449.99.",
+    "link": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
     "categories": [
       "Hardware",
       "Tech News"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-18T15:19:38.167647"
+  },
+  {
+    "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
+    "summary": "Nvidia is seeking to lend servers to data center providers instead of selling them to adopt a new business model and lower the risk of hardware smuggling to China.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+    "categories": [
+      "GPUs",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.167746"
+  },
+  {
+    "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+    "summary": "The Chinese tech giant is asking some of its customers to bring their own HBM chips for the Huawei AI chips they're buying, but domestic supply remains constrained.",
+    "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
+    "categories": [
+      "GPUs",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.167836"
+  },
+  {
+    "title": "Laptop touchpads are bigger than ever, thanks to new laptops and shifting standards",
+    "summary": "Over the last few years, laptop touchpads have increased in size. A number of design influences and technologies are behind the change.",
+    "link": "https://www.tomshardware.com/laptops/laptop-touchpads-are-bigger-than-ever-thanks-to-new-laptops-and-shifting-standards-taller-screens-higher-resolution-and-complex-gestures-are-behind-the-change",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.167917"
+  },
+  {
+    "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments",
+    "summary": "Demand from Chinese hyperscalers for 3D NAND and DRAM is getting weaker as CXMT and YMTC are ramping up production. But could this lower memory prices in China?",
+    "link": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.167996"
+  },
+  {
+    "title": "Researchers use AI to piece together a millennia-old Babylonian text",
+    "summary": "Professors have used AI models to dig deeper into history, uncovering an additional 20 percent of an epic about the destruction of Babylonia.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-18T15:19:38.168071"
+  },
+  {
+    "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia s help",
+    "summary": "Mistral 5 Flash and Nano, pretrained with Nvidia, score 40.4 and 35.6 on Artificial Analysis index, and Nano runs on one H100.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
+    "categories": [
+      "AI & ML",
+      "GPUs"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-18T15:19:38.168149"
+  },
+  {
+    "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
+    "summary": "Multiple members of the Nvidia board and its general counsel, Tim Teter, have been invited to the U.S. Senate Banking Committee to give public testimony on AI chip smuggling.",
+    "link": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
+    "categories": [
+      "AI & ML",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.168240"
+  },
+  {
+    "title": "Massive 37% price cut lets you step into sim racing with Logitech's racing wheel and pedal set",
+    "summary": "Step into sim racing without breaking the bank",
+    "link": "https://www.tomshardware.com/peripherals/controllers-gamepads/massive-37-percent-price-cut-lets-you-step-into-sim-racing-with-logitechs-racing-wheel-and-pedal-set-g29-and-g920-are-both-on-sale-making-an-ideal-christmas-gift",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-18T15:19:38.168310"
+  },
+  {
+    "title": "Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM",
+    "summary": "Open-source ilogs uses a cut-down Qwen3 model to squeeze 1GB of AI agent logs to about 69MB on one Nvidia H100.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds",
+    "categories": [
+      "AI & ML",
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.168388"
+  },
+  {
+    "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
+    "summary": "He also partially put the blame of export control failures to other members of the Trump administration.",
+    "link": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+    "categories": [
+      "GPUs",
+      "Semiconductors"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-18T15:19:38.168481"
+  },
+  {
+    "title": "Consumer external SSD prices plunge by up to 60% in Japan",
+    "summary": "Buffalo's price cuts are exclusive to the Japanese market and only apply to external SSDs. Price cuts outside of Japan may be comparatively mild, but in any case, this is a good sign that consumer SSD pricing will fall sooner than previously expected.",
+    "link": "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.168565"
+  },
+  {
+    "title": "Micron announces $25 billion HBM packaging facility in New York state",
+    "summary": "This site is located less than 50 miles from the $100 billion 'megafab' Micron is building in Clay, New York.",
+    "link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
+    "categories": [
+      "Semiconductors"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-18T15:19:38.168635"
+  },
+  {
+    "title": "LG's 45-inch 5K Tandem OLED pumps peak brightness to 1700 nits",
+    "summary": "LG's UltraGear 45GX950C features a Tandem OLED panel with a 5K2K resolution and 165 Hz refresh rate",
+    "link": "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant",
+    "categories": [
+      "Semiconductors"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-18T15:19:38.168704"
+  },
+  {
+    "title": "Broadcom-TOPPAN venture reportedly plans glass substrate pilot line for 2027",
+    "summary": "Broadcom and TOPPAN s AST joint venture reportedly plans a glass substrate pilot line in Singapore, targeting operation in 2027.",
+    "link": "https://www.tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.168789"
+  },
+  {
+    "title": "Grab a 2TB SSD from MSI for 14 cents per GB right now, saving $160",
+    "summary": "There's a $160 saving on a 2TB MSI Spatium M560 SSD to be had right now, $60 cheaper than any other Gen 5 drive and down to $279.99 right now.",
+    "link": "https://www.tomshardware.com/pc-components/ssds/grab-a-2tb-ssd-from-msi-for-14-cents-per-gb-right-now-saving-usd160-a-budget-friendly-upgrade-for-your-gaming-pc-is-the-cheapest-gen-5-drive-on-sale-right-now-down-to-usd279-99",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.168860"
+  },
+  {
+    "title": "Former Samsung employee sentenced to eight years in prison over alleged CXMT information leak",
+    "summary": "A former Samsung and CXMT employee was sentenced to eight years in prison yesterday for handing over a CXMT organizational chart and employee names to South Korean intelligence.",
+    "link": "https://www.tomshardware.com/tech-industry/manufacturing/former-samsung-employee-sentenced-to-eight-years-in-prison-over-alleged-cxmt-information-leak-suspects-family-states-he-was-tipping-off-south-korean-intelligence-on-leaked-samsung-technologies-from-chinese-memory-maker",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.168938"
+  },
+  {
+    "title": "Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup",
+    "summary": "Lenovo could unveil the Legion 7n at its January 6 Tech World event, potentially giving RTX Spark its first dedicated Legion gaming laptop.",
+    "link": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut",
+    "categories": [
+      "GPUs",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.169011"
+  },
+  {
+    "title": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC",
+    "summary": "The free utility adds CUDA-based frame interpolation alongside NVIDIA's Video Effects SDK for both local and browser playback.",
+    "link": "https://www.tomshardware.com/software/video-editing-graphic-design/free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-generation-to-movies-and-videos-on-pc-mpc-hc-and-separate-browser-extension-work-on-hd-fhd-and-even-uhd",
+    "categories": [
+      "GPUs",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.169089"
+  },
+  {
+    "title": "SpotPear RPi CM0 to PI3B A Raspberry Pi CM0-based SBC in Raspberry Pi 3B form factor",
+    "summary": "SpotPear has introduced the RPi CM0 to PI3B, a Raspberry Pi 3 Model B/B+ form factor single-board computer (SBC) based on the Raspberry Pi Compute Module Zero (CM0) with the same Raspberry Pi RP3A0 system-in-package (SiP) found in the Raspberry Pi Zero 2 W. The board features 512MB LPDDR2 RAM, a microSD card slot, a full-size HDMI port, four USB 2.0 Type-A ports, a Fast Ethernet RJ45 port, a 3.5mm headphone jack, MIPI CSI and DSI connectors, and a color-coded 40-pin Raspberry Pi GPIO header, with most connectors located in the same positions as on the original Raspberry Pi 3B/3B+. SpotPear RPi CM0 to PI3B specifications: System-on-Module Raspberry Pi Compute Module Zero (CM0 Lite) SiP Raspberry Pi RP3A0 CPU Quad-core Arm Cortex-A53 processor @ 1.0 GHz GPU Broadcom VideoCore IV System Memory 512MB LPDDR2 SDRAM Wireless 2.4 GHz 802.11 b/g/n WiFi 4 and Bluetooth [...] The post SpotPear RPi CM0 to PI3B A Raspberry Pi CM0-based SBC in Raspberry Pi 3B form factor appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/18/spotpear-rpi-cm0-to-pi3b-a-raspberry-pi-cm0-based-sbc-in-raspberry-pi-3b-form-factor/",
+    "categories": [
+      "Hardware",
+      "Semiconductors"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-18T15:19:38.169463"
+  },
+  {
+    "title": "M5Stamp Stamp-C6 A tiny ESP32-C6 USB-C IoT board with 8MB flash, up to 18x GPIO pins, battery support",
+    "summary": "M5Stack Stamp-C6, also known as the M5StampC6, is an ultra-compact (18 x 17.6 mm) wireless IoT USB-C board based on the Espressif ESP32-C6 RISC-V microcontroller with 2.4 GHz WiFi 6, Bluetooth LE, and 802.15.4 (Zigbee/Thread) connectivity. We just wrote about the StampS3 Mini last week, and earlier this year, about the Stamp-C5 with dual-band WiFi 6, so I had to double-check that the StampC6 was indeed a new release, which it appears to be. The ESP32-C6 model basically offers the same features as the ESP32-C5 variant, except for 2.4 GHz WiFI 6 instead of dual-band Wi-Fi 6, and a larger 8MB SPI flash (vs 4MB in the StampC5). That means two 7-pin GPIO headers, a 12-pin FPC GPIO connector, and battery support. M5Stack Stamp-C6 specifications: SoC Espressif Systems ESP32-C6FH8 CPU High-power 32-bit RISC-V core @ up to 160 MHz Low-power RISC-V core @ up to 20 MHz Memory 512KB [...] The post M5Stamp Stamp-C6 A tiny ESP32-C6 USB-C IoT board with 8MB flash, up to 18x GPIO pins, battery support appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/18/m5stamp-stamp-c6-a-tiny-esp32-c6-usb-c-iot-board-with-8mb-flash-up-to-18x-gpio-pins-battery-support/",
+    "categories": [
+      "Hardware",
+      "Semiconductors"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-18T15:19:38.169613"
+  },
+  {
+    "title": "Pixel Pump 2 speeds up small volume PCBA production with compact vacuum pump, SMD magazines, and desktop software",
+    "summary": "The Pixel Pump 2 is an evolution of the original Pixel Pump open-source manual pick-and-place machine introduced in 2022, with a smaller vacuum pump and support for USB-C power and data. It s now more than just a vacuum pump to pick and place SMT components, since Robins Tools now also offers modular SMD component magazines to keep parts organized and the Boardfactory companion desktop software allowing users to import all their projects for guidance during the assembly. Pixel Pump 2 pick-and-place machine highlights: Tactile silicone buttons and a multifunction rotary dial RGB ring light integrated into the rotary dial for state indication Supports up to two foot pedals Primary pedal: trigger vacuum Optional secondary pedal: advance to next component in software or trigger advanced functions Vacuum pump system Pen and set of vacuum nozzles covering all common SMD package sizes Heat-resistant and flexible silicone hose connecting the pen and the [...] The post Pixel Pump 2 speeds up small volume PCBA production with compact vacuum pump, SMD magazines, and desktop software appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.169763"
+  },
+  {
+    "title": "$36 Arduino UNO UWB Shield adds indoor positioning to the UNO Q SBC",
+    "summary": "The Arduino UNO UWB shield adds Ultra-Wideband to the UNO Q board to enable indoor positioning more precisely than with Bluetooth and/or Wi-Fi scanning. Typical applications for UWB include hands-free access, indoor object tracking, anti-theft solutions, and games and interactive builds. The shield is built around the Truesense DCU150 UWB module based on NXP Trimension SR150 chip and featuring three embedded antennas. It plugs directly onto the UNO Q through the standard UNO headers. Arduino UNO UWB shield (ASX00087) specifications: Compatibility Arduino UNO Q UWB Module Truesense DCU150 UWB Module Based on NXP Trimension SR150 Standard IEEE 802.15.4z HRP UWB Frequency Range 6.24-8.24 GHz Channels 5 and 9 Ranging Modes Two-way ranging (TWR) and uplink TDoA (UL-TDoA) Smartphone Ranging With UWB-enabled smartphones, over Bluetooth LE Antennas 3 embedded PCB antennas (1x transmit, 2x receive) Max Output Power (EIRP) 14.1 dBm @ CH9 [...] The post $36 Arduino UNO UWB Shield adds indoor positioning to the UNO Q SBC appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/18/36-arduino-uno-uwb-shield-adds-indoor-positioning-to-the-uno-q-sbc/",
+    "categories": [
+      "Hardware",
+      "Semiconductors"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-18T15:19:38.169901"
+  },
+  {
+    "title": "After a rough launch, Garry's Mod follow-up \"s&box\" goes free for good",
+    "summary": "So far, players are showing up for it. In November, s&box never had more than 483 people playing at once, according to SteamCharts. Since the switch on December 15, it has peaked at over 9,800 roughly 20 times as many. Its recent Steam reviews have also climbed to Mostly... Read Entire Article",
+    "link": "https://www.techspot.com/news/115023-after-rough-launch-garry-mod-follow-up-sbox.html",
+    "categories": [
+      "Tech News",
+      "Hardware"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-18T15:19:38.170960"
+  },
+  {
+    "title": "Google to refund $8 million to Polish YouTube Premium users over unauthorized price hikes",
+    "summary": "A preliminary investigation led by UOKiK president Tomasz Chr stny ended up costing YouTube millions in refunds. The Polish consumer watchdog found that the video streaming platform forced price hikes on its \"Premium\" service without asking for permission first. Under Polish law, this is unlawful behavior that needs to be fixed... Read Entire Article",
+    "link": "https://www.techspot.com/news/115019-google-refund-8-million-polish-youtube-premium-users.html",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.171084"
+  },
+  {
+    "title": "Social media says GPT 6.3 Astra can read lips and steal PINs. The tests say it's more complicated",
+    "summary": "GPT-6.3 Astra aims to improve performance and efficiency in many areas. However, its most significant and controversial new feature may be its ability to interpret motion and sound directly, depending on how accurately it can do so. Read Entire Article",
+    "link": "https://www.techspot.com/news/115022-social-media-gpt-63-astra-can-read-lips.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-18T15:19:38.171195"
+  },
+  {
+    "title": "RePixel brings AI image upscaling and enhancement to your PC for free",
+    "summary": "RePixel joins Upscayl as a promising free , open-source alternative to paid tools like Topaz Gigapixel . We tested it and came away impressed. It offers six specialized AI models for enhancing photos, plus face restoration, batch processing, and compression artifact removal. Everything runs locally, with no account or subscription required. Read Entire Article",
+    "link": "https://www.techspot.com/downloads/7951-repixel.html",
+    "categories": [
+      "AI & ML",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.171296"
+  },
+  {
+    "title": "Russia's latest plan to fight VPNs is a 50GB cap on foreign internet traffic",
+    "summary": "Russian publication Kommersant has seen a draft bill that would give the country's Ministry of Digital Development the power to limit how much international data mobile subscribers can use each month before they start paying extra. Read Entire Article",
+    "link": "https://www.techspot.com/news/115030-russia-latest-plan-fight-vpns-50gb-foreign-mobile.html",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-18T15:19:38.171386"
+  },
+  {
+    "title": "Elon Musk's X Money is now open to all US users, including free accounts",
+    "summary": "X Money turns the popular social media platform into a bank-backed payments app, offering online payment services, up to 6% APY on savings, cash back on eligible purchases, reimbursement for ATM operator fees, outbound domestic and international wire transfers, as well as check mailing services. Read Entire Article",
+    "link": "https://www.techspot.com/news/115018-elon-musk-x-money-now-open-all-us.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.171523"
+  },
+  {
+    "title": "Howard Lutnick doubts Nvidia sold chips directly to Megaspeed, expects Alice Huang indictment \"very soon\"",
+    "summary": "Following Huang's behind-closed-doors grilling by lawmakers, it was Lutnick's turn to face the wrath of senators. Read Entire Article",
+    "link": "https://www.techspot.com/news/115029-howard-lutnick-doubts-nvidia-sold-chips-directly-megaspeed.html",
+    "categories": [
+      "GPUs",
+      "Semiconductors"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.171619"
+  },
+  {
+    "title": "Intel's open-source compression could make game textures use nearly 75% less VRAM",
+    "summary": "That test used three 4K textures, which take up 40MB with the usual block compression. Intel's Texture Set Neural Compression, or TSNC, halves that to 20MB on its higher-quality preset. Its smallest preset fits them into just 10.63MB, about 73% less. The company's \"up to 18x\" claim comes from the... Read Entire Article",
+    "link": "https://www.techspot.com/news/115015-intel-open-source-compression-could-make-game-textures.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.171708"
+  },
+  {
+    "title": "Foxconn subsidiary fires workers over theft of $600,000 in Nvidia AI chips that were smuggled into China",
+    "summary": "Foxconn said it had reported irregularities to police and dismissed staff following media reports of the theft. TVBS said that the value of the AI chips exceeds T$20 million ($604,833). Read Entire Article",
+    "link": "https://www.techspot.com/news/115027-foxconn-subsidiary-fires-workers-over-theft-600000-nvidia.html",
+    "categories": [
+      "AI & ML",
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.171794"
+  },
+  {
+    "title": "Doom now runs on a 2014 smart light switch with a touchscreen",
+    "summary": "Behind that screen, the Relay runs Android 4.3 Jelly Bean on a dual-core processor with 1GB of RAM. That's roughly 250 times as much memory as the original Doom required in 1993. In fact, the game has run on far less capable gadgets, from a $15 Ikea smart lamp to... Read Entire Article",
+    "link": "https://www.techspot.com/news/115005-discontinued-smart-light-switch-latest-device-run-doom.html",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.171878"
+  },
+  {
+    "title": "VirtualBox looks all but dead at Oracle, but former developers are already thinking about a fork",
+    "summary": "Popular virtualization solution VirtualBox could soon disappear. Actual development has pretty much halted over the past few months, and the team of coders working on the project now appears to be off Oracle's payroll as well. The IT giant has neither confirmed nor rebutted the reports of VirtualBox's premature death,... Read Entire Article",
+    "link": "https://www.techspot.com/news/115013-virtualbox-looks-all-but-dead-oracle-but-former.html",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-18T15:19:38.171968"
+  },
+  {
+    "title": "Snapdragon laptops finally have a use for their NPU: running a DLSS 5 mod",
+    "summary": "As explained by the developer on the project's official GitHub page, HexEn adds neural lighting and detail to supported games running on the Snapdragon X2 Elite Extreme through a novel implementation of DLSS 5. Instead of using the chip's integrated Adreno GPU to run the neural networks, it relies on... Read Entire Article",
+    "link": "https://www.techspot.com/news/115001-snapdragon-laptops-finally-have-use-their-npu-running.html",
+    "categories": [
+      "AI & ML",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.172061"
+  },
+  {
+    "title": "8BitDo made a GameCube-style keyboard with magnetic switches for competitive gamers",
+    "summary": "The Retro 68HE follows a GameCube-style controller that 8BitDo unveiled last month to celebrate the console's 25th anniversary. That controller came in purple and orange, but the keyboard's CNC-machined aluminum case instead adopts the console's silver finish. Its PBT keycaps also feature a metallic sheen to match. Read Entire Article",
+    "link": "https://www.techspot.com/news/114996-8bitdo-made-gamecube-style-keyboard-magnetic-switches-competitive.html",
+    "categories": [
+      "Hardware",
+      "Tech News"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-18T15:19:38.172154"
+  },
+  {
+    "title": "EU fines TikTok a record $2 billion over addictive app design",
+    "summary": "The case falls under the Digital Services Act, which the EU passed in 2022. The law requires very large online platforms to assess the risks their services pose to users and take steps to reduce them. The commission concluded that TikTok failed to properly assess those risks and account for... Read Entire Article",
+    "link": "https://www.techspot.com/news/115011-eu-fines-tiktok-record-2-billion-over-addictive.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.172241"
+  },
+  {
+    "title": "Samsung to build three more Texas fabs for 2nm chips, raising investment to as much as $133 billion",
+    "summary": "The expansion comes as Texas emerges as a major hub for advanced US chipmaking, although Samsung, like its competitors, still faces the challenge of finding enough skilled workers to staff the plants. Read Entire Article",
+    "link": "https://www.techspot.com/news/115010-samsung-build-three-more-texas-fabs-2nm-chips.html",
+    "categories": [
+      "Semiconductors",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.172336"
+  },
+  {
+    "title": "Microsoft backs down: classic Outlook for Windows will be supported until at least 2035",
+    "summary": "Redmond this week quietly updated a support document on its official website, outlining the extended support timeline. According to the company, the Outlook client for Windows will now feature a new launch button that, unlike the existing toggle, will allow users to run the new Outlook alongside the classic version,... Read Entire Article",
+    "link": "https://www.techspot.com/news/114998-microsoft-backs-down-classic-outlook-windows-supported-until.html",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.172424"
+  },
+  {
+    "title": "SpaceX is reportedly designing its own AI chip with Broadcom, but Elon Musk says the report is \"not true\"",
+    "summary": "The schedule is still uncertain. One of the people said SpaceX wants to begin making the chip in mid-2028. Both people said the design might not be ready for fabrication until 2029, which means the date the design is finished matters more than the production target. Both also said the... Read Entire Article",
+    "link": "https://www.techspot.com/news/115008-spacex-reportedly-designing-own-ai-chip-broadcom-but.html",
+    "categories": [
+      "Semiconductors",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.172540"
+  },
+  {
+    "title": "PHP security update patches 15 vulnerabilities, including five critical flaws",
+    "summary": "PHP 8.6.1 is now available as part of a coordinated security update across all supported branches, addressing 15 vulnerabilities, including five critical flaws that could allow remote code execution or SQL injection under specific configurations. Developers and system administrators are advised to update their PHP installations as soon as possible. Read Entire Article",
+    "link": "https://www.techspot.com/downloads/5680-php.html",
+    "categories": [
+      "AI & ML",
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-18T15:19:38.172638"
+  },
+  {
+    "title": "Star Citizen's single-player Squadron 42 will (probably) launch June 30",
+    "summary": "Cloud Imperium Games recently released a brief trailer announcing Squadron 42's release date, June 30, 2027. The space simulation shooter has been in development alongside its MMO component since the early 2010s and has suffered multiple delays. Read Entire Article",
+    "link": "https://www.techspot.com/news/115000-star-citizen-single-player-squadron-42-probably-launch.html",
+    "categories": [
+      "Tech News",
+      "AI & ML"
     ],
     "quality_score": 15,
-    "processed_date": "2026-12-17T15:22:45.993377"
-  },
-  {
-    "title": " World s largest open library goes offline unexpectedly, servers hit by mystery enforcement action",
-    "summary": "Anna's Archive might have been mortally wounded by the latest in a string of legal actions against it.",
-    "link": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation",
-    "categories": [
-      "Hardware",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.993439"
-  },
-  {
-    "title": "$80 medical imaging GPU converted into a gaming card with 8GB of VRAM, runs Fortnite at 75 FPS",
-    "summary": "YouTuber RandomGaminginHD picked up a Barco MXRT-6700, an $80 GPU for medical imaging and turned it into a budget gaming graphics card.",
-    "link": "https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager",
-    "categories": [
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.993498"
-  },
-  {
-    "title": "Leaked Intel Nova Lake die shot shows off massive 144 MB game-boosting L3 cache",
-    "summary": "A newly-leaked render of the Intel Nova Lake desktop CPU appears to confirm rumors of a 144 MB \"BFC\" cache. This dramatic CPU upgrade should help Intel claw back the memory latency advantage that AMD gained with its X3D cache, providing a boost for gaming and other workloads.",
-    "link": "https://www.tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech",
-    "categories": [
-      "Hardware",
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.993563"
-  },
-  {
-    "title": "Retro enthusiast vibe codes prototype 3D engine for NES with GPT-6.3 Astra",
-    "summary": "A vibe-coded prototype 3D engine for the original Nintendo console from the 1980s appears to deliver next-next generation graphics to the ancient platform.",
-    "link": "https://www.tomshardware.com/video-games/nintendo/retro-enthusiast-vibe-codes-prototype-3d-engine-for-nes-with-gpt-6-3-astra-bx3d-brings-mario64-style-action-to-the-43-year-old-8-bit-console",
-    "categories": [
-      "AI & ML",
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.993619"
-  },
-  {
-    "title": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan",
-    "summary": "Samsung plans three more fabs in Taylor, Texas, raising its investment in the state to as much as $133 billion.",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support",
-    "categories": [
-      "Semiconductors",
-      "AI & ML"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-17T15:22:45.993671"
-  },
-  {
-    "title": "Chinese state media claims Trump is open to expanding chip exports",
-    "summary": "Washington and Beijing reportedly agreed to 'cooperate' in the semiconductor sector, according to a report from China, but the details remain unclear.",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-state-media-claims-trump-is-open-to-expanding-chip-exports-no-u-s-confirmation-or-policy-changes-yet",
-    "categories": [
-      "Semiconductors",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.993728"
-  },
-  {
-    "title": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
-    "summary": "38% three-month drop in 32 GB DDR5 RDIMM spot pricing may be the harbinger of a market correction yet contract prices remain stubbornly high",
-    "link": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-17T15:22:45.993783"
-  },
-  {
-    "title": "US gov t was warned of systemic, industrial-scale smuggling of AI chips in Taiwan",
-    "summary": "Sources say the several Commerce officials have been frustrated by inaction within the department's leadership.",
-    "link": "https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
-    "categories": [
-      "AI & ML",
-      "Semiconductors"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-17T15:22:45.993836"
-  },
-  {
-    "title": "PC modder gives father's old 2003 Alienware Predator a custom watercooling loop and Ryzen 5800X3D update",
-    "summary": "The Alienware Predator gets a new lease on life with components it could never even dream of.",
-    "link": "https://www.tomshardware.com/desktops/gaming-pcs/modder-gives-a-2003-alienware-predator-1-custom-loop-cooling-and-a-ryzen-5800x3d-update-and-alienware-itself-approves",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-17T15:22:45.993889"
-  },
-  {
-    "title": "Unbeatable $107 ViewSonic VX2726 gaming monitor has a 240Hz refresh rate and premium-level video processing",
-    "summary": "This brand-new high-refresh-rate monitor is only $107. The ViewSonic VX2726 is tremendous bang for your buck.",
-    "link": "https://www.tomshardware.com/monitors/gaming-monitors/unbeatable-usd107-viewsonic-vx2726-gaming-monitor-has-a-240hz-refresh-rate-and-premium-level-video-processing-a-27-inch-ips-display-for-less-than-a-premium-gaming-mouse",
-    "categories": [
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.993941"
-  },
-  {
-    "title": "Save $450 on a 1440p gaming PC from iBuyPower with an RTX 5060 Ti 16GB and 7800X3D, starting from $1,849.99",
-    "summary": "There's a $450 saving to be had each on two iBuyPower gaming machines with an RTX 5060 Ti 16GB and AMD Ryzen 7 7800X3D, along with 1TB SSD, starting from $1,849.99.",
-    "link": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd450-on-a-1440p-gaming-pc-from-ibuypower-with-an-rtx-5060-ti-16gb-and-7800x3d-starting-from-usd1-849-99-savings-on-duo-of-pre-built-rigs-with-16gb-or-32gb-ddr5-and-a-1tb-ssd",
-    "categories": [
-      "GPUs",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.993997"
-  },
-  {
-    "title": "TSMC announces a $22.6 billion 2nm-capable fab in Texas",
-    "summary": "TSMC announces plans to build a $22.6-billion 2nm-capable fab in Brazos County, Texas.",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab",
-    "categories": [
-      "Semiconductors"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-17T15:22:45.994043"
-  },
-  {
-    "title": "Ancient board game Go resurrected as online quantum computer-powered experience",
-    "summary": "A quantum computer-powered version of the ancient boardgame Go went online today. Its maker, Moth, hopes to replicate how Google DeepMind s AlphaGo helped usher AI into the mainstream a decade ago.",
-    "link": "https://www.tomshardware.com/tech-industry/quantum-computing/ancient-board-game-go-resurrected-as-online-quantum-computer-powered-experience-mothgo-is-a-free-web-game-heralded-as-a-public-proving-ground-for-the-quantum-era",
-    "categories": [
-      "Hardware",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.994101"
-  },
-  {
-    "title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
-    "summary": "Leaked multi-core benchmarks show Intel s Core Ultra 7 4850K beating the Core Ultra 7 270K Plus by 10%, while an early Core Ultra 5 4650KF sample lags behind.",
-    "link": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-17T15:22:45.994156"
-  },
-  {
-    "title": "Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others",
-    "summary": "Canada's largest city passed a one-year moratorium on data centers larger than 54,000 square feet.",
-    "link": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.994208"
-  },
-  {
-    "title": "ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5",
-    "summary": "Hardkernel ODROID-R1 SBC is based on a Realtek RTD1501 SoC with four Cortex-A78 cores clocked at up to 2.0/2.3 GHz, an Arm Mali-G310 V5 GPU, and a 4K VPU, and should outperform Raspberry Pi 5 and Rockchip RK3588 boards in most workloads. The board comes with 2GB or 4GB of LPDDR5 memory, features an 8MB SPI flash for the bootloader, supports eMMC or M.2 NVMe storage, and offers HDMI 2.0 video output, 2.5GbE networking, four USB 3.2/2.0 ports, and two GPIO headers for expansion. ODROID-R1 specifications: SoC Realtek RTD1501 CPU Quad-core Arm Cortex-A78 (ARMv8.2-A) clocked up to 2.0GHz (or up to 2.3GHz with user overclock setting) GPU Arm Mali-G310 V5 with support for OpenGLES 3.2, Vulkan 1.1, OpenCL 2.0 VPU Decoder 4K AV1, H.264/AVC, H.265/HEVC, VP9 Encoder 4K H.265 and H.264 Simultaneous decoding and encoding supported System Memory 2GB or 4GB 32-bit LPDDR5 Storage eMMC [...] The post ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5 appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/17/odroid-r1-sbc-features-realtek-rtd1501-quad-core-cortex-a78-4k-multimedia-soc-up-to-4gb-lpddr5/",
-    "categories": [
-      "Hardware",
-      "Semiconductors"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-17T15:22:45.994539"
-  },
-  {
-    "title": "AstroNav Nano A tiny RP2350A-powered open-source flight computer for model rockets",
-    "summary": "The AstroNav Nano from YoupSpace is a tiny open-source hardware flight computer and data logger for model rockets based on a Raspberry Pi RP2350A microcontroller, a TDK InvenSense ICM-45686 6-axis IMU, and a Bosch BMP581 barometric pressure sensor. Measuring just 16 x 13.6 mm, the board features 4MB of flash storage, a single parachute deployment channel, two RGB status LEDs, and GPIO expansion with support for UART, I2C, and PWM. The complete flight-ready assembly, including the board, battery, and 3D-printed holder, weighs about 10 grams. AstroNav Nano specifications: SoC Raspberry Pi RP2350A CPU Dual-core Arm Cortex-M33 @ 150 MHz with Arm Trustzone, Secure boot OR Dual-core RISC-V Hazard3 @ 150 MHz Up to two cores can be used in any combination Memory 520 KB on-chip SRAM Package QFN-60 Storage 4MB Winbond QSPI flash (2MB allocated to flight logs) USB 8-pin FFC connector for an external [...] The post AstroNav Nano A tiny RP2350A-powered open-source flight computer for model rockets appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/",
-    "categories": [
-      "Hardware",
-      "Semiconductors"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-17T15:22:45.994643"
-  },
-  {
-    "title": "KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review Part 1: Specs, unboxing, teardown, and first boot",
-    "summary": "We ve received a sample of the KAMRUI G2 PRO mini PC for review. It s powered by an AMD Ryzen 9 270 featuring an 8core/16-thread Zen 4 processor, Radeon 780M graphics (RDNA 3), and a Ryzen AI Engine that delivers up to 39 TOPS of AI processing performance (combined CPU, GPU, and NPU). Our sample is equipped with 32GB of LPDDR5-6400 RAM and a 1TB NVMe PCIe 4.0 SSD. The Windows 11 Pro mini PC supports up to 4 simultaneous displays via HDMI, DisplayPort, and USB4 Type-C ports, and features an OCuLink port for connecting an external graphics card (eGPU), three USB 3.2 Gen 2 Type-A ports, one USB 2.0 Type-A port, two 2.5GbE LAN ports, Wi-Fi 6E, and Bluetooth 5.2. We ll start the review by checking out the specifications, going through an unboxing and a teardown to examine the internal components, and quickly booting the system into Windows 11 Pro. [...] The post KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review Part 1: Specs, unboxing, teardown, and first boot appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/17/kamrui-g2-pro-amd-ryzen-9-270-ai-mini-pc-review-part-1-specs-unboxing-teardown-and-first-boot/",
-    "categories": [
-      "Hardware",
-      "GPUs"
-    ],
-    "quality_score": 20,
-    "processed_date": "2026-12-17T15:22:45.994745"
-  },
-  {
-    "title": "Using Bluetooth HDT for live video streaming",
-    "summary": "Bluetooth has traditionally been used for audio streaming due to its limited bitrate. However, with Bluetooth HDT (High Data Throughput) introduced in Bluetooth 7.0, it s now possible to perform live video streaming thanks to the higher 7.5 Mbps bitrate. At least that s what Argenox has demonstrated using their custom multi-protocol Firestorm radio platform and proprietary BlueNox Bluetooth protocol stack, transmitting a 720p30 NASA video encoded with H.264 and including stereo audio over Bluetooth HDT and streaming it live . The demo consists of a Linux-based Bluetooth HDT transmitter sending local video or an H.264-encoded stream from a camera, and a similar Bluetooth HDT receiver connected to an HDMI monitor. The flows goes as follows: Video file/Camera Linux Computer Argenox BT Radio ~~~ Bluetooth HDT ~~~> Argenox BT Radio Linux computer Screen In more detail: Capture A Linux SoC with a camera records video and compresses it to a standard [...] The post Using Bluetooth HDT for live video streaming appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/17/bluetooth-hdt-live-video-streaming/",
-    "categories": [
-      "Hardware",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.994851"
-  },
-  {
-    "title": "Photoshop and Lightroom now let you switch off every generative AI tool at once",
-    "summary": "The new option lives in the Preferences menu as a checkbox labeled \"Enable generative AI features.\" Funnily enough, that's the exact same wording Canva used when it added its own AI switch last month. Read Entire Article",
-    "link": "https://www.techspot.com/news/115003-photoshop-now-you-switch-off-every-generative-ai.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.995674"
-  },
-  {
-    "title": "Analogue's Super Nt and Mega Sg get their first firmware update in three years",
-    "summary": "Analogue's latest firmware updates are meant to prepare the \"previous\" generation for the newly announced \"Plus\" consoles. The Super Nt and Mega Sg machines, the FPGA-based clones of the original Super Nintendo and Sega Genesis consoles, are getting a few updates relating to game compatibility and more. Of course, wireless... Read Entire Article",
-    "link": "https://www.techspot.com/news/114993-analogue-super-nt-mega-sg-get-their-first.html",
-    "categories": [
-      "Hardware",
-      "Semiconductors"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-17T15:22:45.995767"
-  },
-  {
-    "title": "Google Search now requires you to sign in to see more than three pages",
-    "summary": "First noticed by Search Engine Roundtable, Google Search now prompts users to sign in to their Google accounts once they hit page four of the search results, which is the equivalent of showing around 30 results. Read Entire Article",
-    "link": "https://www.techspot.com/news/115012-google-search-now-requires-you-sign-see-more.html",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.995828"
-  },
-  {
-    "title": "The fan-made Command & Conquer shooter Renegade X gets a sequel, and it launches this Friday",
-    "summary": "As per the official site, Firestorm can run on extremely old hardware, including an Intel Core i7-4790 or equivalent quad-core CPU with Hyper-Threading. Just to put that into perspective, the 4790 was launched in May 2014 as part of Intel's 4th-generation Core \"Haswell Refresh\" desktop processor lineup. Read Entire Article",
-    "link": "https://www.techspot.com/news/114999-fan-made-command-conquer-shooter-renegade-x-gets.html",
-    "categories": [
-      "Hardware",
-      "Tech News"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-17T15:22:45.995894"
-  },
-  {
-    "title": "America's largest power grid operator may cut electricity to data centers to prevent rolling blackouts",
-    "summary": "The Associated Press reports that PJM, whose grid serves around 67 million people across 13 states and the District of Columbia, issued the warning during a meeting on Wednesday. Read Entire Article",
-    "link": "https://www.techspot.com/news/115009-america-largest-power-grid-operator-may-cut-electricity.html",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.995951"
-  },
-  {
-    "title": "A developer earned a college degree by having an AI agent do the work, and he says he learned nothing",
-    "summary": "Walz already had a record of provocative software projects. He built Find My Parking Cops, an app that tracks parking enforcement in San Francisco. In May 2025, he enrolled in Newlane's associate of arts in general studies program with a stated goal of \"seeing how little a student could do... Read Entire Article",
-    "link": "https://www.techspot.com/news/115002-ai-agent-fools-online-university-fake-breaks-bad.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.996016"
-  },
-  {
-    "title": "Four states sue US and Chinese AI giants over extinction risks, accuse them of playing \"Russian roulette\" with human lives",
-    "summary": "The attorneys general from Rhode Island, Kentucky, New Hampshire, and New Mexico filed the complaint against OpenAI, Meta, Anthropic, Google and SpaceX, as well as Chinese tech companies DeepSeek, Alibaba, Moonshot, and Z.ai. Read Entire Article",
-    "link": "https://www.techspot.com/news/115007-four-states-sue-ai-giants-over-extinction-risks.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.996078"
-  },
-  {
-    "title": "GTA 6 on PC Could Be Rough: Ryzen 3600 vs. 5800X3D Revisited",
-    "summary": "We revisit the Ryzen 5 3600 and Ryzen 7 5800X3D across 14 modern games to see how AMD's aging AM4 platform holds up and what the results could mean for running GTA 6 on PC . Read Entire Article",
-    "link": "https://www.techspot.com/review/3208-gta-6-cpu-test-ryzen/",
-    "categories": [
-      "Hardware",
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.996130"
-  },
-  {
-    "title": "Google backs down: schools will be able to turn off AI in search",
-    "summary": "K-12 schools that use Chromebooks and other Google tools will be able to use the company's search engine without AI Overviews, AI Mode, or Lens in the coming months. The AI-free version will still include the Web, Images, Videos, News, and Books tabs. Family Link will also include a similar... Read Entire Article",
-    "link": "https://www.techspot.com/news/114997-google-backs-down-schools-able-turn-off-ai.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.996190"
-  },
-  {
-    "title": "Engineers recover 95% of the gold from old electronics with liquid metal and sunlight",
-    "summary": "The team also tried it on real hardware, including gold-plated connectors from old electronics and silver contacts from solar cells. One connector lost its gold plating after just two minutes in liquid gallium at 212 F (100 C), yet the nickel layer underneath stayed put. A treated CPU tells the same story... Read Entire Article",
-    "link": "https://www.techspot.com/news/114995-engineers-recover-95-gold-old-electronics-liquid-metal.html",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.996253"
-  },
-  {
-    "title": "Microsoft is preparing to spin off Xbox in 2027, says gaming analyst",
-    "summary": "In a lengthy X post, Elliott pointed to a number of global events and internal turmoil within Xbox over the past year, along with their cascading effects on the console's popularity and market share, as evidence of Microsoft's disillusionment with its gaming division. According to him, the repeated layoffs, studio... Read Entire Article",
-    "link": "https://www.techspot.com/news/114990-microsoft-preparing-spin-off-xbox-2027-gaming-analyst.html",
-    "categories": [
-      "GPUs",
-      "Semiconductors"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-17T15:22:45.996316"
+    "processed_date": "2026-12-18T15:19:38.172725"
   }
 ]
