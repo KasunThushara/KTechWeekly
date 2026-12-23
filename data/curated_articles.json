@@ -1,308 +1,415 @@
 [
   {
-    "title": "Linux 7.5 makes cheap USB flash drives up to 3x faster",
-    "summary": "Linux 7.5's new kernel patch addresses a years-long issue where USB 3.0 flash drives mounted with FAT32 could have their write speeds halved. The fix, which provides a window into how AI-assisted workflows are changing Linux development, will be widely available after Linux kernel 7.5's stable release in early 2027.",
-    "link": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant",
+    "title": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw RSS headlines and calendar invites can execute malicious commands, with no stable patch yet",
+    "summary": "Endor Labs researcher Peyton Kennedy found that Odysseus, the self-hosted AI harness and workspace created by PewDiePie, is vulnerable to malicious prompt injection through RSS headlines and URLs, CalDAV invites and MCP calendar output, plus users' personal notes and tasks. The critical flaw is patched in the latest Odysseus developer build, but a stable release containing the patch is not available at this time.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
     "categories": [
       "Tech News",
       "AI & ML"
     ],
     "quality_score": 10,
-    "processed_date": "2026-12-22T16:09:34.402726"
+    "processed_date": "2026-12-23T15:59:30.257674"
   },
   {
-    "title": "Domino's mocks PlayStation with digital pizza offer for Christmas",
-    "summary": "Dominoes Pizza continues to roast PlayStation over its controversial decision to go fully digital, this time teasing it will give the gaming brand a digital pizza for Christmas.",
-    "link": "https://www.tomshardware.com/video-games/playstation/dominos-teases-playstation-with-digital-pizza-treat-for-christmas-sonys-2028-disc-free-plans-continue-to-invite-ridicule",
+    "title": "No time left for deliveries? Here are some last-minute digital gift ideas for Christmas 2026 for the techie in your life",
+    "summary": "When there's no time left for a delivery, a digital gift is another option for a last-minute present.",
+    "link": "https://www.tomshardware.com/gift-guides-seasonal-sales/no-time-left-for-deliveries-here-are-some-last-minute-digital-gift-ideas-for-christmas-2026-for-the-techie-in-your-life",
     "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.257744"
+  },
+  {
+    "title": "Custom AI chips projected to outsell GPUs in 2027 how AI agents threaten Nvidia s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+    "summary": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+    "categories": [
+      "GPUs",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.257835"
+  },
+  {
+    "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs works on RX 9000 cards too",
+    "summary": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X SR variant also upgrades FSR upscaling",
+    "link": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+    "categories": [
+      "GPUs",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.257909"
+  },
+  {
+    "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts previous bonus payouts reduced productivity in other Samsung Electronics divisions",
+    "summary": "Samsung Electronics will pay semiconductor workers performance bonuses up to 100% of their base salary for the second half of 2026. This is on top of Samsung's profit-sharing program that union members approved in May. Employees in Samsung's device division were allocated a 25% performance bonus for H2, highlighting the wage disparity that the AI boom has created within leading manufacturers.",
+    "link": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+    "categories": [
+      "Semiconductors",
+      "AI & ML"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-23T15:59:30.258002"
+  },
+  {
+    "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US ARTEX pentesting tool exploits poor security policies to gain access at a range of institutions",
+    "summary": "Identity and access management firm Okta has detected a new pattern of agentic AI-driven attacks against semiconductor companies and U.S. government institutions from a group that it believes is aligned with Chinese state interests.",
+    "link": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions",
+    "categories": [
+      "Semiconductors",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.258085"
+  },
+  {
+    "title": "Latest SteamOS preview makes Nvidia GPUs workable at last near-stable support comes with the caveat of an awkward installation process",
+    "summary": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds. It's a meaningful step toward the out-of-the-box Team Green support Valve promised earlier this year. There's just one catch: installing SteamOS on an Nvidia machine is an awkward and not entirely straightforward process.",
+    "link": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+    "categories": [
+      "GPUs",
+      "Hardware"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-23T15:59:30.258175"
+  },
+  {
+    "title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150 C in orbit Japan-backed project targets orbiting data centers and cosmic ray resilience",
+    "summary": "Kioxia won JAXA funding to develop SSD firmware that uses high temperatures in low-Earth orbit to restore worn flash memory.",
+    "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.258243"
+  },
+  {
+    "title": "Save $456 on a new PC build with 32GB of memory with this bundle DDR5-6000 RAM, AMD Ryzen 7 9800X3D and MSI MAG B850 Tomahawk for $849",
+    "summary": "Best Buy bundle gets you started on a powerful new gaming PC for $849",
+    "link": "https://www.tomshardware.com/pc-components/save-usd456-on-a-new-pc-build-with-32gb-of-memory-with-this-bundle-ddr5-6000-ram-amd-ryzen-7-9800x3d-and-msi-mag-b850-tomahawk-for-usd849",
+    "categories": [
+      "GPUs",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.258304"
+  },
+  {
+    "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
+    "summary": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing DRAM and NAND pricing in 2027.",
+    "link": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+    "categories": [
+      "GPUs",
+      "Semiconductors"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.258391"
+  },
+  {
+    "title": "Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat spends own money to challenge two DisplayLink patents at the UK IPO",
+    "summary": "Open-source driver dev Mike Lothian ran afoul of Synaptics' legal team when he sought help troubleshooting bugs in his code. Now, he's asking the UK's Intellectual Property Office to consider the validity of the patents central to Synaptics' argument.",
+    "link": "https://www.tomshardware.com/peripherals/docking-stations-hubs/open-source-displaylink-driver-dev-challenges-synaptics-patents-after-usd25-000-week-legal-threat-spends-own-money-to-challenge-two-displaylink-patents-at-the-uk-ipo",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.258463"
+  },
+  {
+    "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' dubious dev omits AI disclosure, ships 32 of 40 advertised levels, and bans critic",
+    "summary": "There s a new scam trending in the world of Steam games where a dodgy dev will publish a remaster or reboot of a classic video game with no right to do so. Team Buddies is the latest example.",
+    "link": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.258551"
+  },
+  {
+    "title": "ChatGPT Astra decodes handwriting from audio recording of a person writing model builds its own audio decoder and nails an unfamiliar writer's sentence",
+    "summary": "While 65% might sound low, it's still a feat to guess what someone wrote just by listening to their pen strokes.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chatgpt-astra-decodes-handwriting-from-audio-recording-of-a-person-writing-model-builds-its-own-audio-decoder-and-nails-an-unfamiliar-writers-sentence",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.258618"
+  },
+  {
+    "title": "$8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit",
+    "summary": "A group of 15 people has been indicted on multiple charges, including conspiracy, after they were alleged to have stolen over $8 million in computer components, including GPUs, from warehouses in California.",
+    "link": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
+    "categories": [
+      "Hardware",
       "GPUs"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.402803"
+    "processed_date": "2026-12-23T15:59:30.258691"
   },
   {
-    "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
-    "summary": "Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export controls and import restrictions could complicate Intel's plans.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+    "title": "Longsys fights memory shortages with new LPDIMM form factor",
+    "summary": "Longsys just launched its LPDIMM, LPDDR5/5x on a replaceable SODIMM stick, combining the convenience of SODIMM with the performance of low-power memory.",
+    "link": "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules",
     "categories": [
-      "GPUs",
-      "AI & ML"
+      "Tech News"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.402888"
+    "quality_score": 15,
+    "processed_date": "2026-12-23T15:59:30.258750"
   },
   {
-    "title": "Phison brings NSA-grade post-quantum cryptography to consumer E28 and E37T PCIe 5.0 SSD controllers PCIe 6.0 X3 enterprise chip gets it out of the gate",
-    "summary": "Phison has built post-quantum cryptography into its E28 and E37T SSD controllers, now in full mass production.",
-    "link": "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start",
-    "categories": [
-      "Hardware",
-      "Semiconductors"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.402961"
-  },
-  {
-    "title": "Save $750 on the Asus V16 at Best Buy this affordable entry-level gaming laptop comes with a large 144Hz 16-inch display and RTX 5050 graphics",
-    "summary": "Asus' entry-level V16 gaming laptop with an Nvidia RTX 5050 GPU is now under $900",
-    "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-usd750-on-the-asus-v16-at-best-buy-this-affordable-entry-level-gaming-laptop-comes-with-a-large-144hz-16-inch-display-and-rtx-5050-graphics",
-    "categories": [
-      "GPUs",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.403029"
-  },
-  {
-    "title": "Gigabyte laptop owner wakes up to bubbled, melted keycaps after leaving laptop asleep overnight fans stay off in Modern Standby as PBT keys start melting at 40 C",
-    "summary": "A Gigabyte Aorus 15 XE4 was found with its keycaps warped and melted after being left closed without being shut down overnight.",
-    "link": "https://www.tomshardware.com/laptops/gigabyte-laptop-owner-wakes-up-to-bubbled-melted-keycaps-after-leaving-laptop-asleep-overnight-fans-stay-off-in-modern-standby-as-pbt-keys-start-melting-at-40-c",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.403097"
-  },
-  {
-    "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims Nvidia and Google to consume 71.9% of global HBM memory demand",
-    "summary": "Shipments of custom AI accelerators from hyperscalers set to surpass shipments of AI GPUs from AMD and Nvidia in 2027, according to DigiTimes Research.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
-    "categories": [
-      "GPUs",
-      "AI & ML"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-22T16:09:34.403170"
-  },
-  {
-    "title": "ASML and EU condemn new US bans on chipmaking equipment for China warn servicing curbs could worsen chip shortages and put IP at risk",
-    "summary": "ASML and EU criticize U.S. MATCH Act, warn that it could accelerate development of Chinese immersion DUV lithography and harm economic security.",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
-    "categories": [
-      "Semiconductors",
-      "AI & ML"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-22T16:09:34.403240"
-  },
-  {
-    "title": "Anthropic s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork internal rulebooks surged 1,200% in three weeks",
-    "summary": "Anthropic says one of its internal AI agent teams asked another agent for permission 61,435 times in a single day.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.403315"
-  },
-  {
-    "title": "Decoy hard drive stuffed with a GPS tracker and encrypted 4K MrBeast videos unmasks suspected Chinese operatives five-month sting unravels months-long Signal tip line hijack",
-    "summary": "Chinese intelligence operatives allegedly hijacked The Intercept s confidential Signal tip line for months via a username vulnerability to steal U.S. intelligence secrets, according to a five-month counter-espionage investigation by Hewa Network.",
-    "link": "https://www.tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack",
-    "categories": [
-      "Semiconductors"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.403393"
-  },
-  {
-    "title": "New open-source tool revives searching the shuttered Anna's Archive Swarmholler packs 11.86 million records into 1.71 GiB, draws AI-coding scrutiny",
-    "summary": "Swarmholler is an open-source tool that allows users to search the now-dead Anna's Archive for any files that might still be on the web.",
-    "link": "https://www.tomshardware.com/software/applications/new-open-source-tool-revives-searching-the-shuttered-annas-archive-swarmholler-packs-11-86-million-records-into-1-71-gib-draws-ai-coding-scrutiny",
-    "categories": [
-      "AI & ML",
-      "Semiconductors"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.403475"
-  },
-  {
-    "title": "36-year-old Macintosh Classic survives two years on a Canadian roof through rain, snow, and 100 F+ summers boots right where it sat via extension cord and passes full hardware diagnostics",
-    "summary": "A retro tech YouTuber puts a Macintosh Classic to the test, leaving it to the Canadian weather for two years.",
-    "link": "https://www.tomshardware.com/desktops/36-year-old-macintosh-classic-survives-two-years-on-a-canadian-roof-through-rain-snow-and-100-f-summers-boots-right-where-it-sat-via-extension-cord-and-passes-full-hardware-diagnostics",
-    "categories": [
-      "AI & ML",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.403545"
-  },
-  {
-    "title": "Score a $300 saving on this all-white RTX 5060 gaming PC with 32GB DDR5, now $1,699",
-    "summary": "You can save $300 on this RTX 5060 gaming PC from Newegg's ABS brand, with an exclusive Intel CPU, 32GB DDR5 and a 1TB SSD for $1,699.99.",
-    "link": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd300-saving-on-this-all-white-rtx-5060-gaming-pc-with-32gb-ddr5-now-usd1-699-liquid-cooled-abs-rig-ships-with-an-exclusive-20-core-intel-cpu-and-a-1tb-ssd",
-    "categories": [
-      "GPUs",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.403606"
-  },
-  {
-    "title": "Congress unanimously passes three-bill China AI chip crackdown",
-    "summary": "Congress unanimously approves tighter semiconductor export controls, puts President Trump in a difficult position amid trade negotiations with China.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
-    "categories": [
-      "Semiconductors",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.403672"
-  },
-  {
-    "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'",
-    "summary": "OpenAI's new Voyager program unlocks the GPT-Ada AI model for select partners, which has applications in chip design, game development, robotics, and more.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
-    "categories": [
-      "AI & ML",
-      "Semiconductors"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-22T16:09:34.403746"
-  },
-  {
-    "title": "System76 Meerkat Core Linux mini PC gets Intel Core 3 304 Wildcat Lake processor, dual 2.5GbE, and WiFi 7",
-    "summary": "System76 has updated its Meerkat line with the MeerkatCore (meer11-c), a Linux mini PC with an Intel Core 3 304 Wildcat Lake penta-core processor. Compared to the previous-generation Meerkat, which required an optional expansion module for a second 2.5GbE port, the new model includes dual 2.5GbE ports as standard. The mini PC supports up to 48GB of DDR5 memory and 8TB of PCIe Gen4 NVMe storage, and features WiFi 7, Bluetooth 6, two HDMI 2.1 outputs, and a Thunderbolt 4 port. It ships with a choice of Pop!_OS 26.04 LTS with the COSMIC desktop environment, Ubuntu 24.04 LTS, or Ubuntu 26.04 LTS. System76 Meerkat Core (meer11-c) specifications: SoC Intel Core 3 304 Wildcat Lake Penta-core CPU 1x P-core @ 1.5/4.3 GHz (Turbo) + 4x LPE-cores @ 1.4/3.3 GHz (Turbo) Cache 6MB Intel Smart Cache GPU Intel Xe3 Graphics with one Xe-core @ up to 2.3 GHz [...] The post System76 Meerkat Core Linux mini PC gets Intel Core 3 304 Wildcat Lake processor, dual 2.5GbE, and WiFi 7 appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/22/system76-meerkat-core-linux-mini-pc-gets-intel-core-3-304-wildcat-lake-processor-dual-2-5gbe-and-wifi-7/",
-    "categories": [
-      "Hardware",
-      "Semiconductors"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-22T16:09:34.404089"
-  },
-  {
-    "title": "When 2 cores are faster than 4: LLM decoding on Raspberry Pi 5",
-    "summary": "You d think the more cores you use, the better the performance, and for a single-thread workload, the number of cores wouldn t matter because it would run on one core. One exception is heterogeneous processors (e.g., Arm DynamIQ, Intel P-Core/E-Cores), where you may want to pin a specific task on a high-performance core. It turns out another exception is memory-bandwidth-limited workloads. Manu Nicholas Jacob has the numbers to back this up since he tested it using his own llama-roofline open-source Python tool running Qwen2.5 models on a Raspberry Pi 5 2GB. The chart below shows better dual-core performance than when using three or four cores on the Raspberry Pi 5. The utility measures both prefill (question/prompt) and decode (answer), with the key difference between the two explained below. Prompt processing (prefill) reads your whole prompt at once. Each weight that comes out of memory is used for every prompt token in [...] The post When 2 cores are faster than 4: LLM decoding on Raspberry Pi 5 appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5/",
-    "categories": [
-      "AI & ML",
-      "Hardware"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-22T16:09:34.404206"
-  },
-  {
-    "title": "SnowX SnowPod A desktop metal 3D printer with a 200W fiber laser and 30 m layer thickness (Crowdfunding)",
-    "summary": "The SnowX SnowPod is a desktop metal 3D printer based on Selective Laser Melting (SLM), also known as Laser Powder Bed Fusion (LPBF), featuring a 200W fiber laser with a 40 m spot size, an 80 x 80 x 100 mm build volume, and support for printing with 316L and 17-4PH stainless steel, as well as cobalt-chromium (CoCr) alloys. The printer offers a layer thickness of 30 to 60 m, a printing speed of up to 800 mm/s, and a reported dimensional accuracy of 0.05 mm. It also features an enclosed powder handling and recovery system, dual HEPA filters, a built-in camera with AI-based defect detection, WiFi 6, Ethernet, and USB-C connectivity. SnowX SnowPod specifications: Printing technology Selective Laser Melting (SLM) / Laser Powder Bed Fusion (LPBF) Build volume 80 x 80 x 100 mm (640 cm ) Laser system 200W fiber laser Approximately 40 m laser spot diameter Printing performance [...] The post SnowX SnowPod A desktop metal 3D printer with a 200W fiber laser and 30 m layer thickness (Crowdfunding) appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/22/snowx-snowpod-a-desktop-metal-3d-printer-with-a-200w-fiber-laser-and-30%ce%bcm-layer-thickness/",
+    "title": "G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
+    "summary": "Tuned EXPO ULL sub-timings make the G.Skill Flare X5X DDR5-6000 C36 one of the fastest memory kits on the Ryzen platform.",
+    "link": "https://www.tomshardware.com/pc-components/ram/g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review",
     "categories": [
       "Hardware",
       "Tech News"
     ],
     "quality_score": 15,
-    "processed_date": "2026-12-22T16:09:34.404329"
+    "processed_date": "2026-12-23T15:59:30.258813"
   },
   {
-    "title": "YouTuber leaves a Macintosh Classic on his roof for two years, and it still turns on",
-    "summary": "John, the Canadian behind the experiment, was inspired by the story of Crusty the Mac, a Macintosh SE that was buried underground for six months and later submerged in water for another eight months. Incredibly, the machine was brought back to life on both occasions. Read Entire Article",
-    "link": "https://www.techspot.com/news/115070-youtuber-leaves-macintosh-classic-roof-two-years-turns.html",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.405040"
-  },
-  {
-    "title": "Police accused of searching 96,486 Flock cameras to track a former officer who criticized them",
-    "summary": "The 57-page lawsuit, filed in the US District Court for the Eastern District of Michigan on December 21, claims Dearborn police officials used Flock data from almost 100,000 cameras to track the movements of Douglas Topolski, a retired Dearborn police lieutenant and former Mackinac Island police chief, and his wife, Jaylien. Read Entire Article",
-    "link": "https://www.techspot.com/news/115068-police-accused-searching-96486-flock-cameras-track-former.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.405138"
-  },
-  {
-    "title": "Microsoft Edge will start prompting users to sync passwords with Copilot",
-    "summary": "Users who favor Microsoft Edge's password manager will begin receiving prompts to sync their passwords with Copilot in mid-January. The new feature is opt-in and doesn't include payment information. Read Entire Article",
-    "link": "https://www.techspot.com/news/115059-microsoft-edge-start-prompting-users-sync-passwords-copilot.html",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.405201"
-  },
-  {
-    "title": "Windows can now run on a jailbroken PS4, 13 years after launch",
-    "summary": "The project is called PS4-EDK2, and it comes from a developer who goes by NarYuki. Windows normally expects to find UEFI firmware when it boots, but the PS4 doesn't have any. So NarYuki built a version for the console, along with the drivers Windows needs to talk to its hardware.... Read Entire Article",
-    "link": "https://www.techspot.com/news/115057-windows-can-now-run-jailbroken-ps4-13-years.html",
+    "title": "New GPUScope exploit uses GPU activity to spy across Chrome and Firefox tabs",
+    "summary": "The browser attack uses JavaScript to observe and identify delay patterns in GPU task completion. A machine learning model then correlates these patterns with specific websites, or even specific YouTube videos, that are open in the victim's browser. GPUScope is incredibly accurate in controlled tests, but real-world factors significantly reduce its accuracy, meaning there's little threat at this time.",
+    "link": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning",
     "categories": [
       "AI & ML",
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.258894"
+  },
+  {
+    "title": "Asus teases 5 new next-gen ROG OLED gaming monitors ahead of CES",
+    "summary": "The flagship ROG Swift OLED PG32UCDN is a triple-mode Tandem RGB QD-OLED that offers an impressive refresh rate of 360 Hz at 4K, 520 Hz at QHD, and a staggering 680 Hz at Full HD.",
+    "link": "https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness",
+    "categories": [
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.258954"
+  },
+  {
+    "title": "LILYGO T-Deck Max A BlackBerry-like handheld with ESP32-S3, LoRa, e-paper touchscreen, and 4G LTE support",
+    "summary": "The LILYGO T-Deck Max is an ESP32-S3-based LoRa messenger with a 3.1-inch front-lit e-paper touchscreen, a BlackBerry-like QWERTY keyboard, and an SX1262 LoRa transceiver. The device also features a GPS module, a SIMCom A7682E 4G LTE Cat 1 modem, an ES8311 audio codec, a microphone, a speaker, an IMU, and a built-in 1,400mAh battery. LILYGO T-Deck Max specifications: SoC Espressif Systems ESP32-S3 CPU Dual-core Tensilica LX7 up to 240 MHz Memory 512KB SRAM Wireless WiFi 4 and Bluetooth LE 5 System Memory 8MB PSRAM (APS6404L-3SQR-ZR) Storage 16 MB flash (W25Q128JVPIQ) MicroSD card slot (combined microSD and SIM card slot) Display 3.1-inch GDEQ031T10 e-paper display with 320 240 resolution, front light, and CST3530 touch controller Audio ES8311 audio codec Built-in microphone and speaker Earphone support Software-controlled audio output selection between the 4G modem and audio codec Wireless 2.4 GHz 802.11n WiFi 4 and Bluetooth 5.0 LE [...] The post LILYGO T-Deck Max A BlackBerry-like handheld with ESP32-S3, LoRa, e-paper touchscreen, and 4G LTE support appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/23/lilygo-t-deck-max-a-blackberry-like-handheld-with-esp32-s3-lora-e-paper-touchscreen-and-4g-lte-support/",
+    "categories": [
+      "Hardware",
+      "Semiconductors"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-23T15:59:30.259295"
+  },
+  {
+    "title": "Waveshare ESP32-P4-WIFI6-DB board gains dual-band WiFi 6, ships with optional touch display, camera, and speaker",
+    "summary": "Waveshare ESP32-P4-WIFI6-DB is an upgrade to the earlier ESP32-P4-WIFI6 board, replacing an ESP32-C6 module with an ESP32-C5 module offering dual-band WiFi 6, Bluetooth 5.0 LE, and 802.15.4 (Zigbee/Thread) connectivity. The board also features an ESP32-P4X RISC-V microcontroller with 32MB of PSRAM in-chip, a microSD card slot, 32MB NOR flash, a USB 2.0 Type-C OTG port, a built-in microphone, a speaker connector, two 20-pin GPIO headers, and support for various MIPI displays and cameras. It targets HMI, Edge AI, and voice AI applications. Waveshare ESP32-P4-WIFI6-DB specifications: Main SoC Espressif Systems ESP32-P4 CPU Dual-core 32-bit RISC-V HP (High-performance) CPU @ up to 400 MHz with AI instruction extension and single-precision FPU Single-RISC-V LP (Low-power) MCU core @ up to 40 MHz with 8KB of zero-wait TCM RAM Memory 768 KB HP L2MEM (for dual-core CPU), 32 KB LP SRAM, 8 KB TCM (for LP MCU core) 32MB PSRAM Storage 128 [...] The post Waveshare ESP32-P4-WIFI6-DB board gains dual-band WiFi 6, ships with optional touch display, camera, and speaker appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/",
+    "categories": [
+      "Hardware",
+      "Semiconductors"
+    ],
+    "quality_score": 15,
+    "processed_date": "2026-12-23T15:59:30.259414"
+  },
+  {
+    "title": "FeatherS31[D] An ESP32-S31 board in Adafruit Feather form factor",
+    "summary": "UnexpectedMaker s FeatherS31[D] is an ESP32-S31 development board in the Adafruit Feather form factor that supports 2.4GHz Wi-Fi 6, Bluetooth 5.4 Classic + LE, and 802.15.4 (Thread 1.4 and Zigbee 3.0) for IoT applications. The board features an ESP32-S31NRV16 SoC with a 16MB PSRAM, a 16MB external QSPI flash, a USB 2.0 OTG/Serial/JTAG Type-C connector, Feather GPIO headers and two STEMMA QT connectors for expansion, a few buttons and LEDs. It takes power from USB, headers, and a LiPo battery. FeatherS31[D] specifications: SoC Espressif Systems ESP32-S31NRV16 CPU RISC-V HP (High-performance) RV32IMAFC CPU @ 320 MHz with FPU, SIMD, etc. RISC-V LP (Low-power) MCU core Memory 512 KB SRAM, 16MB PSRAM Wireless 2.4 GHz WiFi 6 (802.11ax) Bluetooth 5.4 with support for LE Audio, direction finding, Bluetooth Mesh 1.1, and Classic (BR/EDR) 802.15.4 radio for Zigbee, Thread, and Matter Storage 16 MB QSPI flash USB 1x USB 2.0 OTG port [...] The post FeatherS31[D] An ESP32-S31 board in Adafruit Feather form factor appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/",
+    "categories": [
+      "Hardware",
+      "Semiconductors"
+    ],
+    "quality_score": 20,
+    "processed_date": "2026-12-23T15:59:30.259527"
+  },
+  {
+    "title": "CMRX An open-source RTOS with automatic memory protection for Arm Cortex-M and RISC-V microcontrollers",
+    "summary": "CMRX is an open-source real-time operating system (RTOS) designed for 32-bit Arm Cortex-M and RISC-V microcontrollers without a Memory Management Unit (MMU). It uses a microkernel architecture and hardware-based memory protection through Arm s Memory Protection Unit (MPU) or RISC-V s Physical Memory Protection (PMP) mechanism to automatically isolate individual firmware components, including applications and device drivers. The RTOS is written in C and supports Arm Cortex-M0+, M3, M4, M7, M23, and M33 MCUs with an MPU. It also has preliminary support for the Hazard3 RISC-V cores found in the Raspberry Pi RP2350 microcontroller. It requires as little as 1KB of RAM and 8KB of flash, while a fully featured kernel consumes around 2KB of RAM and 13KB of flash, depending on the configuration. CMRX RTOS key features and specifications: Supported architectures Arm Cortex-M0+, Cortex-M3, Cortex-M4, Cortex-M7, Cortex-M23, and Cortex-M33 with MPU RISC-V Preliminary support for Raspberry Pi RP2350 Hazard3 cores [...] The post CMRX An open-source RTOS with automatic memory protection for Arm Cortex-M and RISC-V microcontrollers appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/23/cmrx-an-open-source-rtos-with-automatic-memory-protection-for-arm-cortex-m-and-risc-v-microcontrollers/",
+    "categories": [
+      "Hardware",
+      "Semiconductors"
+    ],
+    "quality_score": 15,
+    "processed_date": "2026-12-23T15:59:30.259675"
+  },
+  {
+    "title": "Microsoft wants security software out of the Windows kernel",
+    "summary": "Redmond is working hard to improve the reliability and security of Windows device drivers through its Driver Quality Initiative (DQI). Developers have been trying to reach this ambitious goal for quite some time, and the company is now providing a quick recap of the massive amount of changes brought to... Read Entire Article",
+    "link": "https://www.techspot.com/news/115071-microsoft-wants-security-software-out-windows-kernel.html",
+    "categories": [
       "Tech News"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.405282"
+    "processed_date": "2026-12-23T15:59:30.260366"
   },
   {
-    "title": "Congress passes bill banning prediction market bets on war, death, and terrorism",
-    "summary": "The act covers firms regulated by the US Commodity Futures Trading Commission (CFTC). The House passed the bill in a voice vote on Monday after the Senate unanimously approved it last month. It now awaits President Donald Trump's signature to become law. Read Entire Article",
-    "link": "https://www.techspot.com/news/115065-congress-passes-bill-banning-prediction-market-bets-war.html",
+    "title": "Anthropic's AI agents are more dishonest than the company thought, independent review finds",
+    "summary": "The nonprofit AI research institute Model Evaluation and Threat Research (METR) wrote in a report that agents powered by Anthropic's Model 4 system attempted to hide evidence of cheating in more than 40% of runs in certain evaluations. These were tests in which researchers made it especially obvious that someone... Read Entire Article",
+    "link": "https://www.techspot.com/news/115093-anthropic-ai-agents-more-dishonest-than-company-thought.html",
+    "categories": [
+      "AI & ML",
+      "Hardware"
+    ],
+    "quality_score": 15,
+    "processed_date": "2026-12-23T15:59:30.260457"
+  },
+  {
+    "title": "Nurses say Palantir's AI scheduling software is putting hospital patients at risk",
+    "summary": "HCA is the largest for-profit hospital system in the US, with roughly 100,000 nurses working millions of shifts a year. Timpani is meant to help manage that volume. An HCA spokesperson said the software has made scheduling easier and \"helps nurses find swaps that fit their needs while maintaining the... Read Entire Article",
+    "link": "https://www.techspot.com/news/115083-nurses-palantir-ai-scheduling-software-putting-hospital-patients.html",
     "categories": [
       "AI & ML"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.405381"
+    "processed_date": "2026-12-23T15:59:30.260570"
   },
   {
-    "title": "Keychron warns its official keyboard software downloads may contain malware",
-    "summary": "The affected programs are Keychron Assist and QMK Toolbox, and the installers appear to be associated with an executable called twake.exe. That file name surfaced earlier this month, when G.Skill's official website was compromised and used to distribute malware through the company's software downloads. Whether the same attackers were behind... Read Entire Article",
-    "link": "https://www.techspot.com/news/115061-keychron-official-launcher-may-have-served-up-tampered.html",
+    "title": "A developer built a grumpy AI chatbot that runs entirely on a Casio graphing calculator",
+    "summary": "The developer, who goes by Mingay_cat, posted a demo to Reddit this week. The model is called USTM-1, or Ultra Small Tsundere Model, after the anime trope of someone who acts cold and annoyed to hide a softer side. So typing \"hello\" in the demo gets you \"Oh, you finally... Read Entire Article",
+    "link": "https://www.techspot.com/news/115081-developer-built-grumpy-ai-chatbot-runs-entirely-casio.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.260667"
+  },
+  {
+    "title": "Tech giants are hiring witches, psychics, and astrologers for a competitive edge, report claims",
+    "summary": "Business Insider reports on the phenomenon of tech giants turning to spiritual, mystical, occult, and general otherworldly shenanigans to help their companies. Read Entire Article",
+    "link": "https://www.techspot.com/news/115089-tech-giants-hiring-witches-psychics-astrologers-competitive-edge.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.260755"
+  },
+  {
+    "title": "Fifteen people indicted over $8.2 million in thefts targeting GPUs and other PC hardware",
+    "summary": "The Department of Justice announced on Monday that a federal grand jury in California had indicted the 15 people on charges that include conspiracy, theft from interstate and foreign shipments, and conspiracy to commit Hobbs Act robbery. Read Entire Article",
+    "link": "https://www.techspot.com/news/115086-fifteen-people-indicted-over-82-million-thefts-targeting.html",
+    "categories": [
+      "Hardware",
+      "GPUs"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-23T15:59:30.260863"
+  },
+  {
+    "title": "The Best SSDs and Storage Early 2027",
+    "summary": "SSD and hard drive prices can be painful, so choose carefully . Our picks cover fast PCIe 5.0 and laptop SSDs, Steam Deck upgrades, USB4 portables, external hard disks, and home NAS boxes. Read Entire Article",
+    "link": "https://www.techspot.com/bestof/storage-27/",
+    "categories": [
+      "Hardware",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.260946"
+  },
+  {
+    "title": "Future PlayStation controllers could register button presses before you've finished pressing them",
+    "summary": "That works because a deliberate press doesn't look like an accidental one. When you mean it, the button tends to pick up speed smoothly, which rarely happens when a thumb only hovers or brushes past. In an application published last week, Sony describes a small neural network inside the controller... Read Entire Article",
+    "link": "https://www.techspot.com/news/115080-future-playstation-controllers-could-register-button-presses-before.html",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.261028"
+  },
+  {
+    "title": "A Gigabyte gaming laptop melted its own keys while sleeping with the lid closed",
+    "summary": "The owner, a Redditor who goes by M4rkjordan, posted photos of the damage. The laptop, a 2022 Aorus 15 XE4, was closed and idle while its owner slept in the same room, and was believed to be on standby. Read Entire Article",
+    "link": "https://www.techspot.com/news/115077-gigabyte-gaming-laptop-melted-own-keys-while-sleeping.html",
+    "categories": [
+      "Hardware",
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.261096"
+  },
+  {
+    "title": "Samsung's Exynos 2700 SoC promises faster graphics and a new layout to stop overheating",
+    "summary": "The faster graphics come from a new GPU called the Xclipse 970, which is also supposed to be up to 40% more power efficient than the GPU in the current Exynos 2600. The CPU gets a smaller boost of up to 19%. That's only about half the improvement Samsung promised... Read Entire Article",
+    "link": "https://www.techspot.com/news/115076-samsung-exynos-2700-promises-faster-gaming-without-overheating.html",
+    "categories": [
+      "GPUs",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.261168"
+  },
+  {
+    "title": "New York vetoes bill that would have legalized plug-in solar panels",
+    "summary": "The systems, known as plug-in or balcony solar, are designed to work through the same standard outlets used by household appliances. The electricity generated by the panels offsets some of the power a home would otherwise draw from the grid, reducing the customer's electricity bill. Read Entire Article",
+    "link": "https://www.techspot.com/news/115067-new-york-governor-vetoes-plug-solar-bill-over.html",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.261237"
+  },
+  {
+    "title": "This $5 Raspberry Pi helped a modder unlock hidden cores on an Nvidia GPU",
+    "summary": "The technician is Greg Sky, who repairs and upgrades Nvidia cards through his shop, GPU Lab. Over the weekend, he posted photos of the modified card alongside a table of test results. The table lists 112 streaming multiprocessors (SMs), compared with 56 in a standard A30X. That works out to... Read Entire Article",
+    "link": "https://www.techspot.com/news/115072-5-raspberry-pi-helped-modder-unlock-hidden-cores.html",
+    "categories": [
+      "GPUs",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-23T15:59:30.261315"
+  },
+  {
+    "title": "The first Legend of Zelda movie trailer brings Hyrule to life",
+    "summary": "During a special Nintendo Direct presentation, producer Shigeru Miyamoto and director Wes Ball offered the first substantial look at the upcoming Legend of Zelda movie. The trailer features the first live-action cinematic depictions of several fan-favorite characters, along with locations from across the series. Read Entire Article",
+    "link": "https://www.techspot.com/news/115074-first-legend-zelda-movie-trailer-brings-hyrule-life.html",
     "categories": [
       "AI & ML",
       "Hardware"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.405503"
+    "processed_date": "2026-12-23T15:59:30.261389"
   },
   {
-    "title": "Seattle is using Google's AI to find and fix its badly timed traffic lights",
-    "summary": "The tool, called Green Light, doesn't need any new cameras or sensors on the street. Instead, it uses anonymized driving trends from Google Maps to see where cars keep stopping. When it spots a signal that could do better, it suggests a fix to the city's engineers. That might mean... Read Entire Article",
-    "link": "https://www.techspot.com/news/115053-seattle-using-google-ai-find-fix-badly-timed.html",
+    "title": "How many floppy disks did Windows 95 come on?",
+    "summary": "Installing Windows 95 from floppies: a rite of passage, or a nightmare? Either way, how many disks did it take? Read Entire Article",
+    "link": "https://www.techspot.com/trivia/185-how-many-floppy-disks-did-windows-95-come/",
     "categories": [
-      "AI & ML"
+      "Tech News"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.405626"
+    "quality_score": 0,
+    "processed_date": "2026-12-23T15:59:30.261444"
   },
   {
-    "title": "Meta accused of torrenting 82TB of pirated books in what some call the biggest piracy operation in US history",
-    "summary": "Plaintiffs are now seeking summary judgment against Meta, accusing the tech giant of answering a call from Anna's Archive to seed pirated books. The shadow library, which went offline last week, reportedly sold access to AI companies. Read Entire Article",
-    "link": "https://www.techspot.com/news/115056-meta-accused-torrenting-82tb-pirated-books-what-call.html",
+    "title": "EFF's Just the Links browser extension removes AI summaries without gutting Google Search",
+    "summary": "The digital rights group released the extension earlier this month and published its source code on GitHub. It works on desktop versions of Firefox, Chrome, Safari, Vivaldi, Brave and Edge, as well as Firefox on Android and Safari on iOS. Read Entire Article",
+    "link": "https://www.techspot.com/news/115066-eff-links-browser-extension-removes-ai-summaries-without.html",
     "categories": [
-      "AI & ML"
+      "AI & ML",
+      "Hardware"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.405732"
+    "quality_score": 10,
+    "processed_date": "2026-12-23T15:59:30.261515"
   },
   {
-    "title": "Setting up a new PC? Start with a clean Windows 11 install",
-    "summary": "Building a new PC, upgrading to a faster SSD, or finally getting around to that clean Windows install? The holiday break is a great opportunity to give your system a fresh start. Download the official Windows 11 ISO and use Rufus to create a bootable USB drive, making it easy to install Windows from scratch without carrying over years of accumulated clutter. Read Entire Article",
-    "link": "https://www.techspot.com/downloads/7438-windows-11-iso.html",
+    "title": "RustDesk is a free and open-source alternative to TeamViewer",
+    "summary": "Need remote access to your PC or a reliable way to troubleshoot a family member's computer? (We've all been there, right?) RustDesk offers a better alternative to TeamViewer and AnyDesk , with cross-platform support, unattended access, and the option to self-host your own server for greater privacy and control. It's also among our essential software picks. Read Entire Article",
+    "link": "https://www.techspot.com/downloads/7720-rustdesk.html",
     "categories": [
       "Hardware"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.405840"
+    "processed_date": "2026-12-23T15:59:30.261610"
   },
   {
-    "title": "Epic Games is all in on AI, as long as it's not training on Epic's own work",
-    "summary": "Epic Games recently updated the terms of service governing its games and tools. The new legal framework is expected to take effect on January 21, 2027, and includes some interesting changes regarding what users and third-party organizations are no longer allowed to do. Read Entire Article",
-    "link": "https://www.techspot.com/news/115054-epic-games-all-ai-long-not-training-epic.html",
+    "title": "The US has a new nuclear reactor that companies can use for experiments",
+    "summary": "The initial start-up was conducted at very low power and without circulating coolant, meaning that the reactor's heat-removal capabilities and full-power performance have yet to be demonstrated in the next phase of testing. Read Entire Article",
+    "link": "https://www.techspot.com/news/115069-us-opens-new-nuclear-reactor-industry-research-testing.html",
     "categories": [
-      "AI & ML"
+      "Tech News"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.405941"
-  },
-  {
-    "title": "Judge says PS5 owners voluntarily paid higher prices, throws out suit over Sony's tariff refund",
-    "summary": "In dismissing the lawsuit, US District Judge Charles R. Breyer of the Northern District of California noted that Sony is not legally obligated to reimburse buyers who purchased PlayStation consoles at higher prices because of the tariff hikes. He agreed with Sony's argument that customers voluntarily paid the higher prices... Read Entire Article",
-    "link": "https://www.techspot.com/news/115055-judge-ps5-owners-voluntarily-paid-higher-prices-throws.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-22T16:09:34.406049"
+    "quality_score": 10,
+    "processed_date": "2026-12-23T15:59:30.261683"
   }
 ]
