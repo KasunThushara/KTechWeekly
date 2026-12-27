@@ -1,192 +1,233 @@
 [
   {
-    "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger burns 100GB BDXL and 100-year M-Discs",
-    "summary": "This 9-in-1 hub will let you burn CDs, DVDs, and Blu-ray discs while charging your phone and transferring files to your device.",
-    "link": "https://www.tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-26T15:16:18.838993"
-  },
-  {
-    "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command open-source Project Malum and Pectin tools use custom Metal drivers and kernelcache translation, no emulation required",
-    "summary": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board), or Pi 500+ through kernelcache translation and a custom Metal graphics driver.",
-    "link": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
+    "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables AMD EPYC 'Venice' server uses MCIO and MXIO to route 192 PCIe 6.0 lanes instead",
+    "summary": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
+    "link": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
     "categories": [
       "Hardware",
       "GPUs"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-26T15:16:18.839158"
+    "processed_date": "2026-12-27T15:38:51.918073"
   },
   {
-    "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
-    "summary": "Fermion Research s Neutrino-2 shrinks Thinking Machines Lab s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+    "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs",
+    "summary": "This is u/wewillmakeitnow's next handheld console project after the PS4 Slim.",
+    "link": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-27T15:38:51.918202"
+  },
+  {
+    "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell at least two coders have already shared OS build and booting guides",
+    "summary": "The leaked Windows 3.1 source code includes jokes and gossip about Donald Turmp, BillG, Gaben and Elvis.",
+    "link": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-27T15:38:51.918314"
+  },
+  {
+    "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7",
+    "summary": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulkan score just shy of the RTX 4060's average.",
+    "link": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+    "categories": [
+      "GPUs",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-27T15:38:51.918426"
+  },
+  {
+    "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+    "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
     "categories": [
       "AI & ML",
-      "GPUs"
+      "Hardware"
     ],
-    "quality_score": 10,
-    "processed_date": "2026-12-26T15:16:18.839302"
+    "quality_score": 5,
+    "processed_date": "2026-12-27T15:38:51.918542"
   },
   {
-    "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs MIIT standardizes penalties nationwide to curb off-channel supply",
-    "summary": "Companies that exceed rare earth quotas by over 30% face shutdowns in China as CCP tightens regulations.",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
+    "title": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve",
+    "summary": "On Christmas Eve, Ukraine sent two ground drones to rescue four civilians from the dangerous kill zone near the front lines held against Russian forces.",
+    "link": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-27T15:38:51.918651"
+  },
+  {
+    "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
+    "summary": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs.",
+    "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
     "categories": [
       "AI & ML",
       "Semiconductors"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-26T15:16:18.839443"
+    "processed_date": "2026-12-27T15:38:51.918776"
   },
   {
-    "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter",
-    "summary": "This cartridge lets you load up your music library into a microSD card to play your favorite tunes on the retro handheld.",
-    "link": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-26T15:16:18.839579"
-  },
-  {
-    "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer s email nonsensical LLM word salad ",
-    "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
-    "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
-    "categories": [
-      "GPUs",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-26T15:16:18.839721"
-  },
-  {
-    "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod",
-    "summary": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'",
-    "link": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
-    "categories": [
-      "AI & ML",
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-26T15:16:18.839873"
-  },
-  {
-    "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds",
-    "summary": "The Faster Startup Version mod cuts some of the game's unnecessary loading features to reduce loading time by more than 20 seconds.",
-    "link": "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
+    "title": "Modders break Windows 11 s unbreakable CPU requirement",
+    "summary": "WinPOPBit 1.1 patches Windows 11 to boot on AMD s Athlon 64 and Intel s Core 2 Duo by emulating CPU instructions they lack.",
+    "link": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
     "categories": [
       "Hardware",
-      "Tech News"
+      "GPUs"
     ],
     "quality_score": 0,
-    "processed_date": "2026-12-26T15:16:18.840004"
+    "processed_date": "2026-12-27T15:38:51.918878"
   },
   {
-    "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy",
-    "summary": "Firmware developers have enabled a whole new level of 3D printer benchmarking after they shared the code to run classic PC games like Doom 3, Quake III, and Diablo with Hellfire on their 3D printer s SoC and built-in screen.",
-    "link": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-26T15:16:18.840134"
-  },
-  {
-    "title": "Battery-free holiday card lights up 21 Charlieplexed LEDs using only your phone's NFC",
-    "summary": "Holiday card with 21 LED blinkenlights powers up with only NFC scanning complete with customized digital message",
-    "link": "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-26T15:16:18.840255"
-  },
-  {
-    "title": "VIEWE DeskNob A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread",
-    "summary": "After introducing one of the first ESP32-S31-based display development boards, VIEWE has now launched the DeskNob, a battery-powered programmable rotary knob also based on the Espressif ESP32-S31. It features a 2.1-inch 360 360 round IPS touchscreen, Wi-Fi 6, Bluetooth 5.4, and 802.15.4 (Zigbee/Thread) connectivity. The device also features 16MB of PSRAM, 16MB of flash, a microSD card slot, a built-in microphone and speaker, twelve addressable RGB LEDs, a 750 mAh rechargeable battery, and a USB Type-C port for power and programming. It is designed for smart home automation, desktop multimedia controllers, voice assistants, and custom human-machine interface (HMI) applications. VIEWE DeskNob specifications: SoC Espressif ESP32-S31NRV16 CPU Dual-core 32-bit RISC-V processor @ up to 320 MHz with a single-precision FPU on each core and SIMD instructions on one core Low-power 32-bit RISC-V core @ up to 40 MHz Memory 512KB HP SRAM, 32KB LP SRAM, 16MB PSRAM Storage 320KB [...] The post VIEWE DeskNob A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/",
-    "categories": [
-      "Hardware",
-      "Tech News"
-    ],
-    "quality_score": 20,
-    "processed_date": "2026-12-26T15:16:18.840890"
-  },
-  {
-    "title": "Jensen Huang is back. Nvidia s dependency problem isn t fixed.",
-    "summary": "So-called physical AI increasingly depends on Nvidia. Huang s tumultuous exit and returns shows just how much Nvidia itself depends on him.",
-    "link": "https://www.fiercesensors.com/sensors-fusion/jensen-huang-back-nvidias-dependency-problem-isnt-fixed",
-    "categories": [
-      "GPUs",
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-26T15:16:18.842246"
-  },
-  {
-    "title": "Robots are becoming the new battleground for lidar",
-    "summary": "After years of betting on autonomous cars, sensor makers are finding an expanding market in robots and physical AI, where lidar increasingly works alongside cameras and other sensors to give machines a view of the physical world.",
-    "link": "https://www.fiercesensors.com/sensors-fusion/robots-are-becoming-new-battleground-lidar",
+    "title": " Whistleblower warns of Russian shadow tanker plot to sabotage undersea cables",
+    "summary": "The seafarer claimed to have \"intimate knowledge\" of the Russian shadow vessel that reportedly planned to conduct the attack.",
+    "link": "https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident",
     "categories": [
       "AI & ML"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-26T15:16:18.842380"
+    "processed_date": "2026-12-27T15:38:51.918981"
   },
   {
-    "title": "Huang's Nvidia return puts physical AI back on familiar course",
-    "summary": "The reinstated CEO has been one of the industry's loudest evangelists for robotics and physical AI, where cameras, LiDAR, tactile sensors and other real-world inputs are critical to making AI useful outside the data center.",
-    "link": "https://www.fiercesensors.com/ai/huangs-nvidia-return-puts-physical-ai-back-familiar-course",
+    "title": "Developer packs entire bootable Linux and Doom into a 4.1MB PNG image",
+    "summary": "Dope OS packs Linux and Doom into PNG and GIF images that boot in a web browser once the file is renamed to .html.",
+    "link": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-27T15:38:51.919092"
+  },
+  {
+    "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
+    "summary": "Game dev shows off a neural path tracing renderer running a full scene at 60 FPS on an RTX 4070 studio creating custom game engine with neutral networks for shading",
+    "link": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
     "categories": [
       "AI & ML",
       "GPUs"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-26T15:16:18.842510"
+    "processed_date": "2026-12-27T15:38:51.919199"
   },
   {
-    "title": "A watchdog says Andreessen Horowitz keeps funding \"nudify\" apps and sexual chatbots",
-    "summary": "The report comes from the Tech Transparency Project, a nonprofit watchdog. It argues that a16z has continued to invest in AI chatbots and image tools capable of \"undressing\" people, even as evidence of the harm such products can cause has mounted. TTP applies the \"nudify\" label to apps that can... Read Entire Article",
-    "link": "https://www.techspot.com/news/115111-watchdog-andreessen-horowitz-keeps-funding-nudify-apps-sexual.html",
-    "categories": [
-      "AI & ML",
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-26T15:16:18.842657"
-  },
-  {
-    "title": "Skin cells from a popular aquarium fish can be used to produce laser light",
-    "summary": "Strangely enough, there's no blue pigment behind the stripe's color. It comes from cells called iridophores, which are packed with thin crystals of guanine the same material found in DNA. Those crystals are arranged in stacks about 20 layers deep, so the blue you see is really just light... Read Entire Article",
-    "link": "https://www.techspot.com/news/115103-skin-cells-popular-aquarium-fish-can-used-produce.html",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-26T15:16:18.842794"
-  },
-  {
-    "title": "A Googlebook desktop mini PC may be in the works, and it could run entirely on USB-C",
-    "summary": "Chrome Unboxed spotted the machine, which goes by the codename \"Lime.\" There isn't much guesswork involved here, because the developers' own notes call it a \"desktop/Mini PC variant.\" The code also leaves out support for a built-in display, a touchpad, a camera, and a fingerprint reader. Read Entire Article",
-    "link": "https://www.techspot.com/news/115112-googlebook-desktop-mini-pc-may-works-could-run.html",
+    "title": "DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs",
+    "summary": "DOS95 operating system runs vintage DOS, Windows, and Mac applications natively on both old and modern PCs custom kernel and operating system comes with built-in Wine and Executer 2000 needs only a 486DX2 and 32 MB of RAM",
+    "link": "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram",
     "categories": [
       "Hardware"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-26T15:16:18.842941"
+    "processed_date": "2026-12-27T15:38:51.919313"
   },
   {
-    "title": "Humanoid's factory robots are about to start 16-hour days in Germany",
-    "summary": "Conventional industrial robots are fast and accurate, but adapting them to new tasks requires expensive programming. AI could reduce that cost, according to Susanne Bieller, general secretary of the International Federation of Robotics. The jobs developers are targeting include handling components that aren't neatly arranged and switching between tasks that... Read Entire Article",
-    "link": "https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html",
+    "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC",
+    "summary": "Save $400 and skip the hassle of building your own PC with the prebuilt ABS Kaze II Mini Aqua gaming PC. Snag 260K, 32GB of RAM, 1TB M.2 SSD, and RTX 5060 Ti 16GB",
+    "link": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
     "categories": [
-      "AI & ML"
+      "GPUs",
+      "Hardware"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-26T15:16:18.843043"
+    "processed_date": "2026-12-27T15:38:51.919415"
+  },
+  {
+    "title": "Thermalright s new GPU support bracket packs a 4.58-inch LCD",
+    "summary": "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.",
+    "link": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+    "categories": [
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-27T15:38:51.919515"
+  },
+  {
+    "title": "Logitech G Pro X2 Rapid review: Surprisingly refined but still mainstream",
+    "summary": "Logitech's G Pro X2 Rapid keyboard features a solid build and a refined typing experience, as well as a built-in OLED screen for adjusting settings without G Hub and up to an 8,000 Hz polling rate. But it's still a mainstream keyboard, and it's on the pricey side.",
+    "link": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review",
+    "categories": [
+      "Hardware",
+      "AI & ML"
+    ],
+    "quality_score": 10,
+    "processed_date": "2026-12-27T15:38:51.919633"
+  },
+  {
+    "title": "Morpho UV desktop 3D printer review: Bigger, vibrant prints with less odor",
+    "summary": "Morpho enters the UV texture printing arena with a champion.",
+    "link": "https://www.tomshardware.com/3d-printing/morpho-uv-desktop-3d-printer-review-bigger-vibrant-prints-with-less-odor",
+    "categories": [
+      "Hardware",
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-27T15:38:51.919744"
+  },
+  {
+    "title": "Samsung s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off",
+    "summary": "Samsung's 32-inch Odyssey OLED G8 4K 240Hz gaming monitor is $420 off at W00t! The all-time low price of $679.99 makes this Editor's Choice an incredible upgrade at a great price.",
+    "link": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
+    "categories": [
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-27T15:38:51.919848"
+  },
+  {
+    "title": "XIAO CH32X035 A tiny, one-dollar USB-C RISC-V development board",
+    "summary": "Seeed Studio has just launched its cheapest XIAO board so far: the XIAO CH32X035. The one-dollar board features a 48 MHz WCH CH32X035 RISC-V microcontroller, 18 GPIOs, a native USB-C port, battery voltage monitoring, and a programmable RGB LED. It lacks wireless connectivity found in ESP32 or nRF52/54 variants, but like the XIAO RP2350 or XIAO STM32C5, the board can be used for embedded programming, sensor data collection, portable prototypes, or as a system-on-module (SoM) in custom PCBs. It just offers fewer resources, with only 20 KB of SRAM and 62KB flash, of which 46 KB available for applications with the default TinyUF2 layout. XIAO CH32X035 specifications: Microcontroller WCH CH32X035G8U6 CPU core QingKe V4C 32-bit RISC-V (RV32IMAC + self-extending instructions ) core up to 48 MHz Memory 20 KB SRAM Storage 62 KB flash; 46 KB available for applications with the default TinyUF2 layout USB USB [...] The post XIAO CH32X035 A tiny, one-dollar USB-C RISC-V development board appeared first on CNX Software - Embedded Systems News .",
+    "link": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/",
+    "categories": [
+      "Hardware",
+      "Semiconductors"
+    ],
+    "quality_score": 20,
+    "processed_date": "2026-12-27T15:38:51.920273"
+  },
+  {
+    "title": "macOS 27 now runs on a Raspberry Pi 5, and it can even build iPhone apps in Xcode",
+    "summary": "The older of the two is Project Malum, from a developer who goes by Cam396. Pectin, started by Devran Cosmo Uenal, builds on that work and has passed some of its own code back. (Malum is Latin for apple, while pectin is the stuff in the fruit that makes jam... Read Entire Article",
+    "link": "https://www.techspot.com/news/115118-macos-27-now-runs-raspberry-pi-5-can.html",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-27T15:38:51.921476"
+  },
+  {
+    "title": "Which of these countries have the highest percentage of their population online?",
+    "summary": "Hint: there are countries that have 100% Internet penetration Read Entire Article",
+    "link": "https://www.techspot.com/trivia/128-which-countries-have-highest-percentage-their-population-online/",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 0,
+    "processed_date": "2026-12-27T15:38:51.921576"
+  },
+  {
+    "title": "Linux gives older Ryzen chips a speed boost by removing 67 lines of code",
+    "summary": "Weirdly, the deleted code wasn't even doing anything on a regular system. It was a set of debugging checks that looked for memory entries sitting somewhere they shouldn't. Normal builds of the kernel leave those checks empty, but Linux still called them over and over whenever it cleared out memory. Read Entire Article",
+    "link": "https://www.techspot.com/news/115116-linux-gives-older-ryzen-chips-speed-boost-removing.html",
+    "categories": [
+      "Semiconductors"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-27T15:38:51.921692"
+  },
+  {
+    "title": "Quantum computers aren't there yet, but WhatsApp is already getting protection against them",
+    "summary": "That may sound early, but the messages people send today are part of the problem. Someone could copy encrypted chats now, hold on to them for years, and then unlock them once a powerful enough machine exists. Upgrading WhatsApp at that point wouldn't help, since the stolen copies would still... Read Entire Article",
+    "link": "https://www.techspot.com/news/115115-quantum-computers-arent-there-but-whatsapp-already-getting.html",
+    "categories": [
+      "AI & ML",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2026-12-27T15:38:51.921811"
   }
 ]

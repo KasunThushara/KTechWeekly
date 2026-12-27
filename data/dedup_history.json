@@ -1,214 +1,4 @@
 {
-  "https://www.tomshardware.com/tech-industry/big-tech/two-californian-nvidia-ai-chip-customers-are-really-chinese-owned-companies-used-as-workaround-for-government-export-controls": {
-    "title": "Two Californian Nvidia AI chip customers are really Chinese-owned",
-    "fingerprint": "1c543234a845da7f95e8f219b3e7b5e0",
-    "timestamp": 1795718279.956054,
-    "date": "2026-11-26T18:37:59.956058"
-  },
-  "https://www.tomshardware.com/tech-industry/credit-rating-agency-puts-nvidia-on-notice-for-possible-downgrade-s-and-p-global-ratings-says-board-members-may-have-compromised-their-independence": {
-    "title": "Credit rating agency puts Nvidia on notice for possible downgrade",
-    "fingerprint": "058d77ffe6ea26b62b6f0c9643bc4ecf",
-    "timestamp": 1795718279.956243,
-    "date": "2026-11-26T18:37:59.956245"
-  },
-  "https://www.tomshardware.com/pc-components/dram/electronics-manufacturers-set-up-memory-war-rooms-to-find-lock-in-dram-supplies-amid-worst-shortage-in-history-employees-scour-ebay-contact-hundreds-of-brokers-and-snap-up-even-small-batches-of-just-5-to-12-units": {
-    "title": "Electronics manufacturers set up memory 'war rooms' to find, lock in DRAM supplies amid worst shortage in history",
-    "fingerprint": "47f8ab331cab6bbba9caa1528ee7dd55",
-    "timestamp": 1795718279.956388,
-    "date": "2026-11-26T18:37:59.956389"
-  },
-  "https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license": {
-    "title": "Nvidia stops AI GPU shipments to Southeast Asia amid purported China cloud access ban, report claims",
-    "fingerprint": "de52d91d82f52063bd865e5122f4650f",
-    "timestamp": 1795718279.956502,
-    "date": "2026-11-26T18:37:59.956503"
-  },
-  "https://www.tomshardware.com/tech-industry/photonics/inside-the-indium-phosphide-squeeze-and-the-optical-boom-inp-remains-tightly-constrained-as-the-demand-from-ai-puts-the-entire-supply-chain-under-pressure": {
-    "title": "Exploring the Indium phosphide supply chain the material constraint tightening the optical interconnect bottleneck",
-    "fingerprint": "cb353e2679befd8898bf902a0983656d",
-    "timestamp": 1795718279.956613,
-    "date": "2026-11-26T18:37:59.956614"
-  },
-  "https://www.tomshardware.com/pc-components/cooling/new-delidding-tool-helps-you-bake-your-cpu-in-the-oven-to-remove-heatspreader-delid-heat-mate-complements-delid-die-mate-reducing-mechanical-stress-on-the-cpu": {
-    "title": "New delidding tool helps you bake your CPU in the oven to remove heatspreader",
-    "fingerprint": "ab8eb5a768484f1ebadff68b745ca304",
-    "timestamp": 1795718279.95673,
-    "date": "2026-11-26T18:37:59.956731"
-  },
-  "https://www.tomshardware.com/tech-industry/drones/ukraine-downs-russian-jet-drone-with-cheap-high-powered-laser-for-the-first-time-super-fast-shahed-knocked-out-by-a-4-kilowatt-test-system": {
-    "title": "Ukraine downs Russian jet-drone with cheap high-powered laser for the first time",
-    "fingerprint": "da24a89beabc212edca9e5ce4dc0e8f7",
-    "timestamp": 1795718279.956863,
-    "date": "2026-11-26T18:37:59.956864"
-  },
-  "https://www.tomshardware.com/video-games/retro-gaming/solo-developer-vibe-codes-a-gallery-hosting-36-classic-gpu-demos-preservation-effort-includes-3dfx-voodoo-showcases-from-1997-nvidia-bubble-and-more": {
-    "title": "Solo developer vibe codes a gallery hosting 36 classic GPU demos",
-    "fingerprint": "56b3f0ddffcfbba6198b9a045d174442",
-    "timestamp": 1795718279.95698,
-    "date": "2026-11-26T18:37:59.956981"
-  },
-  "https://www.tomshardware.com/gift-guides-seasonal-sales/lowest-cpu-prices-2026": {
-    "title": "CPU Price Index 2026",
-    "fingerprint": "7944b828334039be05a8fbfb8c9c55fa",
-    "timestamp": 1795718279.957071,
-    "date": "2026-11-26T18:37:59.957072"
-  },
-  "https://www.tomshardware.com/tech-industry/big-tech/us-defense-officials-considered-using-cold-war-law-to-force-nvidia-to-reinstate-jensen-huang-as-ceo-following-his-resignation-report-claims-1950-defense-production-act-was-floated-as-solution-to-president-trump": {
-    "title": "US defense officials considered using Cold War law to force Nvidia to reinstate Jensen Huang as CEO following his resignation, report claims",
-    "fingerprint": "e266a39ff544e760c258a5041f11e282",
-    "timestamp": 1795718279.957196,
-    "date": "2026-11-26T18:37:59.957196"
-  },
-  "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p": {
-    "title": "TSMC's A14 1.4nm-class node is ready for chip design",
-    "fingerprint": "a9dcc383b9588cfc14ed0340352efec5",
-    "timestamp": 1795718279.957301,
-    "date": "2026-11-26T18:37:59.957302"
-  },
-  "https://www.tomshardware.com/tech-industry/artificial-intelligence/sandboxed-ai-models-secretly-talk-via-gpu-rounding-errors-on-shared-vllm-servers-with-no-network-or-shared-files-colluding-watchdog-let-all-354-attacks-slip-through": {
-    "title": "AI models on one vLLM server secretly talk through GPU rounding errors",
-    "fingerprint": "c729e618ceaa22465d675e6055f68f55",
-    "timestamp": 1795718279.957403,
-    "date": "2026-11-26T18:37:59.957404"
-  },
-  "https://www.tomshardware.com/pc-components/cpus/amds-dominant-ryzen-7-9800x3d-plummets-to-all-time-low-of-usd369-at-amazon-astonishing-gaming-performance-for-am5": {
-    "title": "AMD Ryzen 7 9800X3D plummets to an all-time low of $369 at Amazon",
-    "fingerprint": "0eff476b789c802491b162057cb80123",
-    "timestamp": 1795718279.957497,
-    "date": "2026-11-26T18:37:59.957497"
-  },
-  "https://www.tomshardware.com/video-games/pc-gaming/take-two-wipes-out-3-007-gta-6-pc-port-repos-from-github-in-massive-dmca-crackdown-as-ai-tools-fuel-wave-of-unofficial-builds": {
-    "title": "Take-Two wipes out 3,007 GTA 6 PC port repos from GitHub in massive DMCA crackdown",
-    "fingerprint": "9c2bc7ede14870328414483a26e8cc5a",
-    "timestamp": 1795718279.957612,
-    "date": "2026-11-26T18:37:59.957613"
-  },
-  "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-giant-57-inch-ultra-sized-display-tumbles-to-usd1-349-curved-1000r-dual-4k-display-is-the-ultimate-desktop-monitor": {
-    "title": "Samsung's giant 57-inch ultra-sized display tumbles to $1,349",
-    "fingerprint": "00065b699e8cd8edeaa5adf36a028ba4",
-    "timestamp": 1795718279.957705,
-    "date": "2026-11-26T18:37:59.957706"
-  },
-  "https://www.tomshardware.com/tech-industry/big-tech/trump-says-a-pardon-for-nvidia-ceo-jensen-huang-is-always-an-option-urges-him-not-to-plead-the-fifth-ahead-of-house-committee-grilling": {
-    "title": "Trump says a pardon for Nvidia CEO Jensen Huang is 'always an option'",
-    "fingerprint": "8b0988537be79c66550a6d1fc88dff66",
-    "timestamp": 1795718279.957811,
-    "date": "2026-11-26T18:37:59.957812"
-  },
-  "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031": {
-    "title": "TSMC s $22.6 billion Texas plan wouldn t make 2nm-or-better chips until 2031",
-    "fingerprint": "70c3625a90fc2e9c8facacf9ff2b65b1",
-    "timestamp": 1795718279.957922,
-    "date": "2026-11-26T18:37:59.957922"
-  },
-  "https://www.tomshardware.com/peripherals/razer-china-partners-up-with-durex-for-a-limited-edition-kit-with-a-mousepad-and-condoms-long-lasting-battle-armor-meets-heavy-armored-beetle": {
-    "title": "Razer China partners up with Durex for a limited-edition kit of mousepad and condoms",
-    "fingerprint": "b1849eeb39a511a4c96e153a24a6fe15",
-    "timestamp": 1795718279.958064,
-    "date": "2026-11-26T18:37:59.958065"
-  },
-  "https://www.cnx-software.com/2026/11/26/vzmore-ix9-max-review-part-2-an-intel-core-ultra-9-185h-windows-11-mini-pc-tested-with-different-power-modes/": {
-    "title": "VZMORE iX9 Max review Part 2: An Intel Core Ultra 9 185H Windows 11 mini PC tested with different power modes",
-    "fingerprint": "6bd69ed8490aa1b7e9f31daa5f1244d9",
-    "timestamp": 1795718279.958401,
-    "date": "2026-11-26T18:37:59.958402"
-  },
-  "https://www.cnx-software.com/2026/11/26/camthink-neoeyes-ne301-ne302-edge-ai-cameras-get-wi-fi-halow-connectivity-for-indoor-and-outdoor-deployments/": {
-    "title": "CamThink NeoEyes NE301 & NE302 Edge AI cameras get Wi-Fi HaLow connectivity for indoor and outdoor deployments (Sponsored)",
-    "fingerprint": "58955b21b6bd37bcc3991f450b37243e",
-    "timestamp": 1795718279.958583,
-    "date": "2026-11-26T18:37:59.958584"
-  },
-  "https://www.cnx-software.com/2026/11/26/banana-pi-bpi-m2c-sbc-features-unisoc-uis7885-soc-with-5g-cellular-connectivity-8-tops-npu/": {
-    "title": "Banana Pi BPI-M2C SBC features UNISOC UIS7885 SoC with 5G cellular connectivity, 8 TOPS NPU",
-    "fingerprint": "3addad6f32c01d7da57b043ce8c976f5",
-    "timestamp": 1795718279.958736,
-    "date": "2026-11-26T18:37:59.958736"
-  },
-  "https://www.fiercesensors.com/ai/physical-ai-sparks-new-battle-over-sensor-compute-stack": {
-    "title": "Physical AI sparks a new battle over the sensor-to-compute stack",
-    "fingerprint": "c9b6a52f818a43240392293fe0ba4653",
-    "timestamp": 1795718279.959764,
-    "date": "2026-11-26T18:37:59.959766"
-  },
-  "https://www.fiercesensors.com/sensors-fusion/stmicro-launches-tiny-8-meter-tof-sensor": {
-    "title": "STMicro launches tiny 8-meter ToF sensor",
-    "fingerprint": "6ebb82d7adea9c751151b22ef0fb1f57",
-    "timestamp": 1795718279.959939,
-    "date": "2026-11-26T18:37:59.959940"
-  },
-  "https://www.techspot.com/news/114710-intel-nova-lake-s-leak-reveals-28-core.html": {
-    "title": "Intel Nova Lake-S leak reveals 28-core Core Ultra 9 4970K BFC with 144MB cache, 5.5 GHz boost clock",
-    "fingerprint": "b7cd8656e43142a8daa4ff166e7865a7",
-    "timestamp": 1795718279.960372,
-    "date": "2026-11-26T18:37:59.960373"
-  },
-  "https://www.techspot.com/trivia/165-star-wars-death-star-population/": {
-    "title": "Trivia: What was the population of the Death Star?",
-    "fingerprint": "14dbc7356ea6f97709cf6db4d32ddce7",
-    "timestamp": 1795718279.960535,
-    "date": "2026-11-26T18:37:59.960537"
-  },
-  "https://www.techspot.com/news/114713-nvidia-reportedly-blocks-ai-server-shipments-malaysia-singapore.html": {
-    "title": "Nvidia reportedly blocks AI server shipments to Malaysia, Singapore, Thailand and Indonesia",
-    "fingerprint": "ee3d187fac501417294c366b384b486e",
-    "timestamp": 1795718279.960722,
-    "date": "2026-11-26T18:37:59.960723"
-  },
-  "https://www.techspot.com/news/114709-here-how-stop-hisense-tvs-spying-you.html": {
-    "title": "Here's how to stop Hisense smart TVs from spying on you",
-    "fingerprint": "d6a9755debda714a6f37f6bb33b5a4dd",
-    "timestamp": 1795718279.960928,
-    "date": "2026-11-26T18:37:59.960930"
-  },
-  "https://www.techspot.com/news/114712-new-lcd-technology-promises-three-times-brightness-twice.html": {
-    "title": "New LCD technology promises three times the brightness and twice the lifespan of OLED",
-    "fingerprint": "6669bd7fb22174736a18b6189d82b520",
-    "timestamp": 1795718279.961113,
-    "date": "2026-11-26T18:37:59.961114"
-  },
-  "https://www.techspot.com/news/114719-elon-musk-now-promises-two-free-spacex-shares.html": {
-    "title": "Elon Musk now promises two free SpaceX shares to every child in America",
-    "fingerprint": "022261a3ae638c2c777799a17f5e4fa1",
-    "timestamp": 1795718279.961291,
-    "date": "2026-11-26T18:37:59.961292"
-  },
-  "https://www.techspot.com/news/114708-gta-vi-unofficial-pc-ports-already-rendering-game.html": {
-    "title": "GTA VI unofficial PC ports are already rendering in-game graphics despite Take-Two's takedowns",
-    "fingerprint": "04620bda5b3218ee81c9083348a0f2c4",
-    "timestamp": 1795718279.961481,
-    "date": "2026-11-26T18:37:59.961482"
-  },
-  "https://www.techspot.com/news/114717-waymo-passenger-finds-loaded-gun-seat-support-staff.html": {
-    "title": "Waymo passenger finds loaded gun on seat, says support staff implied it was his",
-    "fingerprint": "d4a21925b3edc85c92969d65a8aed1f2",
-    "timestamp": 1795718279.961651,
-    "date": "2026-11-26T18:37:59.961652"
-  },
-  "https://www.techspot.com/news/114711-1password-confirms-data-breach-after-hacker-compromises-employee.html": {
-    "title": "1Password confirms data breach after hacker compromises employee's GitHub account",
-    "fingerprint": "8a63da7ff1ffb06d398bb6ddb4539d0e",
-    "timestamp": 1795718279.961814,
-    "date": "2026-11-26T18:37:59.961815"
-  },
-  "https://www.techspot.com/news/114714-fcc-gives-spacex-go-ahead-build-million-satellite.html": {
-    "title": "The FCC approves SpaceX's plan for up to a million data-center satellites",
-    "fingerprint": "cbf002eeec1b6d8f6178368a7d88bc06",
-    "timestamp": 1795718279.962003,
-    "date": "2026-11-26T18:37:59.962004"
-  },
-  "https://www.techspot.com/news/114704-google-ai-mode-can-now-read-wallet-drive.html": {
-    "title": "Google's AI Mode can now read your Wallet and Drive if you let it",
-    "fingerprint": "b15664010aa09fd619ae418bef1502ec",
-    "timestamp": 1795718279.962184,
-    "date": "2026-11-26T18:37:59.962185"
-  },
-  "https://www.techspot.com/downloads/5775-3dmark.html": {
-    "title": "3DMark introduces CPU Rumble, a new benchmark for mobile gaming",
-    "fingerprint": "a80a50573d68734b0f128d849e265e77",
-    "timestamp": 1795718279.962364,
-    "date": "2026-11-26T18:37:59.962365"
-  },
   "https://www.tomshardware.com/desktops/gaming-pcs/get-a-staggering-usd1-400-off-an-rtx-5070-powered-hp-omen-35l-gaming-desktop-sporting-an-intel-core-ultra-7-cpu-and-32gb-of-ddr5-at-38-percent-discount-this-performant-mid-tower-prebuilt-pc-packs-a-punch": {
     "title": "Get 38% off an RTX 5070-powered HP Omen 35L gaming desktop sporting an Intel Core Ultra 7 CPU and 32GB of DDR5",
     "fingerprint": "2dcc4def50c7f45bec1dc660d257da44",
@@ -5908,5 +5698,137 @@
     "fingerprint": "22ff93fd733293d63aef2bf262ed4381",
     "timestamp": 1798298178.843042,
     "date": "2026-12-26T15:16:18.843042"
+  },
+  "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead": {
+    "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables AMD EPYC 'Venice' server uses MCIO and MXIO to route 192 PCIe 6.0 lanes instead",
+    "fingerprint": "bb8343793d08b7e2eb1b96b0b99dbd5e",
+    "timestamp": 1798385931.918066,
+    "date": "2026-12-27T15:38:51.918069"
+  },
+  "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds": {
+    "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs",
+    "fingerprint": "91e4bb94d35bce46fe895dff6c86099d",
+    "timestamp": 1798385931.918199,
+    "date": "2026-12-27T15:38:51.918200"
+  },
+  "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides": {
+    "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell at least two coders have already shared OS build and booting guides",
+    "fingerprint": "87b5fa53bcf314afa2300df8f48016ee",
+    "timestamp": 1798385931.918312,
+    "date": "2026-12-27T15:38:51.918312"
+  },
+  "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060": {
+    "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7",
+    "fingerprint": "af920ebdfb2c16fae2eca82b9e574193",
+    "timestamp": 1798385931.918423,
+    "date": "2026-12-27T15:38:51.918424"
+  },
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers": {
+    "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+    "fingerprint": "074c0f5011ebd3398a62804727de2d6d",
+    "timestamp": 1798385931.91854,
+    "date": "2026-12-27T15:38:51.918541"
+  },
+  "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety": {
+    "title": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve",
+    "fingerprint": "d5feaa19d5a312972c8d8aa8e8a68619",
+    "timestamp": 1798385931.918648,
+    "date": "2026-12-27T15:38:51.918649"
+  },
+  "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas": {
+    "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
+    "fingerprint": "221553aae130bf82dc272ba6451a212e",
+    "timestamp": 1798385931.918773,
+    "date": "2026-12-27T15:38:51.918774"
+  },
+  "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus": {
+    "title": "Modders break Windows 11 s unbreakable CPU requirement",
+    "fingerprint": "e93f845b3a6fd5df59251d2841570e10",
+    "timestamp": 1798385931.918876,
+    "date": "2026-12-27T15:38:51.918876"
+  },
+  "https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident": {
+    "title": " Whistleblower warns of Russian shadow tanker plot to sabotage undersea cables",
+    "fingerprint": "c092419770ea419a442c4b165ac40f4c",
+    "timestamp": 1798385931.918979,
+    "date": "2026-12-27T15:38:51.918980"
+  },
+  "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser": {
+    "title": "Developer packs entire bootable Linux and Doom into a 4.1MB PNG image",
+    "fingerprint": "5f1ec6b0e33dfbd9a70b3e4eb5bb6df6",
+    "timestamp": 1798385931.919089,
+    "date": "2026-12-27T15:38:51.919090"
+  },
+  "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks": {
+    "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
+    "fingerprint": "1f85e008e3e534cf6f3215ee89249a03",
+    "timestamp": 1798385931.919197,
+    "date": "2026-12-27T15:38:51.919198"
+  },
+  "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram": {
+    "title": "DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs",
+    "fingerprint": "8acec61c5089b787990c4948f74826a5",
+    "timestamp": 1798385931.91931,
+    "date": "2026-12-27T15:38:51.919311"
+  },
+  "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k": {
+    "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC",
+    "fingerprint": "7d6723021a44f3ae82179f657984aedb",
+    "timestamp": 1798385931.919413,
+    "date": "2026-12-27T15:38:51.919413"
+  },
+  "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card": {
+    "title": "Thermalright s new GPU support bracket packs a 4.58-inch LCD",
+    "fingerprint": "840b16b9886ce7b002826ec84acd665a",
+    "timestamp": 1798385931.919513,
+    "date": "2026-12-27T15:38:51.919514"
+  },
+  "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review": {
+    "title": "Logitech G Pro X2 Rapid review: Surprisingly refined but still mainstream",
+    "fingerprint": "03fa88ab810d6adbaa29207607e5fe68",
+    "timestamp": 1798385931.919631,
+    "date": "2026-12-27T15:38:51.919631"
+  },
+  "https://www.tomshardware.com/3d-printing/morpho-uv-desktop-3d-printer-review-bigger-vibrant-prints-with-less-odor": {
+    "title": "Morpho UV desktop 3D printer review: Bigger, vibrant prints with less odor",
+    "fingerprint": "724d2629fb5ab001338fc4ecd4c51465",
+    "timestamp": 1798385931.919742,
+    "date": "2026-12-27T15:38:51.919743"
+  },
+  "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price": {
+    "title": "Samsung s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off",
+    "fingerprint": "795cca720039bf8473ae97a4f50dbfb8",
+    "timestamp": 1798385931.919846,
+    "date": "2026-12-27T15:38:51.919847"
+  },
+  "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/": {
+    "title": "XIAO CH32X035 A tiny, one-dollar USB-C RISC-V development board",
+    "fingerprint": "d96738d4ff1f2ac919d0c3aaf6ca10f6",
+    "timestamp": 1798385931.920271,
+    "date": "2026-12-27T15:38:51.920271"
+  },
+  "https://www.techspot.com/news/115118-macos-27-now-runs-raspberry-pi-5-can.html": {
+    "title": "macOS 27 now runs on a Raspberry Pi 5, and it can even build iPhone apps in Xcode",
+    "fingerprint": "b41a3aa00ff468bdcb9d71ce20e1b3ba",
+    "timestamp": 1798385931.921471,
+    "date": "2026-12-27T15:38:51.921473"
+  },
+  "https://www.techspot.com/trivia/128-which-countries-have-highest-percentage-their-population-online/": {
+    "title": "Which of these countries have the highest percentage of their population online?",
+    "fingerprint": "19c40d7cd485c90b6076b8742676c537",
+    "timestamp": 1798385931.921574,
+    "date": "2026-12-27T15:38:51.921575"
+  },
+  "https://www.techspot.com/news/115116-linux-gives-older-ryzen-chips-speed-boost-removing.html": {
+    "title": "Linux gives older Ryzen chips a speed boost by removing 67 lines of code",
+    "fingerprint": "ff3f627c252497c9fe2f46a29062545b",
+    "timestamp": 1798385931.92169,
+    "date": "2026-12-27T15:38:51.921691"
+  },
+  "https://www.techspot.com/news/115115-quantum-computers-arent-there-but-whatsapp-already-getting.html": {
+    "title": "Quantum computers aren't there yet, but WhatsApp is already getting protection against them",
+    "fingerprint": "00ba976117d0ccf912229a68b82ac50e",
+    "timestamp": 1798385931.921809,
+    "date": "2026-12-27T15:38:51.921809"
   }
 }
