@@ -1,274 +1,306 @@
 [
   {
-    "title": "Lexar NQ780 2TB SSD review: Fast enough, but steep pricing",
-    "summary": "The Lexar NQ780 pairs a DRAM-less InnoGrit IG5236 with older Intel 144-layer QLC for merely passable performance.",
-    "link": "https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review",
+    "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI 2027 sets the stage for a fierce battle between open weights and cloud models",
+    "summary": "Anthropic's ongoing privacy firestorm opens up an important question that's embroiled in regulatory red-tape. Is it worth investing in a local AI setup?",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.148671"
+  },
+  {
+    "title": "Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS design laptop cooling system consumes 40% less power, packs 2,000 Pa of back pressure into a 2.75mm slab",
+    "summary": "Redesign of MEMS increases net heat dissipation of 3rd Generation AirJet Mini by 107% at the cost of 20% higher power consumption.",
+    "link": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab",
+    "categories": [
+      "AI & ML",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.148751"
+  },
+  {
+    "title": "Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer",
+    "summary": "An air fryer has been transformed into a KFC Console-a-like gaming PC by one of our favorite crazed modders. Frustrated by the quiet abandonment of the Cooler Master KFC Console, TrashBench took one of the trendy tiny ovens and ripped out 'everything here that does actually warm food' to make way for some hopefully hot PC components.",
+    "link": "https://www.tomshardware.com/desktops/pc-building/modder-builds-real-life-kfc-console-gaming-pc-inside-a-7-5l-air-fryer-rtx-5050-blower-mod-keeps-fried-chicken-at-44-6c-during-30-minutes-of-cyberpunk-2077",
+    "categories": [
+      "Semiconductors",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.148831"
+  },
+  {
+    "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims",
+    "summary": "According to Epoch AI's market share estimates, Google's TPUs commanded more than a quarter of AI compute capacity in the middle of 2026, emerging as a key rival to Nvidia's market dominance.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
+    "categories": [
+      "AI & ML",
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.148898"
+  },
+  {
+    "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4",
+    "summary": "A sleek Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio using a USB4 eGPU and Jeff Geerling s Windfall driver.",
+    "link": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+    "categories": [
+      "GPUs",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.148958"
+  },
+  {
+    "title": "LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats",
+    "summary": "LibreCodec adds native Windows support for HEVC/HEIC along with hundreds of video, image, and audio formats software can also act as a drop-in replacement for community codec packs",
+    "link": "https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.149019"
+  },
+  {
+    "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
+    "summary": "Apex Compute adds Super Resolution and Ray Reconstruction to its free DLSS alternative for Nvidia, AMD, and Intel GPUs.",
+    "link": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+    "categories": [
+      "GPUs",
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.149079"
+  },
+  {
+    "title": "Invisible 1-pixel image triggers credit card skimmer hidden inside a fake CSS font",
+    "summary": "These aren't new methods of stealing personal data, but they're still subtle and effective.",
+    "link": "https://www.tomshardware.com/tech-industry/cyber-security/malicious-1-pixel-image-on-checkout-page-triggers-credit-card-skimmer-disguised-javascript-steals-details-while-allowing-the-purchase-to-go-through",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 0,
+    "processed_date": "2027-01-01T16:55:23.149135"
+  },
+  {
+    "title": "Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply",
+    "summary": "TrendForce believes that client SSDs may get cheaper in the coming months amid limited demand from PC makers and price cuts by NAND producers.",
+    "link": "https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens",
+    "categories": [
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.149192"
+  },
+  {
+    "title": "Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs'",
+    "summary": "Ethereum developer advises users of Tornado Cash, Railgun, and Privacy Pools to withdraw their funds BN254 hashing \"cooked, even burnt to a crisp.\"",
+    "link": "https://www.tomshardware.com/tech-industry/cyber-security/ethereum-foundation-researcher-warns-crypto-privacy-pools-with-half-a-billion-dollars-are-ticking-time-bombs-claims-pools-could-be-drained-in-days-bn254-hashing-cooked-even-burnt-to-a-crisp",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 10,
+    "processed_date": "2027-01-01T16:55:23.149252"
+  },
+  {
+    "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti",
+    "summary": "A modded GeForce RTX 2080 Ti now packs 22GB of VRAM, beating the GeForce RTX 5080, and matches the GeForce RTX 5060 Ti's 4,608 CUDA cores.",
+    "link": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
+    "categories": [
+      "GPUs"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.149309"
+  },
+  {
+    "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin",
+    "summary": "Fedia user QuantumEraser says they posed as an admin, then took about $960 in TRON from a spam network s AI agents.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.149363"
+  },
+  {
+    "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans",
+    "summary": "The copper VC2300 DT-S PC case cools an Intel Core Ultra 7 265K CPU and Nvidia GeForce RTX 5060 GPU without fans for about $2,100.",
+    "link": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added",
+    "categories": [
+      "GPUs",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.149437"
+  },
+  {
+    "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline",
+    "summary": "CalcLM, a language model under 1MB, runs on a TI-84 Plus CE calculator and writes TI-BASIC programs without a computer or internet.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+    "categories": [
+      "AI & ML",
+      "Hardware"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.149496"
+  },
+  {
+    "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
+    "summary": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate mitigation of the most vulnerable algorithms and a rapid transition to post-quantum cryptography. P-256, which secures most web TLS certificates, SSH keys, and even digital car keys, has the broadest impact. Chrome, Firefox, and Edge will stop trusting P-256 certificate authorities by March 15, 2027.",
+    "link": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.149577"
+  },
+  {
+    "title": "Meta s AI chief apologizes for calling humans so stupid and saying AI giants will hollow out the economy",
+    "summary": "Alexandr Wang's controversial takes appeared in a leaked recording from an event held in the summer.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
+    "categories": [
+      "AI & ML"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.149646"
+  },
+  {
+    "title": "Oracle s $43 billion Michigan data center has 12-year tax break halted",
+    "summary": "Oracle's $43 billion Saline Township data center has seen its 12-year tax-exempt status challenged, with a local property owner prompting a judge to pause the plan pending a new court review.",
+    "link": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
     "categories": [
       "Hardware",
       "Tech News"
     ],
     "quality_score": 10,
-    "processed_date": "2026-12-31T16:45:59.027141"
+    "processed_date": "2027-01-01T16:55:23.149706"
   },
   {
-    "title": "Get 44% off an Anycubic Kobra 4 3D printer with a four-color filament unit, now $279",
-    "summary": "Get yourself a 44% saving on an entry-level Anycubic Kobra 4 Combo, making it a fantastic entry-level 3D printer offer to turn all of those PLA dreams into reality.",
-    "link": "https://www.tomshardware.com/3d-printing/get-44-percent-off-an-anycubic-kobra-4-3d-printer-with-a-four-color-filament-unit-now-usd279-snap-up-this-entry-level-printer-deal-in-a-limited-time-new-year-sale",
+    "title": "Claude users sue Anthropic over hidden Umber Finch scanning software that functioned as spyware",
+    "summary": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidden component that inspected users' computers without consent. The 56-page complaint pleads 11 causes of action under California, Texas, and Michigan law. Anthropic, which says the \"fraud prevention test\" reached fewer than 10% of accounts using the app, has removed the code and is deleting collected data except where legally required to retain it.",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
     "categories": [
-      "Tech News"
+      "Hardware",
+      "AI & ML"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-31T16:45:59.027232"
+    "processed_date": "2027-01-01T16:55:23.149790"
   },
   {
-    "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain",
-    "summary": "A researcher found that Claude Desktop shared chat titles, account IDs, and device fingerprints with third-party fraud-prevention firm Sift through a cloaked anthropic.com subdomain. Anthropic's frontend quietly blocked the title-sharing in a recent update, but the cloaked tracker has contributed to scrutiny over Anthropic's hidden telemetry and approach to user privacy.",
-    "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+    "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+    "summary": "Samsung, imec, and ASML demonstrate curvilinear interconnects at 18 nm metal pitch with High-NA EUV, with less restrictive design rules that could raise clock speeds of an A10 logic block by 2.5% and simplify interconnect stacks.",
+    "link": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
     "categories": [
-      "AI & ML",
-      "Hardware"
+      "Semiconductors",
+      "AI & ML"
     ],
-    "quality_score": 10,
-    "processed_date": "2026-12-31T16:45:59.027321"
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.149852"
   },
   {
-    "title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance",
-    "summary": "Nouveau Linux graphics driver bumps performance to 60% of Nvidia's 620.73 binaries year-on-year 10% speed bump is welcome news for open-source gamers.",
-    "link": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
+    "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
+    "summary": "A developer released open-source firmware that boots stock Windows NT 4.0 Workstation on a PlayStation 2, emulating the instructions the console's MIPS R5900 CPU lacks and faking the R4000 hardware NT expects. USB keyboard and mouse control, networking, sound, and 'DOOM' all work, though some parts of the operating system do not.",
+    "link": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
     "categories": [
-      "GPUs"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-31T16:45:59.027387"
-  },
-  {
-    "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
-    "summary": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
-    "link": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
-    "categories": [
-      "GPUs",
+      "Hardware",
       "Semiconductors"
     ],
-    "quality_score": 5,
-    "processed_date": "2026-12-31T16:45:59.027456"
+    "quality_score": 10,
+    "processed_date": "2027-01-01T16:55:23.149921"
   },
   {
-    "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China",
-    "summary": "How far would smugglers go now that the U.S. Congress passed a much tighter export control law?",
-    "link": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+    "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme",
+    "summary": "These accusations put Supermicro and its CEO in the midst of the AI chip smuggling scandal.",
+    "link": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
     "categories": [
       "AI & ML",
       "GPUs"
     ],
     "quality_score": 0,
-    "processed_date": "2026-12-31T16:45:59.027519"
+    "processed_date": "2027-01-01T16:55:23.149975"
   },
   {
-    "title": "Silver smuggling seizures surge 7X in Hong Kong",
-    "summary": "Hong Kong customers seize more smuggled silver than ever, but final customers for this metail are unclear.",
-    "link": "https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 0,
-    "processed_date": "2026-12-31T16:45:59.027581"
-  },
-  {
-    "title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon",
-    "summary": "A software engineer used AI tools to patch a Baseus USB-C hub s firmware so it works as a Nintendo Switch 2 dock with 4K HDR.",
-    "link": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
+    "title": "Samsung's humanoid bet puts sensors in the hands of physical AI",
+    "summary": "The electronics giant is reportedly preparing a humanoid for CES, but its focus on dexterity and factory reliability points to a bigger challenge for physical AI: teaching robots not merely to move, but to sense and manipulate the real world.",
+    "link": "https://www.fiercesensors.com/sensors-fusion/samsungs-humanoid-bet-puts-sensors-hands-physical-ai",
     "categories": [
       "AI & ML"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-31T16:45:59.027644"
+    "processed_date": "2027-01-01T16:55:23.151091"
   },
   {
-    "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794",
-    "summary": "A Tom's Hardware reader recently sent off his Crucial MX500 SATA SSD for a warranty replacement. But after the company extended him a generous replacement offer with a newer drive, he had to embark on a monthslong adventure to actually receive a replacement.",
-    "link": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-31T16:45:59.027716"
-  },
-  {
-    "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge",
-    "summary": "A streamer used a glitch in Super Mario Bros. to stage all of Shakespeare s Hamlet, voices included, with only controller inputs.",
-    "link": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second",
-    "categories": [
-      "AI & ML",
-      "Semiconductors"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-31T16:45:59.027781"
-  },
-  {
-    "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon",
-    "summary": "These satellites will support lunar missions and, eventually, the lunar surface, too.",
-    "link": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
+    "title": "The Character Test",
+    "summary": "When character meets the balance sheet, who gets to set the weights?",
+    "link": "https://www.fiercesensors.com/ai/character-test",
     "categories": [
       "Tech News"
     ],
     "quality_score": 0,
-    "processed_date": "2026-12-31T16:45:59.027840"
+    "processed_date": "2027-01-01T16:55:23.151141"
   },
   {
-    "title": "AI is destroying the UK job market recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
-    "summary": "UK's biggest recruitment firm Reed says that the number of graduate jobs advertised on its website dropped drastically.",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+    "title": "What's the oldest piece of tech you still use every day?",
+    "summary": "p#why-it-matters { Read Entire Article",
+    "link": "https://www.techspot.com/news/115189-what-oldest-piece-tech-you-use-every-day.html",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 0,
+    "processed_date": "2027-01-01T16:55:23.151226"
+  },
+  {
+    "title": "Critics say the new Sam Altman movie, 'Artificial', picks up where The Social Network left off",
+    "summary": "One of them is GQ's Josh Svetz, who thinks the new movie is the bleaker of the two. The Social Network at least left some room for redemption, he argues. Artificial, by contrast, seems to suggest \"it's already too late.\" Read Entire Article",
+    "link": "https://www.techspot.com/news/115193-critics-new-sam-altman-movie-artificial-picks-up.html",
+    "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.151292"
+  },
+  {
+    "title": "Judge denies Google, Meta, and TikTok request to block California's addictive social media law for kids",
+    "summary": "In his 61-page judgment, US District Judge Edward J. Davila of the Northern District of California ruled that the companies were unlikely to succeed on the merits of their First Amendment arguments. He noted that personalized feed algorithms, regardless of whether they are created by humans or AI, do not... Read Entire Article",
+    "link": "https://www.techspot.com/news/115188-judge-denies-google-meta-tiktok-request-block-california.html",
     "categories": [
       "AI & ML"
     ],
     "quality_score": 5,
-    "processed_date": "2026-12-31T16:45:59.027907"
+    "processed_date": "2027-01-01T16:55:23.151367"
   },
   {
-    "title": "Early Moore Threads S180 RT performance falls short of its paper potential",
-    "summary": "Moore Threads' brand-new S180 GPU trades blows with the RTX 5080 on paper, but an early performance result from the ray-traced 3DMark Speed Way benchmark puts its RT performance closer to that of the entry-level RTX 5060.",
-    "link": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+    "title": "Hong Kong built a 93-mile quantum encryption network on regular fiber",
+    "summary": "Hong Kong Polytechnic University developed the network in collaboration with telecommunications operators China Mobile Hong Kong and Hong Kong Broadband Network. Read Entire Article",
+    "link": "https://www.techspot.com/news/115187-hong-kong-built-93-mile-quantum-encryption-network.html",
     "categories": [
+      "Tech News"
+    ],
+    "quality_score": 5,
+    "processed_date": "2027-01-01T16:55:23.151447"
+  },
+  {
+    "title": "A modder says he got SLI working on two RTX 5090s, for a mere 8% extra performance",
+    "summary": "PC hardware modder Madness posted a screenshot of the 3DMark Time Spy Extreme leaderboard, showing his two setups at #3 and #5 with impressive scores of 40,160 and 38,925, respectively. For reference, a single RTX 5090 scores around 37,000 in the benchmark, meaning dual-RTX 5090 configurations aren't scaling as well as enthusiasts might hope. Read Entire Article",
+    "link": "https://www.techspot.com/news/115174-modder-got-sli-working-two-rtx-5090s-mere.html",
+    "categories": [
+      "Hardware",
       "GPUs"
     ],
     "quality_score": 15,
-    "processed_date": "2026-12-31T16:45:59.027973"
+    "processed_date": "2027-01-01T16:55:23.151537"
   },
   {
-    "title": "Year 2026 in review, CNX Software stats, and what to expect in 2027",
-    "summary": "Last day of 2026 and last post of the year on CNX Software. It s time to look back at key developments and notable products launched in 2026, share some CNX Software website traffic statistics, and look ahead to 2027. Year 2026 in Review When I published the year 2025 in review post, I wrote: I don t think it s a good time for the Raspberry Pi 6, especially with the high RAM prices expected to linger for the rest of the year . It ended up being even worse than expected, and the crazy high price of memory (and storage) is probably the story of 2026, killing many applications that benefited from low-cost SBCs. Instead, we got several price hikes from Raspberry Pi, notably in April and November, while NVIDIA increased the price of Jetson hardware in July, and the whole SBC market was impacted. Pine64 even decided to stop selling Linux [...] The post Year 2026 in review, CNX Software stats, and what to expect in 2027 appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/31/year-2026-in-review-cnx-software-stats-and-what-to-expect-in-2027/",
+    "title": "PlayStation Portal can now run Android 15, but only on older firmware",
+    "summary": "Q-HEN comes from Andy Nguyen, a developer known as TheFloW who has a history of working on Sony hardware. The release follows a burst of activity surrounding the Portal. Earlier this month, a developer by the name of scanf posted a photo showing Steam being streamed to the handheld, with... Read Entire Article",
+    "link": "https://www.techspot.com/news/115179-playstation-portal-can-now-run-android-15-but.html",
     "categories": [
       "Hardware",
       "Tech News"
     ],
-    "quality_score": 20,
-    "processed_date": "2026-12-31T16:45:59.028371"
-  },
-  {
-    "title": "Compact ESP32-C5 1-channel DIN rail relay combines dual-band Wi-Fi 6 and RS485",
-    "summary": "Waveshare ESP32-C5-Relay-1CH-U is an industrial-grade ESP32-C5-based 1-channel DIN rail relay with an RS485 interface and dual-band WiFi 6 + Bluetooth LE (BLE) connectivity. The device is based on an ESP32-C5-WROOM-1U-N32R8 module with 8MB PSRAM and 32MB flash, and features terminal blocks for RS485, relay, and power (5-36V DC), an SMA antenna connector, an RTC with backup battery support, and a USB-C port for programming. Waveshare ESP32-C5-Relay-1CH-U specifications: Wireless module Espressif Systems ESP32-C5-WROOM-1U-N32R8 SoC ESP32-C5HR8 CPU Single-core 32-bit RISC-V processor @ up to 240 MHz Low-power RISC-V core @ 48 MHz acting as the main processor for power-sensitive applications Memory 384 KB SRAM on-chip, 8MB PSRAM Storage 320 KB ROM Wireless Connectivity Dual-band (2.4GHz/5 GHz) 802.11ax WiFi 6, with 802.11a/b/g/n WiFi 4 standard fallback Bluetooth 5.0 Low Energy (LE) 802.15.4 radio for Zigbee 3.0 and Thread 1.3 Storage 32MB flash Antenna IPEX antenna connector USB [...] The post Compact ESP32-C5 1-channel DIN rail relay combines dual-band Wi-Fi 6 and RS485 appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/31/compact-esp32-c5-1-channel-din-rail-relay-combines-dual-band-wi-fi-6-and-rs485/",
-    "categories": [
-      "Hardware",
-      "Semiconductors"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-31T16:45:59.028496"
-  },
-  {
-    "title": "CamThink EK410 A fully integrated ESP32-C61-based 7.09-inch color e-paper display",
-    "summary": "CamThink is better known for its NeoEyes Edge AI cameras, but the company has now launched the EK410, a fully integrated 7.09-inch six-color e-paper display that offers WiFi 6 and Bluetooth 5.0 LE connectivity through an ESP32-C61 wireless MCU. The indoor wireless display comes with on-chip 2MB PSRAM, just enough to store a 1600 1200 image, 16MB flash for the firmware, a microSD card for data storage, various buttons for control, and an RGB LED for status. It is powered by a 5,000 mAh Li-polymer battery, rechargeable over USBC, and good for up to 6 months per charge (for one daily update). CamThink EK410 specifications: Wireless SoC Espressif Systems ESP32-C61HR2 CPU Single 32-bit RISC-V core clocked up to 160MHz Memory 320KB SRAM, 2MB PSRAM Storage 256KB flash Wireless WiFi 6 (802.11ax) Bluetooth LE 5.0 for provisioning through NeoLinker software Storage 16 MB NOR flash MicroSD card slot [...] The post CamThink EK410 A fully integrated ESP32-C61-based 7.09-inch color e-paper display appeared first on CNX Software - Embedded Systems News .",
-    "link": "https://www.cnx-software.com/2026/12/31/camthink-ek410-a-fully-integrated-esp32-c61-based-7-09-inch-color-e-paper-display/",
-    "categories": [
-      "Hardware",
-      "Semiconductors"
-    ],
-    "quality_score": 15,
-    "processed_date": "2026-12-31T16:45:59.028614"
-  },
-  {
-    "title": "A new USB tool brings Resizable BAR to older Nvidia GTX 16 and RTX 20 GPUs",
-    "summary": "Scorpion's Rebar enables Resizable BAR for all games on Windows and Linux via a USB stick, offering noticeable performance gains in some titles. While most modern PCs already let users enable the feature without additional tools, this is likely now the smoothest option for Nvidia's Turing GPUs. Read Entire Article",
-    "link": "https://www.techspot.com/news/115176-new-usb-tool-brings-resizable-bar-older-nvidia.html",
-    "categories": [
-      "GPUs",
-      "AI & ML"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-31T16:45:59.029350"
-  },
-  {
-    "title": "Microsoft support couldn't activate a copy of Windows 11, so it reportedly used Massgrave's piracy tool instead",
-    "summary": "The customer, who posted the story on Reddit on Monday, says it all started with a BIOS update. Windows just wouldn't reactivate afterward, even with help from Microsoft's support chat. So the customer let a technician take over the PC remotely. That's when the technician opened PowerShell and ran a... Read Entire Article",
-    "link": "https://www.techspot.com/news/115180-microsoft-support-couldnt-activate-paid-copy-windows-11.html",
-    "categories": [
-      "Hardware"
-    ],
     "quality_score": 5,
-    "processed_date": "2026-12-31T16:45:59.029448"
-  },
-  {
-    "title": "\"I'm done with software\": Microsoft developer says AI has made engineering skills largely useless",
-    "summary": "\"I don't need your tool. If I want a tool I will have Opus build it on the fly, when I need it. I may never touch it again. I don't care,\" he wrote. Read Entire Article",
-    "link": "https://www.techspot.com/news/115186-im-done-software-microsoft-developer-ai-has-made.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-31T16:45:59.029535"
-  },
-  {
-    "title": "Nvidia built the neoclouds, and now it may rent the hardware to them instead",
-    "summary": "Nvidia CEO Jensen Huang's proposed remedy for smuggling AI chips into China could deprioritize neoclouds and significantly alter the AI business. Growing debt, increasing concern about a potential AI bubble, and rising borrowing costs were already threatening to shake one of the AI boom's biggest pillars. Read Entire Article",
-    "link": "https://www.techspot.com/news/115173-nvidia-built-neoclouds-now-may-rent-hardware-them.html",
-    "categories": [
-      "Hardware",
-      "GPUs"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-31T16:45:59.029644"
-  },
-  {
-    "title": "Congress to grill Musk, Altman, Zuckerberg, and other tech CEOs over AI safety",
-    "summary": "All five bosses have agreed to testify, and their appearance follows a series of bills that would open AI models to outside safety audits, require a kill switch, and keep the most powerful systems from launching cyberattacks. Read Entire Article",
-    "link": "https://www.techspot.com/news/115181-congress-grill-musk-altman-zuckerberg-other-tech-ceos.html",
-    "categories": [
-      "AI & ML",
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-31T16:45:59.029747"
-  },
-  {
-    "title": "Trump signs first prediction market restrictions into law, banning bets on war, death, and terrorism",
-    "summary": "Trump signed the bipartisan Death Bets Act on Monday, a week after it was approved by the House of Representatives. The Senate unanimously passed the legislation in November. Read Entire Article",
-    "link": "https://www.techspot.com/news/115183-trump-signs-first-prediction-market-restrictions-law-banning.html",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-31T16:45:59.029843"
-  },
-  {
-    "title": "Asus won't patch a touchpad driver flaw on 239 laptops, and its first advice was to stop using them",
-    "summary": "The trouble comes from ASGCoInstaller, a small installer that's bundled with the touchpad driver. It loads files from a folder that any regular Windows account can write to. So, if someone plants a malicious file in there, the installer can end up running it with SYSTEM privileges. Read Entire Article",
-    "link": "https://www.techspot.com/news/115178-asus-wont-patch-touchpad-driver-flaw-239-laptops.html",
-    "categories": [
-      "Hardware"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-31T16:45:59.029953"
-  },
-  {
-    "title": "AI is \"devouring\" jobs, especially programming and graduate roles, warns UK recruitment boss",
-    "summary": "James Reed, CEO and chairman of recruitment giant Reed, said that the number of graduate jobs advertised on its website has crashed from around 180,000 four years ago to 40,000. Read Entire Article",
-    "link": "https://www.techspot.com/news/115182-ai-devouring-jobs-especially-programming-graduate-roles-warns.html",
-    "categories": [
-      "AI & ML"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-31T16:45:59.030053"
-  },
-  {
-    "title": "Firefox has 3% of the US market, but Mozilla still made $783 million, mostly from Google",
-    "summary": "The target comes from CEO Anthony Enzor-DeMeo, who told Fortune that Firefox does better when people actually get to pick a browser. Its share is closer to 5% in Europe, thanks in part to the EU's Digital Markets Act (DMA). Read Entire Article",
-    "link": "https://www.techspot.com/news/115177-firefox-has-3-us-market-but-mozilla-made.html",
-    "categories": [
-      "Tech News"
-    ],
-    "quality_score": 5,
-    "processed_date": "2026-12-31T16:45:59.030153"
-  },
-  {
-    "title": "Experimental GPU compiler builds the Linux kernel in half a second, 49x faster than on a CPU",
-    "summary": "Gpucc is an end-to-end C compiler in which most of the compilation process takes place on the GPU, the developer explained. In particular, the graphics processing unit handles preprocessing, lexing, structural indexing, type and declaration analysis, parsing, IR optimization, register allocation, and x86-64 code generation without relying on the CPU.... Read Entire Article",
-    "link": "https://www.techspot.com/news/115169-experimental-gpu-compiler-builds-linux-kernel-half-second.html",
-    "categories": [
-      "GPUs",
-      "Hardware"
-    ],
-    "quality_score": 10,
-    "processed_date": "2026-12-31T16:45:59.030290"
+    "processed_date": "2027-01-01T16:55:23.151611"
   }
 ]
